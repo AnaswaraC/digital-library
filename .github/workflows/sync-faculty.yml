@@ -1,0 +1,40 @@
+name: Auto-Sync PSG Tech CSE Faculty Data & Photos
+
+on:
+  schedule:
+    # Automatically check official psgtech.edu every 12 hours (06:30 AM & 06:30 PM IST)
+    - cron: "0 1,13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-psgtech:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && pip install requests beautifulsoup4 pillow
+
+      - name: Sync official CSE faculty records & photos from psgtech.edu
+        run: python -u scripts/sync_psgtech_faculty.py
+
+      - name: Commit & push updates if psgtech.edu changed
+        run: |
+          git config user.name "PSG CSE Auto-Sync Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/faculty.json data/sync_meta.json images/faculty/
+          if git diff --cached --quiet; then
+            echo "No changes detected on psgtech.edu."
+          else
+            git commit -m "Auto-sync official PSG Tech CSE faculty details & photos"
+            git push
+          fi

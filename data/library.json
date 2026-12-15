@@ -1,0 +1,161 @@
+{
+  "categories": [
+    "Syllabus",
+    "Lecture Notes",
+    "Lab Manuals",
+    "Question Papers",
+    "Reference Books",
+    "Open Access E-Resources"
+  ],
+  "courses": [
+    {
+      "code": "23CS101",
+      "name": "Data Structures and Algorithm Analysis",
+      "semester": "Semester 3",
+      "credits": 4,
+      "notes_count": 8,
+      "question_papers": 6,
+      "lab_manual": true
+    },
+    {
+      "code": "23CS102",
+      "name": "Computer Architecture & Organization",
+      "semester": "Semester 3",
+      "credits": 3,
+      "notes_count": 6,
+      "question_papers": 5,
+      "lab_manual": false
+    },
+    {
+      "code": "23CS201",
+      "name": "Database Management Systems & NoSQL",
+      "semester": "Semester 4",
+      "credits": 4,
+      "notes_count": 9,
+      "question_papers": 8,
+      "lab_manual": true
+    },
+    {
+      "code": "23CS202",
+      "name": "Design & Analysis of Algorithms",
+      "semester": "Semester 4",
+      "credits": 4,
+      "notes_count": 7,
+      "question_papers": 7,
+      "lab_manual": true
+    },
+    {
+      "code": "23CS301",
+      "name": "Operating Systems & Kernel Architecture",
+      "semester": "Semester 5",
+      "credits": 4,
+      "notes_count": 10,
+      "question_papers": 9,
+      "lab_manual": true
+    },
+    {
+      "code": "23CS302",
+      "name": "Computer Networks & Protocols",
+      "semester": "Semester 5",
+      "credits": 4,
+      "notes_count": 8,
+      "question_papers": 6,
+      "lab_manual": true
+    },
+    {
+      "code": "23CS401",
+      "name": "Artificial Intelligence & Machine Learning",
+      "semester": "Semester 6",
+      "credits": 4,
+      "notes_count": 12,
+      "question_papers": 8,
+      "lab_manual": true
+    },
+    {
+      "code": "23CS402",
+      "name": "Cloud Computing & Distributed Systems",
+      "semester": "Semester 6",
+      "credits": 3,
+      "notes_count": 7,
+      "question_papers": 5,
+      "lab_manual": true
+    },
+    {
+      "code": "23CS501",
+      "name": "Cyber Security & Cryptography",
+      "semester": "Semester 7",
+      "credits": 3,
+      "notes_count": 8,
+      "question_papers": 6,
+      "lab_manual": true
+    },
+    {
+      "code": "23CS502",
+      "name": "Deep Learning & Generative Models",
+      "semester": "Semester 7",
+      "credits": 3,
+      "notes_count": 9,
+      "question_papers": 4,
+      "lab_manual": true
+    }
+  ],
+  "competitive_exams": [
+    {
+      "title": "GATE Computer Science (CS/IT)",
+      "url": "https://gate2025.iitr.ac.in/",
+      "desc": "Official GATE syllabus, previous year papers, mock tests and rank predictor."
+    },
+    {
+      "title": "TANCET / CEETA-PG",
+      "url": "https://tancet.annauniv.edu/",
+      "desc": "Tamil Nadu Common Entrance Test for M.E. / M.Tech admissions."
+    },
+    {
+      "title": "UGC-NET / CSIR Computer Science",
+      "url": "https://ugcnet.nta.ac.in/",
+      "desc": "National Eligibility Test for Junior Research Fellowship and Assistant Professor eligibility."
+    },
+    {
+      "title": "GRE General & Computer Science Subject",
+      "url": "https://www.ets.org/gre",
+      "desc": "Graduate Record Examination preparation guides, quantitative & verbal modules."
+    },
+    {
+      "title": "Competitive Programming & Coding Tracks",
+      "url": "https://leetcode.com/",
+      "desc": "Structured coding challenges, LeetCode, Codeforces, and ICPC practice archives."
+    }
+  ],
+  "quotes": [
+    {
+      "quote": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+      "author": "Alan Turing",
+      "title": "Father of Modern Computing & Artificial Intelligence"
+    },
+    {
+      "quote": "The most dangerous phrase in the language is, 'We've always done it this way.'",
+      "author": "Grace Hopper",
+      "title": "Computer Scientist & Pioneer of Compiler Design"
+    },
+    {
+      "quote": "UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity.",
+      "author": "Dennis Ritchie",
+      "title": "Creator of C Programming Language & UNIX OS"
+    },
+    {
+      "quote": "Premature optimization is the root of all evil in programming.",
+      "author": "Donald Knuth",
+      "title": "Author of The Art of Computer Programming"
+    },
+    {
+      "quote": "Simplicity is prerequisite for reliability.",
+      "author": "Edsger W. Dijkstra",
+      "title": "Turing Award Laureate & Algorithms Pioneer"
+    },
+    {
+      "quote": "Talk is cheap. Show me the code.",
+      "author": "Linus Torvalds",
+      "title": "Creator of Linux Kernel & Git"
+    }
+  ]
+}

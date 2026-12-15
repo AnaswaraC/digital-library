@@ -1,0 +1,716 @@
+[
+  {
+    "name": "Elon Musk",
+    "company": "Tesla, SpaceX & xAI",
+    "icon": "rocket_launch",
+    "quote": "“When something is important enough, you do it even if the odds are not in your favor. If you’re not failing, you’re not innovating enough.”",
+    "author": "— Elon Musk, Founder & CEO of SpaceX, Tesla, xAI & Neuralink"
+  },
+  {
+    "name": "Elon Musk",
+    "company": "SpaceX & Tesla",
+    "icon": "rocket_launch",
+    "quote": "“Work like hell. Put in 80 to 100-hour weeks every week. This improves the odds of success. If other people are putting in 40-hour workweeks and you’re putting in 100, you will achieve in 4 months what it takes them a year to achieve.”",
+    "author": "— Elon Musk, CEO of Tesla & Chief Engineer of SpaceX"
+  },
+  {
+    "name": "Elon Musk",
+    "company": "xAI & Tesla",
+    "icon": "smart_toy",
+    "quote": "“Physics is a good framework for thinking. Boil things down to their fundamental truths and reason up from there, as opposed to reasoning by analogy.”",
+    "author": "— Elon Musk, Founder of xAI & Neuralink"
+  },
+  {
+    "name": "Elon Musk",
+    "company": "SpaceX",
+    "icon": "explore",
+    "quote": "“You want to wake up in the morning and think the future is going to be great — and that’s what being a spacefaring civilization is all about. It’s about believing in the future and thinking that the future will be better than the past.”",
+    "author": "— Elon Musk, Founder of SpaceX"
+  },
+  {
+    "name": "Jeff Bezos",
+    "company": "Amazon & Blue Origin",
+    "icon": "shopping_cart",
+    "quote": "“If you double the number of experiments you do per year, you’re going to double your inventiveness. In the end, we are our choices. Build yourself a great story.”",
+    "author": "— Jeff Bezos, Founder & Executive Chair, Amazon & Blue Origin"
+  },
+  {
+    "name": "Jeff Bezos",
+    "company": "Amazon",
+    "icon": "trending_up",
+    "quote": "“If you’re competitor-focused, you have to wait until there is a competitor doing something. Being customer-focused allows you to be more pioneering.”",
+    "author": "— Jeff Bezos, Founder of Amazon"
+  },
+  {
+    "name": "Jeff Bezos",
+    "company": "Blue Origin",
+    "icon": "rocket",
+    "quote": "“A brand for a company is like a reputation for a person. You earn reputation by trying to do hard things well.”",
+    "author": "— Jeff Bezos, Founder of Blue Origin"
+  },
+  {
+    "name": "Jeff Bezos",
+    "company": "Amazon Web Services",
+    "icon": "cloud",
+    "quote": "“Failure and invention are inseparable twins. To invent you have to experiment, and if you know in advance that it’s going to work, it’s not an experiment.”",
+    "author": "— Jeff Bezos, Amazon Founder & Pioneer of Cloud Computing"
+  },
+  {
+    "name": "Jensen Huang",
+    "company": "NVIDIA",
+    "icon": "memory",
+    "quote": "“Software is eating the world, but AI is eating software. The computer industry is undergoing accelerated computing and generative AI transitions simultaneously.”",
+    "author": "— Jensen Huang, Founder & CEO of NVIDIA"
+  },
+  {
+    "name": "Jensen Huang",
+    "company": "NVIDIA",
+    "icon": "developer_board",
+    "quote": "“Run, don’t walk. Remember, you’re either running for food or running from being food. In technology, agility and relentless urgency are everything.”",
+    "author": "— Jensen Huang, CEO of NVIDIA"
+  },
+  {
+    "name": "Jensen Huang",
+    "company": "NVIDIA",
+    "icon": "psychology",
+    "quote": "“I think that pain and suffering are the foundational qualities that build greatness. You need to develop grit and resilience to build enduring technology.”",
+    "author": "— Jensen Huang, Founder of NVIDIA"
+  },
+  {
+    "name": "Jensen Huang",
+    "company": "NVIDIA AI",
+    "icon": "hub",
+    "quote": "“We are at the beginning of a new industrial revolution. Data centers will become AI factories, processing raw data and generating intelligence for every industry.”",
+    "author": "— Jensen Huang, AI & Computing Pioneer"
+  },
+  {
+    "name": "Steve Jobs",
+    "company": "Apple & Pixar",
+    "icon": "devices",
+    "quote": "“The people who are crazy enough to think they can change the world are the ones who do. Stay hungry, stay foolish.”",
+    "author": "— Steve Jobs, Co-Founder of Apple & Pixar"
+  },
+  {
+    "name": "Steve Jobs",
+    "company": "Apple",
+    "icon": "design_services",
+    "quote": "“Design is not just what it looks like and feels like. Design is how it works. Innovation distinguishes between a leader and a follower.”",
+    "author": "— Steve Jobs, Co-Founder & Former CEO of Apple"
+  },
+  {
+    "name": "Steve Jobs",
+    "company": "Apple",
+    "icon": "verified",
+    "quote": "“Your time is limited, so don’t waste it living someone else’s life. Don’t let the noise of others’ opinions drown out your own inner voice.”",
+    "author": "— Steve Jobs, Stanford Commencement Address"
+  },
+  {
+    "name": "Steve Jobs",
+    "company": "Apple",
+    "icon": "stars",
+    "quote": "“Being the richest man in the cemetery doesn’t matter to me. Going to bed at night saying we’ve done something wonderful — that’s what matters to me.”",
+    "author": "— Steve Jobs, Visionary Co-Founder of Apple"
+  },
+  {
+    "name": "Bill Gates",
+    "company": "Microsoft",
+    "icon": "terminal",
+    "quote": "“We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten. Don’t let yourself be lulled into inaction.”",
+    "author": "— Bill Gates, Co-Founder of Microsoft Corporation"
+  },
+  {
+    "name": "Bill Gates",
+    "company": "Microsoft",
+    "icon": "lightbulb",
+    "quote": "“Success is a lousy teacher. It seduces smart people into thinking they can’t lose. Your most unhappy customers are your greatest source of learning.”",
+    "author": "— Bill Gates, Co-Founder of Microsoft"
+  },
+  {
+    "name": "Bill Gates",
+    "company": "Gates Foundation",
+    "icon": "public",
+    "quote": "“Software is a great combination between artistry and engineering. If you can change the tools and architecture, you change what humans can build.”",
+    "author": "— Bill Gates, Software Pioneer & Philanthropist"
+  },
+  {
+    "name": "Sam Altman",
+    "company": "OpenAI",
+    "icon": "smart_toy",
+    "quote": "“The future belongs to those who build and deploy AI to empower humanity. Focus relentlessly on product quality and compound personal growth.”",
+    "author": "— Sam Altman, CEO of OpenAI"
+  },
+  {
+    "name": "Sam Altman",
+    "company": "OpenAI",
+    "icon": "auto_awesome",
+    "quote": "“The hardest part of doing something new is getting started. Once you start, momentum takes over. Work on problems that you genuinely find fascinating.”",
+    "author": "— Sam Altman, CEO of OpenAI"
+  },
+  {
+    "name": "Sam Altman",
+    "company": "Y Combinator & OpenAI",
+    "icon": "insights",
+    "quote": "“A big secret is that you can bend the world to your will a surprising percentage of the time — most people don’t even try. Be self-directed and persistent.”",
+    "author": "— Sam Altman, Tech Entrepreneur & Investor"
+  },
+  {
+    "name": "Satya Nadella",
+    "company": "Microsoft",
+    "icon": "cloud",
+    "quote": "“Our industry does not respect tradition — it only respects innovation. Be a learn-it-all, not a know-it-all, and question what is possible every single day.”",
+    "author": "— Satya Nadella, Chairman & CEO of Microsoft"
+  },
+  {
+    "name": "Satya Nadella",
+    "company": "Microsoft",
+    "icon": "handshake",
+    "quote": "“Empathy grounds you in human connection and allows you to innovate in ways that truly matter to users. Listen more than you speak.”",
+    "author": "— Satya Nadella, CEO of Microsoft"
+  },
+  {
+    "name": "Satya Nadella",
+    "company": "Microsoft Cloud & AI",
+    "icon": "bolt",
+    "quote": "“The true superpower in the age of intelligence is how quickly an organization and engineer can learn, adapt, and build new capabilities.”",
+    "author": "— Satya Nadella, Microsoft Chairman & CEO"
+  },
+  {
+    "name": "Sundar Pichai",
+    "company": "Alphabet & Google",
+    "icon": "search",
+    "quote": "“Wear your failure as a badge of honor. It is important to follow your dreams and heart. Computing is reshaping every frontier of human endeavor.”",
+    "author": "— Sundar Pichai, CEO of Alphabet & Google"
+  },
+  {
+    "name": "Sundar Pichai",
+    "company": "Google",
+    "icon": "travel_explore",
+    "quote": "“It is always good to work with people who make you feel insecure about yourself. That way, you will constantly push your limits.”",
+    "author": "— Sundar Pichai, CEO of Google"
+  },
+  {
+    "name": "Sundar Pichai",
+    "company": "Google DeepMind & AI",
+    "icon": "psychology_alt",
+    "quote": "“AI is probably the most important thing humanity has ever worked on. I think of it as something more profound than electricity or fire.”",
+    "author": "— Sundar Pichai, Alphabet CEO"
+  },
+  {
+    "name": "Mark Zuckerberg",
+    "company": "Meta",
+    "icon": "hub",
+    "quote": "“The biggest risk is not taking any risk. In a world that is changing really quickly, the only strategy that is guaranteed to fail is not taking risks.”",
+    "author": "— Mark Zuckerberg, Founder & CEO of Meta"
+  },
+  {
+    "name": "Mark Zuckerberg",
+    "company": "Meta",
+    "icon": "speed",
+    "quote": "“Move fast and build things. Unless you are breaking stuff, you are not moving fast enough to discover what truly works.”",
+    "author": "— Mark Zuckerberg, Meta Founder"
+  },
+  {
+    "name": "Mark Zuckerberg",
+    "company": "Meta Open Source AI",
+    "icon": "code_blocks",
+    "quote": "“Open source AI will ensure that the benefits of intelligence are widely distributed across the world rather than concentrated in a few gatekeepers.”",
+    "author": "— Mark Zuckerberg, CEO of Meta"
+  },
+  {
+    "name": "Demis Hassabis",
+    "company": "Google DeepMind",
+    "icon": "biotech",
+    "quote": "“First, solve intelligence. Then use that to solve everything else, from climate change and material science to curing intractable diseases.”",
+    "author": "— Demis Hassabis, Nobel Laureate & CEO of Google DeepMind (AlphaFold & AlphaGo)"
+  },
+  {
+    "name": "Demis Hassabis",
+    "company": "Google DeepMind",
+    "icon": "science",
+    "quote": "“Science is the ultimate creative endeavor. When you combine rigorous engineering with bold scientific ambition, breakthroughs that seemed decades away happen in years.”",
+    "author": "— Demis Hassabis, Nobel Laureate in Chemistry 2024 & Founder of DeepMind"
+  },
+  {
+    "name": "Andrew Ng",
+    "company": "DeepLearning.AI & Coursera",
+    "icon": "school",
+    "quote": "“AI is the new electricity. Just as electricity transformed almost everything 100 years ago, today I actually have a hard time thinking of an industry that AI won’t transform.”",
+    "author": "— Andrew Ng, Founder of DeepLearning.AI, Coursera & Stanford Adjunct Professor"
+  },
+  {
+    "name": "Andrew Ng",
+    "company": "Landing AI",
+    "icon": "terminal",
+    "quote": "“Don’t worry about what you don’t know. If you build every single week, write code, read papers, and keep iterating, in two years you will be an expert.”",
+    "author": "— Andrew Ng, Machine Learning Pioneer"
+  },
+  {
+    "name": "Fei-Fei Li",
+    "company": "Stanford HAI",
+    "icon": "visibility",
+    "quote": "“There is nothing artificial about artificial intelligence. It’s inspired by people, it’s created by people, and most importantly, it impacts people. Keep humanity at the center.”",
+    "author": "— Dr. Fei-Fei Li, Co-Director of Stanford HAI & Creator of ImageNet"
+  },
+  {
+    "name": "Geoffrey Hinton",
+    "company": "Nobel Laureate / University of Toronto",
+    "icon": "psychology",
+    "quote": "“If you want to understand how the brain computes, you have to build systems that learn by adjusting connection strengths. Trust the math and backpropagation.”",
+    "author": "— Geoffrey Hinton, Nobel Laureate in Physics 2024 & Godfather of Deep Learning"
+  },
+  {
+    "name": "Yann LeCun",
+    "company": "Meta FAIR & NYU",
+    "icon": "architecture",
+    "quote": "“Our intelligence is what makes us human, and AI is an extension of that quality. Open research and collaborative benchmarks drive scientific progress far faster than secrecy.”",
+    "author": "— Yann LeCun, Turing Award Laureate & Chief AI Scientist at Meta"
+  },
+  {
+    "name": "Larry Page",
+    "company": "Google",
+    "icon": "search",
+    "quote": "“Always deliver more than expected. If you’re changing the world, you’re working on important things. You’re excited to get up in the morning.”",
+    "author": "— Larry Page, Co-Founder of Google"
+  },
+  {
+    "name": "Sergey Brin",
+    "company": "Google",
+    "icon": "travel_explore",
+    "quote": "“Solving big problems is easier than solving little problems. When you aim for a 10x improvement, you are forced to rethink the problem from first principles.”",
+    "author": "— Sergey Brin, Co-Founder of Google"
+  },
+  {
+    "name": "Paul Graham",
+    "company": "Y Combinator",
+    "icon": "draw",
+    "quote": "“Make something people want. There’s only one thing that is essential for a startup: growth. Everything else you associate with startups follows from growth.”",
+    "author": "— Paul Graham, Co-Founder of Y Combinator"
+  },
+  {
+    "name": "Paul Graham",
+    "company": "Y Combinator",
+    "icon": "code",
+    "quote": "“The best ideas look like toys at first. If an idea seems clever and amusing, but useless, build it anyway. Great revolutions often start as weekend hacks.”",
+    "author": "— Paul Graham, Venture Capitalist & Essayist"
+  },
+  {
+    "name": "Marc Andreessen",
+    "company": "a16z & Netscape",
+    "icon": "public",
+    "quote": "“Software is eating the world. We are in the middle of a dramatic and broad technological shift in which software companies are poised to take over large swathes of the economy.”",
+    "author": "— Marc Andreessen, Co-Founder of Netscape & Andreessen Horowitz"
+  },
+  {
+    "name": "Peter Thiel",
+    "company": "Founders Fund & PayPal",
+    "icon": "trending_up",
+    "quote": "“Zero to One: Every moment in business happens only once. The next Bill Gates will not build an operating system. The next Larry Page won’t make a search engine. Create something new.”",
+    "author": "— Peter Thiel, Founder of PayPal & Palantir"
+  },
+  {
+    "name": "Brian Chesky",
+    "company": "Airbnb",
+    "icon": "home",
+    "quote": "“If you want to create a great product, just focus on 100 people loving it. It’s much better to have 100 people love your product than 1 million people just kind of like it.”",
+    "author": "— Brian Chesky, Co-Founder & CEO of Airbnb"
+  },
+  {
+    "name": "Reed Hastings",
+    "company": "Netflix",
+    "icon": "movie",
+    "quote": "“Do not tolerate brilliant jerks. The cost to teamwork is always too high. Culture is how a firm behaves when nobody is looking.”",
+    "author": "— Reed Hastings, Co-Founder of Netflix"
+  },
+  {
+    "name": "Linus Torvalds",
+    "company": "Linux & Git",
+    "icon": "code",
+    "quote": "“Talk is cheap. Show me the code. Most good programmers do programming because it is fun to program and build things that millions use.”",
+    "author": "— Linus Torvalds, Creator of the Linux Operating System Kernel & Git"
+  },
+  {
+    "name": "Linus Torvalds",
+    "company": "Linux Foundation",
+    "icon": "terminal",
+    "quote": "“Good programmers worry about code. Great programmers worry about data structures and their relationships.”",
+    "author": "— Linus Torvalds, Creator of Linux & Git"
+  },
+  {
+    "name": "John Carmack",
+    "company": "id Software / Keen Technologies",
+    "icon": "sports_esports",
+    "quote": "“Focused, hard work is the real key to success. Keep your eyes on the goal, and just keep taking the next step towards completing it.”",
+    "author": "— John Carmack, Legendary Programmer, Creator of DOOM & Oculus VR Pioneer"
+  },
+  {
+    "name": "Vitalik Buterin",
+    "company": "Ethereum",
+    "icon": "currency_bitcoin",
+    "quote": "“Whereas most technologies tend to automate workers on the periphery doing menial tasks, blockchains and decentralized protocols automate away the center.”",
+    "author": "— Vitalik Buterin, Creator of Ethereum"
+  },
+  {
+    "name": "Naval Ravikant",
+    "company": "AngelList",
+    "icon": "psychology",
+    "quote": "“Code and media are permissionless leverage. They’re the leverage behind the newly rich. You can create software and media that works for you while you sleep.”",
+    "author": "— Naval Ravikant, Founder of AngelList & Philosopher"
+  },
+  {
+    "name": "Patrick Collison",
+    "company": "Stripe",
+    "icon": "payments",
+    "quote": "“Most people underestimate the scale of what is possible and overestimate the difficulty of the next step. Ambition and high execution speed change everything.”",
+    "author": "— Patrick Collison, Co-Founder & CEO of Stripe"
+  },
+  {
+    "name": "Ilya Sutskever",
+    "company": "Safe Superintelligence / OpenAI",
+    "icon": "psychology",
+    "quote": "“If you take a deep neural network, and make it larger, and feed it more data, it will perform better. Compute and scaling are the fundamental fuel of intelligence.”",
+    "author": "— Ilya Sutskever, Co-Founder of OpenAI & Safe Superintelligence Inc. (SSI)"
+  },
+  {
+    "name": "Ilya Sutskever",
+    "company": "Safe Superintelligence",
+    "icon": "auto_awesome",
+    "quote": "“Deep learning is not just another technology; it is a general principle for turning compute and data into solutions for any cognitive task.”",
+    "author": "— Ilya Sutskever, Co-Inventor of AlexNet & Transformer Architectures"
+  },
+  {
+    "name": "Andrej Karpathy",
+    "company": "Eureka Labs / Tesla AI",
+    "icon": "school",
+    "quote": "“The hottest new programming language is English. Large language models allow humans to direct computing using natural language abstraction.”",
+    "author": "— Andrej Karpathy, Former Director of AI at Tesla & Co-Founder of OpenAI"
+  },
+  {
+    "name": "Andrej Karpathy",
+    "company": "Eureka Labs",
+    "icon": "code",
+    "quote": "“Don’t just read about algorithms — build them from scratch. When you implement backpropagation from zero lines of code, true intuition is born.”",
+    "author": "— Andrej Karpathy, Founder of Eureka Labs"
+  },
+  {
+    "name": "Dario Amodei",
+    "company": "Anthropic",
+    "icon": "shield",
+    "quote": "“AI has the potential to compress 50 to 100 years of biological and computational progress into a single decade if built responsibly and rigorously.”",
+    "author": "— Dario Amodei, Co-Founder & CEO of Anthropic (Creators of Claude)"
+  },
+  {
+    "name": "Alex Karp",
+    "company": "Palantir Technologies",
+    "icon": "security",
+    "quote": "“The only thing that really matters in enterprise software is whether the product solves a mission-critical problem that nobody else can solve.”",
+    "author": "— Alex Karp, Co-Founder & CEO of Palantir Technologies"
+  },
+  {
+    "name": "Tim Cook",
+    "company": "Apple",
+    "icon": "devices",
+    "quote": "“Let your joy be in your journey — not in some distant goal. Work hard, stay grounded, and never accept the status quo.”",
+    "author": "— Tim Cook, CEO of Apple"
+  },
+  {
+    "name": "Tim Cook",
+    "company": "Apple",
+    "icon": "lock",
+    "quote": "“Privacy is a fundamental human right. Technology should serve humans on their terms, respecting personal dignity and security.”",
+    "author": "— Tim Cook, Apple CEO"
+  },
+  {
+    "name": "Shantanu Narayen",
+    "company": "Adobe",
+    "icon": "palette",
+    "quote": "“If you can connect the dots between data, creativity, and customer empathy, you can transform an entire industry.”",
+    "author": "— Shantanu Narayen, Chairman & CEO of Adobe"
+  },
+  {
+    "name": "Arvind Krishna",
+    "company": "IBM",
+    "icon": "hub",
+    "quote": "“Hybrid cloud and artificial intelligence are the two essential forces driving enterprise modernization in this decade.”",
+    "author": "— Arvind Krishna, Chairman & CEO of IBM"
+  },
+  {
+    "name": "Chris Lattner",
+    "company": "Modular / Swift / LLVM",
+    "icon": "integration_instructions",
+    "quote": "“Great compilers and developer tools multiply human productivity. Write infrastructure that makes thousands of other developers 10x faster.”",
+    "author": "— Chris Lattner, Creator of LLVM, Clang, Swift & Mojo"
+  },
+  {
+    "name": "Palmer Luckey",
+    "company": "Anduril & Oculus VR",
+    "icon": "hardware",
+    "quote": "“If you want to solve difficult hardware and systems problems, you have to build working prototypes yourself in the garage instead of talking about theory.”",
+    "author": "— Palmer Luckey, Founder of Oculus VR & Anduril Industries"
+  },
+  {
+    "name": "Jack Dorsey",
+    "company": "Block & Twitter",
+    "icon": "tag",
+    "quote": "“Make every detail perfect and limit the number of details to perfect. Simplicity in product design is the hardest discipline.”",
+    "author": "— Jack Dorsey, Co-Founder of Twitter & Block"
+  },
+  {
+    "name": "Drew Houston",
+    "company": "Dropbox",
+    "icon": "folder",
+    "quote": "“Don’t worry about failure; you only have to be right once. Work on problems where the solution simplifies millions of lives every day.”",
+    "author": "— Drew Houston, Co-Founder & CEO of Dropbox"
+  },
+  {
+    "name": "Stewart Butterfield",
+    "company": "Slack",
+    "icon": "chat",
+    "quote": "“Every piece of software is an opinion about how humans should communicate and collaborate. Make your product a joy to use.”",
+    "author": "— Stewart Butterfield, Founder of Slack & Flickr"
+  },
+  {
+    "name": "Arthur Mensch",
+    "company": "Mistral AI",
+    "icon": "bolt",
+    "quote": "“Open weights, lean architectures, and rapid iteration allow small, highly skilled engineering teams to rival tech giants in frontier AI models.”",
+    "author": "— Arthur Mensch, Co-Founder & CEO of Mistral AI"
+  },
+  {
+    "name": "Greg Brockman",
+    "company": "OpenAI",
+    "icon": "tune",
+    "quote": "“The discipline of engineering is taking something that is seemingly impossible or fragile and making it reliable, scalable, and reproducible.”",
+    "author": "— Greg Brockman, Co-Founder & President of OpenAI"
+  },
+  {
+    "name": "Mira Murati",
+    "company": "AI Innovator",
+    "icon": "psychology",
+    "quote": "“Bringing frontier AI to the public requires combining safety, user feedback, and relentless engineering rigor. Iterative deployment is essential.”",
+    "author": "— Mira Murati, Former Chief Technology Officer at OpenAI"
+  },
+  {
+    "name": "Travis Kalanick",
+    "company": "Uber",
+    "icon": "local_taxi",
+    "quote": "“Fear is the disease. Hustle is the antidote. Whatever you do, build with urgency and be relentless in executing your vision.”",
+    "author": "— Travis Kalanick, Co-Founder of Uber"
+  },
+  {
+    "name": "Brian Armstrong",
+    "company": "Coinbase",
+    "icon": "account_balance_wallet",
+    "quote": "“Building in a nascent and volatile technology domain requires ignoring the daily noise and focusing purely on product utility for real users.”",
+    "author": "— Brian Armstrong, Co-Founder & CEO of Coinbase"
+  },
+  {
+    "name": "Nat Friedman",
+    "company": "GitHub / AI Grants",
+    "icon": "terminal",
+    "quote": "“The velocity of an engineering team is the single most predictive metric of long-term software success. Ship constantly and learn from user usage.”",
+    "author": "— Nat Friedman, Former CEO of GitHub"
+  },
+  {
+    "name": "Daniel Gross",
+    "company": "AI Investor / Cue",
+    "icon": "trending_up",
+    "quote": "“The greatest founders are not just smart; they are relentlessly resourceful. They find a way through closed doors when others give up.”",
+    "author": "— Daniel Gross, AI Investor & Entrepreneur"
+  },
+  {
+    "name": "Elon Musk",
+    "company": "Neuralink",
+    "icon": "biotech",
+    "quote": "“Constantly seek criticism. A well-thought-out critique of whatever you’re doing is as valuable as any gold.”",
+    "author": "— Elon Musk, Co-Founder of Neuralink & OpenAI"
+  },
+  {
+    "name": "Elon Musk",
+    "company": "Tesla",
+    "icon": "electric_car",
+    "quote": "“Engineering is the closest thing to magic that exists in the world. You envision something in your mind and then manifest it into physical reality.”",
+    "author": "— Elon Musk, Chief Product Architect at Tesla"
+  },
+  {
+    "name": "Jeff Bezos",
+    "company": "Amazon",
+    "icon": "timer",
+    "quote": "“Day 1 is about obsessing over customers, embracing powerful trends like AI and cloud computing, and resisting complacency. Day 2 is stasis, followed by irrelevance.”",
+    "author": "— Jeff Bezos, Founder of Amazon"
+  },
+  {
+    "name": "Jeff Bezos",
+    "company": "Blue Origin",
+    "icon": "military_tech",
+    "quote": "“You don’t choose your passions; your passions choose you. Follow what genuinely fascinates you, because mastery takes decades of devotion.”",
+    "author": "— Jeff Bezos, Blue Origin Founder"
+  },
+  {
+    "name": "Jensen Huang",
+    "company": "NVIDIA",
+    "icon": "speed",
+    "quote": "“Building a company that invents brand-new computing platforms requires enduring decades of zero market size. You must believe in the mathematics before the world does.”",
+    "author": "— Jensen Huang, Founder of NVIDIA"
+  },
+  {
+    "name": "Jensen Huang",
+    "company": "NVIDIA Omniverse",
+    "icon": "view_in_ar",
+    "quote": "“Physical AI and robotics will be the next frontier where artificial intelligence leaves the digital realm and interacts with the physical world.”",
+    "author": "— Jensen Huang, CEO of NVIDIA"
+  },
+  {
+    "name": "Steve Jobs",
+    "company": "Apple",
+    "icon": "brush",
+    "quote": "“Simple can be harder than complex: You have to work hard to get your thinking clean to make it simple. But it’s worth it in the end because once you get there, you can move mountains.”",
+    "author": "— Steve Jobs, Apple Co-Founder"
+  },
+  {
+    "name": "Bill Gates",
+    "company": "Microsoft",
+    "icon": "school",
+    "quote": "“The advance of technology is based on making it fit in so that you don’t even notice it, so it’s part of everyday life.”",
+    "author": "— Bill Gates, Microsoft Founder"
+  },
+  {
+    "name": "Sam Altman",
+    "company": "OpenAI",
+    "icon": "lightbulb",
+    "quote": "“Optimism, obsession, self-belief, raw horsepower and personal connections are how things get started. Compound interest applies to your learning and network too.”",
+    "author": "— Sam Altman, OpenAI CEO"
+  },
+  {
+    "name": "Satya Nadella",
+    "company": "Microsoft",
+    "icon": "rocket",
+    "quote": "“Don’t be afraid to take on hard problems. Hard problems create the greatest opportunities for lasting technological value.”",
+    "author": "— Satya Nadella, Microsoft Chairman & CEO"
+  },
+  {
+    "name": "Sundar Pichai",
+    "company": "Google",
+    "icon": "groups",
+    "quote": "“A person who is happy is not because everything is right in his life, He is happy because his attitude towards everything in his life is right. Stay curious and constructive.”",
+    "author": "— Sundar Pichai, CEO of Google & Alphabet"
+  },
+  {
+    "name": "Mark Zuckerberg",
+    "company": "Meta",
+    "icon": "view_in_ar",
+    "quote": "“Ideas don’t come out fully formed. They only become clear as you work on them. You just have to get started.”",
+    "author": "— Mark Zuckerberg, Meta Founder & CEO"
+  },
+  {
+    "name": "Linus Torvalds",
+    "company": "Linux",
+    "icon": "terminal",
+    "quote": "“Intelligence is the ability to avoid doing work, yet getting the work done. Automate repetitive tasks and let computers do what they do best.”",
+    "author": "— Linus Torvalds, Creator of Linux"
+  },
+  {
+    "name": "Andrew Ng",
+    "company": "Coursera",
+    "icon": "auto_stories",
+    "quote": "“In the era of AI, continuous learning is your greatest asset. Spend your Saturdays learning new frameworks, reading arXiv papers, and pushing code.”",
+    "author": "— Andrew Ng, AI Educator & Founder of Coursera"
+  },
+  {
+    "name": "Demis Hassabis",
+    "company": "Google DeepMind",
+    "icon": "psychology",
+    "quote": "“Treat life like a game of chess: look five moves ahead, identify the critical bottlenecks, and position your pieces where the future is heading.”",
+    "author": "— Demis Hassabis, Nobel Laureate in Chemistry & DeepMind CEO"
+  },
+  {
+    "name": "Paul Graham",
+    "company": "Y Combinator",
+    "icon": "rocket_launch",
+    "quote": "“Do things that don’t scale. Manually recruit users, talk to them personally, and delight them one by one until momentum carries you forward.”",
+    "author": "— Paul Graham, Y Combinator Co-Founder"
+  },
+  {
+    "name": "Peter Thiel",
+    "company": "Founders Fund",
+    "icon": "insights",
+    "quote": "“What important truth do very few people agree with you on? A great business and breakthrough technology is always built on a hidden truth about the world.”",
+    "author": "— Peter Thiel, Co-Founder of PayPal & Palantir"
+  },
+  {
+    "name": "Naval Ravikant",
+    "company": "AngelList",
+    "icon": "psychology",
+    "quote": "“Specific knowledge cannot be taught, but it can be learned. Follow your genuine intellectual curiosity rather than whatever is currently hot.”",
+    "author": "— Naval Ravikant, Tech Philosopher"
+  },
+  {
+    "name": "Guido van Rossum",
+    "company": "Python",
+    "icon": "code",
+    "quote": "“Python is an experiment in how much freedom programmers need. Too much freedom and nobody can read another’s code; too little and expressiveness is lost. Beautiful is better than ugly.”",
+    "author": "— Guido van Rossum, Creator of Python Programming Language"
+  },
+  {
+    "name": "Bjarne Stroustrup",
+    "company": "C++",
+    "icon": "memory",
+    "quote": "“There are only two kinds of languages: the ones people complain about and the ones nobody uses. Build for performance and real-world systems.”",
+    "author": "— Bjarne Stroustrup, Creator of C++"
+  },
+  {
+    "name": "Ken Thompson",
+    "company": "UNIX & Go",
+    "icon": "terminal",
+    "quote": "“One of my most productive days was throwing away 1,000 lines of code. Simplicity is a prerequisite for reliability.”",
+    "author": "— Ken Thompson, Turing Award Laureate & Co-Creator of UNIX & Go"
+  },
+  {
+    "name": "James Gosling",
+    "company": "Java",
+    "icon": "coffee",
+    "quote": "“If you want to understand how a complex system works, write a small program to probe it. Code is the most rigorous form of inquiry.”",
+    "author": "— James Gosling, Father of the Java Programming Language"
+  },
+  {
+    "name": "Dennis Ritchie",
+    "company": "C Language & UNIX",
+    "icon": "developer_board",
+    "quote": "“UNIX is very simple, it just needs a genius code architecture to understand the simplicity. Keep tools composable and modular.”",
+    "author": "— Dennis Ritchie, Creator of C Language & Co-Creator of UNIX"
+  },
+  {
+    "name": "Marc Benioff",
+    "company": "Salesforce",
+    "icon": "cloud",
+    "quote": "“The secret to successful hiring is this: look for the people who want to change the world. Passion and purpose always outperform mere skill.”",
+    "author": "— Marc Benioff, Co-Founder & CEO of Salesforce"
+  },
+  {
+    "name": "Werner Vogels",
+    "company": "Amazon AWS",
+    "icon": "cloud_sync",
+    "quote": "“Everything fails, all the time. Design resilient distributed systems that embrace failure and recover automatically with zero human intervention.”",
+    "author": "— Dr. Werner Vogels, VP & Chief Technology Officer, Amazon.com"
+  },
+  {
+    "name": "Radia Perlman",
+    "company": "Spanning Tree Protocol",
+    "icon": "lan",
+    "quote": "“Start off with the problem and solve it cleanly. Don’t start off with a complex mechanism and try to figure out what it can solve.”",
+    "author": "— Radia Perlman, Mother of the Internet & Inventor of Spanning Tree Protocol (STP)"
+  },
+  {
+    "name": "Barbara Liskov",
+    "company": "MIT / Turing Laureate",
+    "icon": "architecture",
+    "quote": "“Abstraction is the single most powerful tool in computing. It lets humans build cathedral-scale software without getting crushed by detail.”",
+    "author": "— Barbara Liskov, Turing Award Laureate & Data Abstraction Pioneer"
+  },
+  {
+    "name": "Alan Kay",
+    "company": "Xerox PARC / Smalltalk",
+    "icon": "computer",
+    "quote": "“The best way to predict the future is to invent it. People who are really serious about software should make their own hardware.”",
+    "author": "— Alan Kay, Turing Award Laureate & Pioneer of Personal Computing"
+  }
+]

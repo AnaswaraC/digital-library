@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "International Conference on Advanced Computing & Intelligent Systems (ICACIS 2026)",
+    "type": "Conference",
+    "date": "December 18-20, 2026",
+    "venue": "F-Block Auditorium, PSG College of Technology",
+    "desc": "Flagship biennial conference bringing together global researchers in Artificial Intelligence, Quantum Computing, and Distributed Systems.",
+    "status": "Upcoming",
+    "registration_link": "javascript:openModal('symposium-modal')"
+  },
+  {
+    "id": 2,
+    "title": "National Workshop on LLM Engineering & Agentic AI Architectures",
+    "type": "Workshop",
+    "date": "November 28-29, 2026",
+    "venue": "CSE Department Research Lab (E-302)",
+    "desc": "Hands-on technical workshop on building RAG pipelines, fine-tuning open-weights models, and deploying multi-agent swarms.",
+    "status": "Upcoming",
+    "registration_link": "javascript:openModal('symposium-modal')"
+  },
+  {
+    "id": 3,
+    "title": "Faculty Development Programme (FDP) on High Performance Computing",
+    "type": "FDP",
+    "date": "October 14-19, 2026",
+    "venue": "PSG Tech HPC Center",
+    "desc": "AICTE-sponsored one-week national training program on GPU acceleration, CUDA programming, and MPI distributed clusters.",
+    "status": "Completed",
+    "report_link": "javascript:openModal('symposium-modal')",
+    "registration_link": "javascript:openModal('symposium-modal')"
+  },
+  {
+    "id": 4,
+    "title": "INVENTE 2026 - Annual National CSE Technical Symposium & Hackathon",
+    "type": "Symposium",
+    "date": "September 22-23, 2026",
+    "venue": "GRD Auditorium & CSE Labs",
+    "desc": "36-hour flagship hackathon with 600+ student participants across South India competing in Web3, AI, and Cybersecurity.",
+    "status": "Completed",
+    "report_link": "javascript:openModal('symposium-modal')",
+    "registration_link": "javascript:openModal('symposium-modal')"
+  }
+]
