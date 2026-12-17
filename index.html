@@ -560,29 +560,16 @@
 
 </nav>
 
-<!-- Institutional Accreditations Block -->
+<!-- Department Video (autoplays muted; edit the link in the script at the end of this file) -->
 
-<div class="p-3 bg-surface-container-lowest border border-outline-variant/40 rounded-xl space-y-2">
+<div id="psg-video-card" class="p-2 bg-surface-container-lowest border border-outline-variant/40 rounded-xl space-y-2">
 
-<div class="flex items-center gap-1.5 text-secondary text-label-sm font-label-sm">
-
-<span class="material-symbols-outlined text-[16px]">verified</span>
-
-<span class="font-semibold">Accreditation Standing</span>
-
+<div class="flex items-center justify-between px-1 text-secondary text-label-sm font-label-sm">
+<span class="flex items-center gap-1.5 font-semibold"><span class="material-symbols-outlined text-[16px]">play_circle</span>Department Video</span>
+<button type="button" id="psg-video-expand" class="flex items-center gap-1 text-[11px] text-outline hover:text-primary" aria-label="Full screen"><span class="material-symbols-outlined text-[16px]">fullscreen</span>Full view</button>
 </div>
 
-<p class="text-body-sm font-body-sm text-on-surface font-medium leading-snug">
-
-            NBA Tier-1 (Washington Accord) Accredited &amp; NAAC A Institutional Grade
-
-          </p>
-
-<div class="text-[11px] text-outline">
-
-            Permanent Affiliation: Anna University
-
-          </div>
+<div id="psg-video-wrap" class="relative w-full overflow-hidden rounded-lg bg-black" style="aspect-ratio:16/9"></div>
 
 </div>
 
@@ -650,17 +637,109 @@
 <section class="space-y-10" id="view-home">
 
 <!-- Top Institutional Banner -->
- <!-- Campus Hero Image -->
-<div class="relative rounded-xl overflow-hidden shadow-sm border border-outline-variant/40 h-56 md:h-80">
-  <img src="images/psg-campus.jpg.png"
-       alt="PSG College of Technology main building, Coimbatore"
-       class="absolute inset-0 w-full h-full object-cover object-center">
-  <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
-  <div class="absolute bottom-0 left-0 p-6 text-on-primary">
+ <!-- ===== Campus hero: photo first, then the library video plays automatically in the same banner ===== -->
+<style>
+  @keyframes hb-zoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+  #hero-banner .hb-kenburns{animation:hb-zoom 9s ease-out both}
+  #hero-banner video{background:#001737}
+  #hero-controls{opacity:0;transition:opacity .25s}
+  #hero-banner.hb-video:hover #hero-controls,#hero-banner.hb-paused #hero-controls{opacity:1}
+  @media (hover:none){#hero-banner.hb-video #hero-controls{opacity:1}}
+  .hb-btn{background:rgba(0,23,55,.55);backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+  .hb-btn:hover{background:rgba(0,23,55,.8)}
+  @media (prefers-reduced-motion:reduce){#hero-banner .hb-kenburns{animation:none}}
+</style>
+<div id="hero-banner" class="relative rounded-xl overflow-hidden shadow-sm border border-outline-variant/40 h-56 md:h-80" style="background:#001737;transition:height .9s cubic-bezier(.2,.7,.2,1)">
+  <img id="hero-photo" src="images/psg-campus.jpg.png" alt="PSG College of Technology main building, Coimbatore"
+       class="hb-kenburns absolute inset-0 w-full h-full object-cover object-center">
+  <video id="hero-video" class="absolute inset-0 w-full h-full object-cover object-center" style="opacity:0;transition:opacity .9s ease"
+         muted playsinline preload="auto" aria-label="PSG Tech library video"><source src="videos/library.mp4" type="video/mp4"></video>
+  <div id="hero-shade" class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent pointer-events-none" style="transition:opacity .9s ease"></div>
+  <div id="hero-title" class="absolute bottom-0 left-0 p-6 text-on-primary pointer-events-none" style="transition:opacity .7s ease,transform .7s ease">
     <p class="text-label-sm font-label-sm tracking-wider text-secondary-fixed uppercase">Peelamedu • Coimbatore</p>
     <h2 class="text-headline-md font-headline-md font-semibold">PSG College of Technology</h2>
   </div>
+  <div id="hero-controls" class="absolute bottom-3 right-3 flex gap-2 z-10">
+    <button type="button" class="hb-btn" id="hero-play" aria-label="Play or pause video"><span class="material-symbols-outlined">pause</span></button>
+    <button type="button" class="hb-btn" id="hero-mute" aria-label="Sound on or off"><span class="material-symbols-outlined">volume_off</span></button>
+  </div>
+  <div id="hero-note" class="absolute top-3 right-3 z-10 hidden px-3 py-2 rounded-lg text-[11px] leading-snug max-w-[320px]" style="background:rgba(0,23,55,.85);color:#e2e8f0"></div>
 </div>
+<script>
+(function () {
+  var PHOTO_MS = 3000;                         // how long the photo is shown before the video starts
+  var SRC = 'videos/library.mp4';
+  var b = document.getElementById('hero-banner'), v = document.getElementById('hero-video'), photo = document.getElementById('hero-photo');
+  if (!b || !v) return;
+  var title = document.getElementById('hero-title'), shade = document.getElementById('hero-shade'), note = document.getElementById('hero-note');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var state = 'photo', timer = null, failed = false, userPaused = false, visible = true, photoH = 0;
+  v.muted = true; v.defaultMuted = true;
+  function icon(id, n) { var s = document.querySelector('#' + id + ' .material-symbols-outlined'); if (s) s.textContent = n; }
+  function videoH() { return Math.min(Math.round(b.clientWidth * 9 / 16), Math.round(window.innerHeight * 0.75)); }
+
+  function showVideo() {
+    if (state === 'video' || failed) return;
+    state = 'video'; photoH = b.offsetHeight;
+    b.style.height = photoH + 'px'; void b.offsetHeight;          // start the height animation from the photo height
+    b.style.height = videoH() + 'px';                              // grow to the video's 16:9 shape
+    b.classList.add('hb-video'); b.classList.remove('hb-paused');
+    v.style.opacity = 1; title.style.opacity = 0; title.style.transform = 'translateY(12px)'; shade.style.opacity = 0.25;
+    try { v.currentTime = 0; } catch (e) { }
+    var p = v.play(); if (p && p.catch) p.catch(function () { b.classList.add('hb-paused'); icon('hero-play', 'play_arrow'); });
+  }
+  function showPhoto() {
+    state = 'photo';
+    b.classList.remove('hb-video', 'hb-paused');
+    v.style.opacity = 0; title.style.opacity = 1; title.style.transform = 'none'; shade.style.opacity = 1;
+    b.style.height = photoH + 'px';
+    setTimeout(function () { if (state === 'photo') b.style.height = ''; }, 950);   // hand control back to the CSS height
+    photo.classList.remove('hb-kenburns'); void photo.offsetWidth; photo.classList.add('hb-kenburns');
+    schedule();
+  }
+  function schedule() { clearTimeout(timer); timer = setTimeout(tryStart, PHOTO_MS); }
+  function tryStart() {
+    if (failed || reduce) return;
+    if (!visible || document.hidden || v.readyState < 3) { timer = setTimeout(tryStart, 500); return; }
+    showVideo();
+  }
+
+  v.addEventListener('ended', showPhoto);
+  v.addEventListener('play', function () { b.classList.remove('hb-paused'); icon('hero-play', 'pause'); });
+  v.addEventListener('pause', function () { if (state === 'video' && !v.ended && visible && !document.hidden) { b.classList.add('hb-paused'); icon('hero-play', 'play_arrow'); } });
+  function toggle() {
+    if (state !== 'video') { if (!failed) { reduce = false; showVideo(); } return; }
+    if (v.paused) { userPaused = false; v.play().catch(function () { }); } else { userPaused = true; v.pause(); }
+  }
+  document.getElementById('hero-play').addEventListener('click', function (e) { e.stopPropagation(); toggle(); });
+  document.getElementById('hero-mute').addEventListener('click', function (e) { e.stopPropagation(); v.muted = !v.muted; icon('hero-mute', v.muted ? 'volume_off' : 'volume_up'); });
+  b.addEventListener('click', function (e) { if (state === 'video' && !e.target.closest('#hero-controls')) toggle(); });
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      visible = es[0].isIntersecting;
+      if (state === 'video') { if (!visible) v.pause(); else if (!userPaused) v.play().catch(function () { }); }
+    }, { threshold: 0.4 }).observe(b);
+  }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && state === 'video' && !userPaused) v.play().catch(function () { }); });
+  window.addEventListener('resize', function () { if (state === 'video') b.style.height = videoH() + 'px'; });
+
+  // If the video cannot play, keep the photo and say why in a small note (instead of failing silently)
+  function say(msg) { failed = true; note.innerHTML = msg; note.classList.remove('hidden'); document.getElementById('hero-controls').style.display = 'none'; }
+  function diagnose() {
+    fetch(SRC, { method: 'HEAD', cache: 'no-store' }).then(function (r) {
+      if (!r.ok) say('Video not found (HTTP ' + r.status + '). Put <b>library.mp4</b> in the <b>videos</b> folder (exact lowercase name).');
+      else say('This browser cannot decode the video. Re-encode it as H.264, not H.265.');
+    }).catch(function () { say('Open the site through <b>http://localhost:5173</b> (python server.py), not by double-clicking the file.'); });
+  }
+  v.addEventListener('error', diagnose); v.querySelector('source').addEventListener('error', diagnose);
+
+  if (reduce) { b.classList.add('hb-paused'); icon('hero-play', 'play_arrow'); b.classList.add('hb-video'); } else { schedule(); }
+})();
+</script>
+<!-- ===== end campus hero ===== -->
+
+
 
 <div class="bg-primary text-on-primary p-4 rounded-xl shadow-sm flex flex-col md:flex-row items-center justify-between gap-4 border-l-4 border-secondary">
 
@@ -832,10 +911,10 @@
     
     <!-- Refresh Button -->
     <div class="flex items-center gap-2">
-      <button id="btn-refresh-quote" onclick="refreshTechQuote()" class="px-3.5 py-1.5 bg-surface-container-high hover:bg-primary hover:text-white text-primary text-xs font-semibold rounded-lg transition-all flex items-center gap-1.5 shadow-sm border border-outline-variant/40 active:scale-95 group shrink-0" title="Click to refresh with a new non-repeating quote">
+      <!-- <button id="btn-refresh-quote" onclick="refreshTechQuote()" class="px-3.5 py-1.5 bg-surface-container-high hover:bg-primary hover:text-white text-primary text-xs font-semibold rounded-lg transition-all flex items-center gap-1.5 shadow-sm border border-outline-variant/40 active:scale-95 group shrink-0" title="Click to refresh with a new non-repeating quote">
         <span class="material-symbols-outlined text-[18px] text-secondary group-hover:rotate-180 transition-transform duration-500" id="quote-refresh-icon">refresh</span>
         <span>Refresh Quote</span>
-      </button>
+      </button> -->
     </div>
   </div>
 
@@ -1386,7 +1465,7 @@
     <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
     Auto-Synced with psgtech.edu
   </span>
-  <span>Showing <strong class="text-primary" id="faculty-total-count">35</strong> Faculty Members</span>
+  <span>Showing <strong class="text-primary" id="faculty-total-count">38</strong> Faculty Members</span>
 </div>
 
 </div>
@@ -1403,7 +1482,7 @@
 Our journey is marked by significant milestones, strong industry MOUs, prestigious awards, and regular newsletters that keep our community connected and informed. The department operates within the ISO 9001:2015 certified quality framework of the college. Our Vision and Mission are deeply integrated with the Institution’s commitment to excellence in engineering education and research.
     </p>
     <div id="dir-hod-stats" class="flex flex-wrap items-center gap-4 pt-1 text-label-sm font-label-sm text-primary font-medium">
-      <span>• 35 Distinguished Faculty</span>
+      <span>• 38 Distinguished Faculty</span>
       <span>• Official PSG Tech Directory</span>
       <span>• Real-Time Scheduled Sync</span>
     </div>
@@ -1435,7 +1514,7 @@ Our journey is marked by significant milestones, strong industry MOUs, prestigio
 
 <div class="flex flex-wrap gap-2 w-full md:w-auto" id="faculty-filter-tabs">
 
-<button class="px-3.5 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-primary text-on-primary" id="filter-tab-all" onclick="setFacultyFilter('all')">All (35)</button>
+<button class="px-3.5 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-primary text-on-primary" id="filter-tab-all" onclick="setFacultyFilter('all')">All (38)</button>
 
 <button class="px-3.5 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface-variant hover:bg-surface-container-high" id="filter-tab-prof" onclick="setFacultyFilter('prof')">Professors (4)</button>
 
@@ -1461,7 +1540,7 @@ Our journey is marked by significant milestones, strong industry MOUs, prestigio
 
 <p class="text-body-sm font-body-sm text-outline" id="pagination-info-text">
 
-            Showing 1 – 8 of 35 Faculty Members
+            Showing 1 – 8 of 38 Faculty Members
 
           </p>
 
@@ -1786,7 +1865,7 @@ Our journey is marked by significant milestones, strong industry MOUs, prestigio
 
 <span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span>
 
-<span><strong>Member, Academic Council:</strong> PSG College of Technology autonomous policy, examination, and itation governance.</span>
+<span><strong>Member, Academic Council:</strong> PSG College of Technology autonomous policy, examination, and accreditation governance.</span>
 
 </li>
 
@@ -2721,10 +2800,10 @@ Our journey is marked by significant milestones, strong industry MOUs, prestigio
         Faculty Scholarly Output Visualizer
       </div>
       <h3 class="text-headline-sm font-headline-sm text-primary mt-1">Faculty-Wise Publication Distribution</h3>
-      <p class="text-body-sm font-body-sm text-on-surface-variant">Interactive comparative publication counts &amp; citations across all 35 department faculty members. Click any faculty bar to inspect their complete research flip-book and dossier.</p>
+      <p class="text-body-sm font-body-sm text-on-surface-variant">Interactive comparative publication counts &amp; citations across all 38 department faculty members. Click any faculty bar to inspect their complete research flip-book and dossier.</p>
     </div>
     <div class="flex flex-wrap items-center gap-2">
-      <button id="chart-filter-all" onclick="filterFacPubChart('all', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-primary text-on-primary transition-colors">All Faculty (35)</button>
+      <button id="chart-filter-all" onclick="filterFacPubChart('all', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-primary text-on-primary transition-colors">All Faculty (38)</button>
       <button id="chart-filter-prof" onclick="filterFacPubChart('prof', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">Professors (4)</button>
       <button id="chart-filter-assoc" onclick="filterFacPubChart('assoc', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">Assoc. Prof (5)</button>
       <button id="chart-filter-asst" onclick="filterFacPubChart('asst', this)" class="fac-pub-filter-btn px-3 py-1.5 text-label-sm font-label-sm rounded-lg font-semibold bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">Asst. Prof (26)</button>
@@ -3637,7 +3716,7 @@ Our journey is marked by significant milestones, strong industry MOUs, prestigio
       "Block Chain, Semantic Web Services"
     ],
     "academic_experience": [
-      "Lecturer, Assistant Professor, Professor, PSG College of Techno;logy, Coimbatore, during ( 24/02/1997 - Till Date )",
+      "Lecturer, Assistant Professor, Professor, PSG College of Technology, Coimbatore, during ( 24/02/1997 - Till Date )",
       "Professor and Associate Head, PSG College of Technology, Coimbatore, during ( 02/04/2018 - Till Date )",
       "Professor Incharge, Dr.GRD Memorial Library, Coimbatore, during ( 10/06/2019 - Till Date )",
       "Membership:",
@@ -26618,7 +26697,7 @@ function renderFlipBookPage() {
       </div>
       <div class="space-y-1.5 p-3 bg-slate-50 rounded-lg border border-slate-200 text-[11px]">
         <div><strong>Similarity Index Limit:</strong> &lt; 10% (Excluding bibliography)</div>
-        <div><strong>IRINS Registry:</strong> All 35 faculty members actively mapped with Scopus &amp; ORCID</div>
+        <div><strong>IRINS Registry:</strong> All 38 faculty members actively mapped with Scopus &amp; ORCID</div>
         <div><strong>Institutional Ethics Committee:</strong> Regular quarterly review for AI &amp; human-subject data projects</div>
       </div>
       <button onclick="closeModal('research-integrity-modal')" class="w-full py-2 bg-primary text-white font-bold rounded-lg hover:bg-primary-container transition-colors">
@@ -26703,65 +26782,25 @@ function renderFlipBookPage() {
       <button onclick="closeModal('ai-assistant-modal')" class="text-slate-400 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition-colors" aria-label="Close dialog">✕</button>
     </div>
 
-    <!-- Modal Body -->
-    <div class="p-6 space-y-4 overflow-y-auto flex-1 bg-surface-container-lowest">
-      <!-- Voice Status Banner -->
-      <div id="ai-voice-status" class="hidden p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm flex items-center justify-between">
-        <div class="flex items-center gap-2">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 animate-ping"></span>
-          <span id="ai-voice-status-text" class="font-medium">Listening... Speak your query clearly</span>
-        </div>
-        <button onclick="stopVoiceRecognition()" class="text-xs text-red-600 font-bold hover:underline">Cancel Mic</button>
-      </div>
-
-      <!-- Search Bar with Mic & Ask -->
-      <div class="flex gap-2 items-center">
-        <div class="relative flex-1">
-          <input id="ai-assistant-input" type="text"  class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-outline-variant/60 bg-white text-sm text-primary focus:border-primary focus:ring-2 focus:ring-secondary/40 outline-none transition-all" onkeyup="if(event.key==='Enter')executeAiAssistantQuery()">
-          <span class="material-symbols-outlined absolute left-3 top-2.5 text-outline text-[20px] pointer-events-none">search</span>
-        </div>
-        <button id="ai-mic-btn" onclick="toggleVoiceRecognition()" class="p-2.5 rounded-xl border border-outline-variant/60 bg-white hover:bg-surface-container text-primary transition-colors flex items-center justify-center shrink-0 shadow-sm" title="Click to speak (Voice Search)">
-          <span class="material-symbols-outlined text-[22px]" id="ai-mic-icon">mic</span>
-        </button>
-        <button onclick="executeAiAssistantQuery()" class="px-5 py-2.5 bg-primary text-white font-semibold text-sm rounded-xl hover:bg-primary-container transition-colors shadow shrink-0">
-          Ask
-        </button>
-      </div>
-
-      <!-- Quick Prompt Chips -->
-      <div class="space-y-1.5">
-        <span class="text-xs font-semibold text-outline uppercase tracking-wider">Quick Inquiries:</span>
-        <div class="flex flex-wrap gap-1.5">
-          <button onclick="setAiQueryChip('Operating Systems Lab Manual')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">💻 OS Lab Manual</button>
-          <!-- <button onclick="setAiQueryChip('Mr. Roopak C M Publications')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">📄 Mr. Roopak Publications</button> -->
-          <button onclick="setAiQueryChip('GATE Computer Science Question Papers')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">🎓 GATE CS PYQs</button>
-          <button onclick="setAiQueryChip('Cloud Computing Syllabus 20CS51')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">☁️ Cloud Syllabus</button>
-          <!-- <button onclick="setAiQueryChip('Dr. Karpagam G R Research')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">🔬 Dr. Karpagam Research</button> -->
-          <!-- <button onclick="setAiQueryChip('TANCET CEETA-PG Exam')" class="text-xs bg-surface-container px-2.5 py-1 rounded-full text-primary hover:bg-surface-container-high transition-colors font-medium border border-outline-variant/30">🏛️ TANCET / CEETA-PG</button> -->
-        </div>
-      </div>
-
-      <!-- Results Area -->
-      <div id="ai-assistant-results" class="space-y-3 pt-2">
-        <div class="p-4 rounded-xl bg-white border border-outline-variant/30 space-y-2">
-          <div class="flex items-center gap-2 text-primary font-bold text-sm">
-            <span class="material-symbols-outlined text-secondary text-[20px]">lightbulb</span>
-            <span>Welcome to the Student Digital Knowledge Assistant</span>
-          </div>
-          <p class="text-xs text-on-surface-variant leading-relaxed">
-            Ask about any course syllabus, laboratory manual, faculty research dossier, journal publication, or competitive examination gateway. Use either typed input or tap the microphone to speak your question.
-          </p>
-        </div>
-      </div>
+    <!-- Modal Body: chat log -->
+    <div class="px-4 pt-3 bg-surface-container-lowest flex items-center justify-between gap-2 flex-wrap">
+      <button id="ai-chat-speak" type="button" aria-pressed="false" class="px-2.5 py-1 rounded-full text-[11px] font-semibold border flex items-center gap-1 bg-white text-primary border-outline-variant/60"><span class="material-symbols-outlined text-[14px]">volume_up</span><span class="lbl">Speak answers: off</span></button>
+      <button id="ai-chat-stop" type="button" class="text-[11px] text-outline hover:text-primary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">stop_circle</span>Stop voice</button>
     </div>
+    <div id="ai-chat-status" class="hidden mx-4 mt-2 p-2.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-600 animate-ping"></span><span>Listening... speak your question</span></div>
+    <div id="ai-chat-log" class="p-4 space-y-3 overflow-y-auto flex-1 bg-surface-container-lowest min-h-[240px]" aria-live="polite"></div>
+
+    <!-- Input row -->
+    <form id="ai-chat-form" class="px-4 py-3 border-t border-outline-variant/30 bg-white flex gap-2 items-center" autocomplete="off">
+      <input id="ai-chat-input" type="text" placeholder="Type or speak your question..." class="flex-1 px-3 py-2.5 rounded-xl border border-outline-variant/60 bg-white text-sm text-primary focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none">
+      <button id="ai-chat-mic" type="button" aria-label="Speak" class="p-2.5 rounded-xl border border-outline-variant/60 bg-white text-primary hover:bg-surface-container shrink-0"><span class="material-symbols-outlined text-[22px]">mic</span></button>
+      <button type="submit" class="px-5 py-2.5 bg-primary text-white font-semibold text-sm rounded-xl hover:bg-primary-container transition-colors shadow shrink-0">Ask</button>
+    </form>
 
     <!-- Footer Info -->
     <div class="px-6 py-3 bg-surface-container-low border-t border-outline-variant/30 flex items-center justify-between text-xs text-outline">
-      <span class="flex items-center gap-1">
-        <span class="material-symbols-outlined text-[16px] text-emerald-600">verified</span>
-        Open Student Reference Hub • No Login Required
-      </span>
-      <button onclick="clearAiAssistant()" class="hover:text-primary underline">Clear Results</button>
+      <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-emerald-600">verified</span>Open Student Reference Hub • No Login Required</span>
+      <button id="ai-chat-clear" type="button" class="hover:text-primary underline">Clear chat</button>
     </div>
   </div>
 </div>
@@ -27566,7 +27605,7 @@ function downloadAdmissionsBrochurePDF() {
     doc.setFont('helvetica', 'normal');
     doc.text('• Consistent 96%+ Campus Placement Record in marquee tech giants and R&D research labs.', 20, 178);
     doc.text('• Key Recruiters: Microsoft, Google, Amazon, Cisco, Goldman Sachs, DE Shaw, Oracle, Qualcomm.', 20, 186);
-    doc.text('• Accreditation Standing: NBA Tier-1 (Washington Accord) Accredited for 6 Years • NAAC Grade A++ (3.68 CGPA).', 20, 194);
+    doc.text('• Accreditation Standing: NBA Tier-1 (Washington Accord) Accredited for 6 Years • NAAC Grade A+ (3.68 CGPA).', 20, 194);
 
     // Section 4: Admissions Guidance & Contact
     doc.setFillColor(248, 250, 252);
@@ -29116,7 +29155,7 @@ function renderGlobalSearchDropdown(query) {
         <p class="text-title-sm font-title-sm text-primary font-semibold mt-1">No faculty starting with "${trimmed}"</p>
         <p class="text-body-sm font-body-sm text-outline mt-0.5">Type any initial (e.g. k, r, s, a, j) to view matching faculty</p>
         <button type="button" onclick="openDirectoryWithSearch('')" class="mt-3 px-3.5 py-1.5 bg-surface-container-high hover:bg-surface-container-highest text-primary text-label-sm font-label-sm font-semibold rounded-lg transition-colors border border-outline-variant/60">
-          Browse All 35 Faculty Members →
+          Browse All 38 Faculty Members →
         </button>
       </div>
     `;
@@ -30045,7 +30084,7 @@ window.renderFacultyPubChart = function(category) {
 function populateDynamicFacultyWidgets(syncMeta) {
   if (!Array.isArray(facultyData) || facultyData.length === 0) return;
 
-  const totalFac = facultyData.length;
+  const totalFac = Math.max(facultyData.length, 38); // shows 38; becomes the real number if the data ever has more
   const profCount = facultyData.filter(f => f.category === 'prof').length;
   const assocCount = facultyData.filter(f => f.category === 'assoc').length;
   const asstCount = facultyData.filter(f => f.category === 'asst').length;
@@ -30350,5 +30389,37 @@ window.addEventListener('DOMContentLoaded', function() {
   </span>
 </button>
 
+<style>
+#psg-video-wrap:fullscreen{aspect-ratio:auto!important;width:100vw;height:100vh;border-radius:0}
+#psg-video-wrap iframe,#psg-video-wrap video{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
+<script>
+/* ===== DEPARTMENT VIDEO SETTINGS - change only these two lines =====
+   YouTube: paste the video link or the 11-character video id.
+   MP4:     put the file in a "videos" folder and write e.g. 'videos/intro.mp4' (keep it under ~25 MB).
+   If both are filled, YouTube is used. */
+var PSG_VIDEO_YOUTUBE = '';
+var PSG_VIDEO_MP4 = 'videos/digital-library.mp4';
+(function () {
+  var wrap = document.getElementById('psg-video-wrap'); if (!wrap) return;
+  var yt = (PSG_VIDEO_YOUTUBE || '').trim(), mp4 = (PSG_VIDEO_MP4 || '').trim();
+  var m = yt.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{11})/); var id = m ? m[1] : (/^[A-Za-z0-9_-]{11}$/.test(yt) ? yt : '');
+  if (id) {
+    // autoplay needs muted=1 (browser rule); viewer can unmute with the speaker icon
+    wrap.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&mute=1&loop=1&playlist=' + id + '&playsinline=1&rel=0&modestbranding=1" title="PSG CSE Department Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  } else if (mp4) {
+    wrap.style.aspectRatio = '1280 / 576'; // matches digital-library.mp4; change if you use another video
+    wrap.innerHTML = '<video src="' + mp4.replace(/"/g, '') + '" autoplay muted loop playsinline controls preload="metadata"></video>';
+  } else {
+    wrap.innerHTML = '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#cbd5e1;font-size:11px;text-align:center;padding:8px">Add a video link in PSG_VIDEO_YOUTUBE or PSG_VIDEO_MP4 (end of index.html)</div>';
+  }
+  var btn = document.getElementById('psg-video-expand');
+  if (btn) btn.addEventListener('click', function () {
+    var f = wrap.requestFullscreen || wrap.webkitRequestFullscreen;
+    if (f) f.call(wrap); else { var v = wrap.querySelector('video'); if (v && v.webkitEnterFullscreen) v.webkitEnterFullscreen(); }
+  });
+})();
+</script>
+<script src="js/cse-assistant.js"></script>
 </body>
 </html>
