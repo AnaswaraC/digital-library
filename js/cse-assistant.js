@@ -491,10 +491,15 @@
     stopSpeaking();
     text = String(text).replace(/\b(Dr|Mr|Mrs|Ms|Prof)\./g, '$1');
     var parts = String(text).match(/[^.!?]+[.!?]*/g) || [text];
-    parts.forEach(function (p) {
-      var u = new SpeechSynthesisUtterance(p.trim()); u.lang = 'en-IN'; u.rate = 1; var v = pickVoice(); if (v) u.voice = v;
-      speechSynthesis.speak(u);
-    });
+    // Chrome can drop the first utterance if speak() runs right after cancel(), so wait a moment.
+    setTimeout(function () {
+      if (speechSynthesis.paused) speechSynthesis.resume();
+      parts.forEach(function (p) {
+        if (!p.trim()) return;
+        var u = new SpeechSynthesisUtterance(p.trim()); u.lang = 'en-IN'; u.rate = 1; var v = pickVoice(); if (v) u.voice = v;
+        speechSynthesis.speak(u);
+      });
+    }, 150);
   }
   function stopSpeaking() { if ('speechSynthesis' in window) speechSynthesis.cancel(); }
 

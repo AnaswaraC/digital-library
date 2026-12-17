@@ -8,6 +8,7 @@ import http.server
 import socketserver
 import os
 import json
+import re
 import urllib.parse
 from datetime import datetime
 
@@ -17,6 +18,55 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 class PSGTechRequestHandler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=BASE_DIR, **kwargs)
+
+    # A browser that closes a connection early (video seek, tab closed, page reload) is normal.
+    # Ignore it instead of printing a traceback.
+    def handle(self):
+        try:
+            super().handle()
+        except (ConnectionResetError, BrokenPipeError, ConnectionAbortedError):
+            pass
+
+    def end_headers(self):
+        self.send_header('Accept-Ranges', 'bytes')   # tells the browser it may seek inside videos
+        super().end_headers()
+
+    def serve_range(self):
+        """HTTP Range support (needed for <video> playback and seeking). Returns True if handled."""
+        rng = self.headers.get('Range')
+        if not rng:
+            return False
+        path = self.translate_path(urllib.parse.urlparse(self.path).path)
+        m = re.match(r'bytes=(\d*)-(\d*)$', rng.strip())
+        if not m or not os.path.isfile(path):
+            return False
+        size = os.path.getsize(path)
+        first, last = m.groups()
+        if first == '':                                   # "bytes=-500" = last 500 bytes
+            start, end = max(size - int(last or 0), 0), size - 1
+        else:
+            start, end = int(first), (int(last) if last else size - 1)
+        end = min(end, size - 1)
+        if start > end or start >= size:
+            self.send_response(416)
+            self.send_header('Content-Range', f'bytes */{size}')
+            self.end_headers()
+            return True
+        self.send_response(206)
+        self.send_header('Content-Type', self.guess_type(path))
+        self.send_header('Content-Range', f'bytes {start}-{end}/{size}')
+        self.send_header('Content-Length', str(end - start + 1))
+        self.end_headers()
+        with open(path, 'rb') as f:
+            f.seek(start)
+            remaining = end - start + 1
+            while remaining > 0:
+                chunk = f.read(min(64 * 1024, remaining))
+                if not chunk:
+                    break
+                self.wfile.write(chunk)
+                remaining -= len(chunk)
+        return True
 
     def do_GET(self):
         parsed = urllib.parse.urlparse(self.path)
@@ -64,7 +114,9 @@ class PSGTechRequestHandler(http.server.SimpleHTTPRequestHandler):
                 self.send_json_response({"error": "library.json not found"}, 404)
             return
 
-        # Fallback to static file serving
+        # Static files (with Range support for videos)
+        if self.serve_range():
+            return
         return super().do_GET()
 
     def do_POST(self):
@@ -122,8 +174,10 @@ class PSGTechRequestHandler(http.server.SimpleHTTPRequestHandler):
 
 def main():
     os.chdir(BASE_DIR)
-    socketserver.TCPServer.allow_reuse_address = True
-    with socketserver.TCPServer(("", PORT), PSGTechRequestHandler) as httpd:
+    # Threaded: one slow or aborted video download no longer blocks the rest of the page
+    http.server.ThreadingHTTPServer.daemon_threads = True
+    http.server.ThreadingHTTPServer.allow_reuse_address = True
+    with http.server.ThreadingHTTPServer(("", PORT), PSGTechRequestHandler) as httpd:
         print("=" * 70)
         print("PSG Tech Department of Computer Science & Engineering")
         print("Digital Knowledge Hub & Academic Portal Server")
