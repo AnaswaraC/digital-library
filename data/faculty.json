@@ -5903,7 +5903,7 @@
     "auFin": "2688781977",
     "au_fin": "2688781977",
     "date_of_joining": "19/06/2006",
-    "experience": "20+ Years",
+    "experience": "24+ Years",
     "email": "acr.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
@@ -5914,37 +5914,91 @@
     ],
     "photo": "images/faculty/C3146.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C3146",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Digital Image Processing, Evolutionary Algorithms, Neural Networks",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Digital Image Processing",
+      "Evolutionary Algorithms",
+      "Neural Networks"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
+    "subject_expertise": [
+      "Data Structures",
+      "Operating Systems",
+      "Machine Learning",
+      "Data Analytics"
+    ],
+    "academic_experience": [
+      "Lecturer, Noorul Islam College of Engineering, Kumaracoil., Nagercoil, during ( 13/12/2002 - 13/06/2005 )",
+      "Lecturer, PSG College of Technology, Coimbatore, during ( 19/06/2006 - 31/05/2010 )",
+      "Senior Lecturer, PSG College of Technology, Coimbatore, during ( 01/06/2010 - 30/09/2010 )",
+      "Assistant Professor (Senior Grade), PSG College of Technology, Coimbatore, during ( 01/10/2010 - 31/07/2016 )",
+      "Assistant Professor (Selection Grade), PSG College of Technology, Coimbatore, during ( 01/08/2016 - 21/12/2017 )"
+    ],
     "memberships": [],
-    "bio": "Dr. RAMESH A C serves as Assistant Professor (Sl. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 19/06/2006. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
+    "bio": "I have been working as an Assistant Professor since 2006. My overarching goal is to create learning materials in Tamil for computer science courses. http://in.linkedin.com/in/rameshac",
+    "publications": 4,
+    "journals_count": 1,
+    "conferences_count": 3,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_organised_count": 1,
+    "programmes_attended_count": 34,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
+      "publications_count": 4,
+      "journals_count": 1,
+      "conferences_count": 3,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2016": 1,
+      "2021": 1
+    },
+    "journals": [
+      {
+        "journal": "APPLIED SOFT COMPUTING",
+        "title": "Evolutionary Algorithm for overlapping community detection using a merged maximal cliques representation scheme",
+        "year": 2021,
+        "role": "Main Author",
+        "volume": "112",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Evolutionary+Algorithm+for+overlapping+community+detection+using+a+merged+maximal+cliques+representation+scheme"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Effective Social Voting Recommendation Systems and Evaluation",
+        "date": "29-04-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Effective+Social+Voting+Recommendation+Systems+and+Evaluation"
+      },
+      {
+        "conference": "Proceedings of PSG-ACM National Conference on Trends in Computing",
+        "title": "Comparative Analysis of Alternate Approaches to SVD In Remote Sensing Image Segmentation",
+        "date": "25-04-2014",
+        "year": 2014,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Comparative+Analysis+of+Alternate+Approaches+to+SVD+In+Remote+Sensing+Image+Segmentation"
+      },
+      {
+        "conference": "International Conference on Process Automation, Control and Computing (PACC)",
+        "title": "Image segmentation using artificial neural network and genetic algorithm: a comparative analysis",
+        "date": "20-07-2011",
+        "year": 2011,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Image+segmentation+using+artificial+neural+network+and+genetic+algorithm%3A+a+comparative+analysis"
+      }
+    ],
     "books": [],
     "contributions": [],
     "patents": [],
@@ -6376,42 +6430,257 @@
     ],
     "photo": "images/faculty/C3247.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C3247",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Cloud Computing, Cryptography and Network Security, Blockchain",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Cloud Computing",
+      "Cryptography and Network Security",
+      "Blockchain"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Dr. VIJAYALAKSHMI S serves as Assistant Professor (Sl. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 08/09/2006. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
+    "subject_expertise": [
+      "Blockchain",
+      "Cryptography and Network Security",
+      "Data Mining",
+      "Database Management Systems",
+      "Distributed Systems"
+    ],
+    "academic_experience": [
+      "Lecturer, PSG College of Technology, Coimbatore, during ( 09/08/2006 - 31/08/2010 )",
+      "Assistant Professor, PSG College of Technology, Coimbatore, during ( 01/09/2010 - 31/12/2013 )",
+      "Assistant Professor (Senior.Grade), PSG College of Technology, Coimbatore, during ( 01/01/2014 - 31/12/2022 )",
+      "Assistant Professor( Selection Grade), PSG College of Technology, Coimbatore, during ( 01/01/2023 - Till Date )"
+    ],
+    "memberships": [
+      "Life Member - INDIAN SOCIETY OF SYSTEMS FOR SCIENCE & ENGINEERING, Thiruvananthapuram",
+      "Member - Association for Computing Machinery, US &Canada"
+    ],
+    "bio": "I have 14 years of teaching experience.My areas of interest are Cryptography and Network Security, Blockchain, Data Mining, Database Management System. Published research papers in National Conferences and International Journals.",
+    "publications": 20,
+    "journals_count": 11,
+    "conferences_count": 9,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
-    "awards_count": 0,
+    "awards_count": 1,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_organised_count": 8,
+    "programmes_attended_count": 25,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
+      "publications_count": 20,
+      "journals_count": 11,
+      "conferences_count": 9,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
-      "awards_count": 0,
+      "awards_count": 1,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2015": 1,
+      "2016": 2,
+      "2017": 1,
+      "2018": 1,
+      "2020": 2,
+      "2022": 2,
+      "2023": 2,
+      "2024": 4,
+      "2025": 3,
+      "2026": 2
+    },
+    "journals": [
+      {
+        "journal": "Journal of Artificial Intelligence and Capsule Networks",
+        "title": "Natural Language Driven Leave Management Using Lang Chain Agents and Few-Shot Learning",
+        "year": 2026,
+        "role": "Main Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Natural+Language+Driven+Leave+Management+Using+Lang+Chain+Agents+and+Few-Shot+Learning"
+      },
+      {
+        "journal": "Remote Sensing in Earth Systems Sciences",
+        "title": "Deep Learning Based Diabetic Retinopathy Classification using ResNet50",
+        "year": 2026,
+        "role": "Main Author",
+        "volume": "15",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Deep+Learning+Based+Diabetic+Retinopathy+Classification+using+ResNet50"
+      },
+      {
+        "journal": "JRANNS",
+        "title": "Voice-Driven Medical Department Recommendation: Integrating Named Entity Recognition with Distinct Clustering and Multi-Class Classification on Unlabeled and Labeled Data For Enhanced Analysis.",
+        "year": 2025,
+        "role": "Main Author",
+        "volume": "1",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Voice-Driven+Medical+Department+Recommendation%3A+Integrating+Named+Entity+Recognition+with+Distinct+Clustering+and+Multi-Class+Classification+on+Unlabeled+and+Labeled+Data+For+Enhanced+Analysis."
+      },
+      {
+        "journal": "International Journal for Research in Applied Science & Engineering Technology (IJRASET)",
+        "title": "Drowsiness Detection Using CNN-LSTM",
+        "year": 2025,
+        "role": "Main Author",
+        "volume": "13",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Drowsiness+Detection+Using+CNN-LSTM"
+      },
+      {
+        "journal": "Journal of Electrical Engineering and Automation",
+        "title": "Automated Water Level Monitoring System using Arduino and GSM Module",
+        "year": 2023,
+        "role": "Co Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Automated+Water+Level+Monitoring+System+using+Arduino+and+GSM+Module"
+      },
+      {
+        "journal": "Journal of Innovative Image Processing",
+        "title": "Face Detection and Recognition using Machine Learning Techniques",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "4",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Face+Detection+and+Recognition+using+Machine+Learning+Techniques"
+      },
+      {
+        "journal": "International Journal for Research in Applied Science”, Engineering Technology (IJRASET)",
+        "title": "Blockchain Technology and its Applications - An Overview",
+        "year": 2020,
+        "role": "Co Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Blockchain+Technology+and+its+Applications+-+An+Overview"
+      },
+      {
+        "journal": "International Journal of Engineering and Advanced Technology (IJEAT)",
+        "title": "Using Petri-Net for Modeling and Formal Verification of Crypto-security in Driverless Vehicles",
+        "year": 2020,
+        "role": "Main Author",
+        "volume": "9",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Using+Petri-Net+for+Modeling+and+Formal+Verification+of+Crypto-security+in+Driverless+Vehicles"
+      },
+      {
+        "journal": "International Journal of Enterprise Network Management",
+        "title": "Authentication as a service in cloud from a fuzzy perspective",
+        "year": 2018,
+        "role": "Main Author",
+        "volume": "9",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Authentication+as+a+service+in+cloud+from+a+fuzzy+perspective"
+      },
+      {
+        "journal": "iNDERSCIENCE - Electronic Government, An International Journal,",
+        "title": "Secure online voting system in cloud",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "10",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Secure+online+voting+system+in+cloud"
+      },
+      {
+        "journal": "Asian Journal of Information Technology",
+        "title": "An Agent Based Online Voting System in Cloud Using Blind Signature",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "15",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Agent+Based+Online+Voting+System+in+Cloud+Using+Blind+Signature"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "https://ieeexplore.ieee.org/document/11377685",
+        "title": "Machine Learning Driven Predictive Maintenance System for Failure Detection",
+        "date": "04-12-2025",
+        "year": 2025,
+        "role": "Main Author",
+        "venue": "PSG College of Technology, Coimbatore",
+        "url": "https://scholar.google.com/scholar?q=Machine+Learning+Driven+Predictive+Maintenance+System+for+Failure+Detection"
+      },
+      {
+        "conference": "International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering (ICSSEECC)",
+        "title": "Network Intrusion Detection in Simulated Military Environment Using Machine Learning and Blockchain",
+        "date": "28-06-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "Department of Electronics and Communication Engineering PSG Institute of Technology and Applied Research, Coimbatore",
+        "url": "https://scholar.google.com/scholar?q=Network+Intrusion+Detection+in+Simulated+Military+Environment+Using+Machine+Learning+and+Blockchain"
+      },
+      {
+        "conference": "Proceedings of International Conference on Paradigms of Communication, Computing and Data Analytics",
+        "title": "Secure Sharing of Electronic Health Records Using Smart Contracts and Role-Based Access Control",
+        "date": "20-04-2024",
+        "year": 2024,
+        "role": "Co Author",
+        "venue": "Pt. Lalit Mohan Sharma Campus, Rishikesh, Sri Dev Suman Uttarakhand University, Uttarakhand, India",
+        "url": "https://scholar.google.com/scholar?q=Secure+Sharing+of+Electronic+Health+Records+Using+Smart+Contracts+and+Role-Based+Access+Control"
+      },
+      {
+        "conference": "IEEE 10th International Conference on Advanced Computing and Communication Systems (ICACCS-2004)",
+        "title": "Electronic Medical Record Sharing Using Blockchain in India",
+        "date": "16-03-2024",
+        "year": 2024,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Electronic+Medical+Record+Sharing+Using+Blockchain+in+India"
+      },
+      {
+        "conference": "IEEE 10th International Conference on Advanced Computing and Communication Systems (ICACCS-2004)",
+        "title": "Analysis of Students Attention in Online Learning from Electroencephalogram Based Brain Control Interfaces Data",
+        "date": "15-03-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "Select",
+        "url": "https://scholar.google.com/scholar?q=Analysis+of+Students+Attention+in+Online+Learning+from+Electroencephalogram+Based+Brain+Control+Interfaces+Data"
+      },
+      {
+        "conference": "International Conference on Automation, Computing and Renewable Systems (ICACRS 2022)",
+        "title": "Attribute based Encryption in Healthcare Application",
+        "date": "13-12-2022",
+        "year": 2022,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Attribute+based+Encryption+in+Healthcare+Application"
+      },
+      {
+        "conference": "International Conference on Automation, Computing and Renewable Systems (ICACRS 2022)",
+        "title": "Data Privatization and Security using Bit Plane Complexity Segmentation",
+        "date": "13-12-2022",
+        "year": 2022,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Data+Privatization+and+Security+using+Bit+Plane+Complexity+Segmentation"
+      },
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Multifactor Authentication in banking",
+        "date": "29-04-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Multifactor+Authentication+in+banking"
+      },
+      {
+        "conference": "Conference on Research Issues in Computing(CRIC2015)",
+        "title": "Biometric Authentication System based on Facial Expressions",
+        "date": "25-04-2015",
+        "year": 2015,
+        "role": "Co Author",
+        "venue": "Dept . of CSE, PSG College of Technology",
+        "url": "https://scholar.google.com/scholar?q=Biometric+Authentication+System+based+on+Facial+Expressions"
+      }
+    ],
     "books": [],
     "contributions": [],
     "patents": [],
     "projects": [],
-    "awards": [],
+    "awards": [
+      {
+        "title": "best paper Award and outstanding presentation",
+        "awarded_by": "IEEE & Sri Eshwar college of Engineering",
+        "date": "15/03/2024"
+      }
+    ],
     "phd_guidance": [],
     "scholar_url": "https://scholar.google.co.in/citations?view_op=list_works&hl=en&hl=en&user=QPmSeNYAAAAJ",
     "scopus_url": "",
@@ -7893,72 +8162,6 @@
     "aicte_id": "1-7453612245",
     "auFin": "2615351993",
     "au_fin": "2615351993",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
-    "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
-    "photo": "images/faculty/C6594.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6594",
-    "specialization": "Computer Science & Engineering",
-    "research_areas": [
-      "Computer Science & Engineering"
-    ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Mr. VEERAKUMAR S serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
-    "books_count": 0,
-    "patents_count": 0,
-    "projects_count": 0,
-    "awards_count": 0,
-    "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
-    "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
-      "books_count": 0,
-      "patents_count": 0,
-      "funded_projects_count": 0,
-      "awards_count": 0,
-      "phd_guided_count": 0
-    },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
-    "books": [],
-    "contributions": [],
-    "patents": [],
-    "projects": [],
-    "awards": [],
-    "phd_guidance": [],
-    "scholar_url": "https://scholar.google.com/scholar?q=Mr.+VEERAKUMAR+S+PSG+College+of+Technology",
-    "scopus_url": "",
-    "scopus_id": "",
-    "orcid_id": "",
-    "linkedin_url": "",
-    "irins_url": "https://psgtech.irins.org/",
-    "source_url": "https://www.psgtech.edu/prografac.php"
-  },
-  {
-    "id": 23,
-    "fac_id": "917",
-    "fac_code": "C6594",
-    "name": "Ms. UMARANI P",
-    "designation": "Assistant Professor",
-    "category": "asst",
-    "isHod": false,
-    "admin_role": "",
-    "programme_stream": "B.E Computer Science and Engineering",
-    "aicteId": "1-43379282075",
-    "aicte_id": "1-43379282075",
-    "auFin": "2678341989",
-    "au_fin": "2678341989",
     "date_of_joining": "31/01/2025",
     "experience": "7+ Years",
     "email": "svk.cse@psgtech.ac.in",
@@ -7998,6 +8201,83 @@
     "phd_guided_count": 0,
     "programmes_organised_count": 1,
     "programmes_attended_count": 0,
+    "metrics": {
+      "publications_count": 0,
+      "journals_count": 0,
+      "conferences_count": 0,
+      "books_count": 0,
+      "patents_count": 0,
+      "funded_projects_count": 0,
+      "awards_count": 0,
+      "phd_guided_count": 0
+    },
+    "yearly_publications": {},
+    "journals": [],
+    "conferences": [],
+    "books": [],
+    "contributions": [],
+    "patents": [],
+    "projects": [],
+    "awards": [],
+    "phd_guidance": [],
+    "scholar_url": "https://scholar.google.com/scholar?q=Mr.+VEERAKUMAR+S+PSG+College+of+Technology",
+    "scopus_url": "",
+    "scopus_id": "",
+    "orcid_id": "",
+    "linkedin_url": "",
+    "irins_url": "https://psgtech.irins.org/",
+    "source_url": "https://www.psgtech.edu/prografac.php"
+  },
+  {
+    "id": 23,
+    "fac_id": "917",
+    "fac_code": "C6598",
+    "name": "Ms. UMARANI P",
+    "designation": "Assistant Professor",
+    "category": "asst",
+    "isHod": false,
+    "admin_role": "",
+    "programme_stream": "B.E Computer Science and Engineering",
+    "aicteId": "1-43379282075",
+    "aicte_id": "1-43379282075",
+    "auFin": "2678341989",
+    "au_fin": "2678341989",
+    "date_of_joining": "24/03/2025",
+    "experience": "4+ Years",
+    "email": "pur.cse@psgtech.ac.in",
+    "degrees": "B.E.",
+    "qualifications": [
+      {
+        "raw": "B.E ( Computer Science ) - K.S.Rangasamy College of Technology - 2010M.E ( Computer Science ) - Government College of Technology - 2017",
+        "supervisor": ""
+      }
+    ],
+    "photo": "images/faculty/C6598.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6598",
+    "specialization": "Blockchain, Machine Learning",
+    "research_areas": [
+      "Blockchain",
+      "Machine Learning"
+    ],
+    "subject_expertise": [
+      "Data Structures",
+      "Machine Learning"
+    ],
+    "academic_experience": [
+      "Assistant Professor(Contract), Government College of Technology, Coimbatore, during ( 22/11/2022 - 31/01/2025 )"
+    ],
+    "memberships": [],
+    "bio": "I am working as Assistant Professor at PSG College of Technology since March 2025 with over 2 years of academic experience and more than 3 years of industrial experience. I have completed my Master of Engineering (M.E.) in Computer Science and Engineering from Government College of Technology with First class in the year 2017 and Bachelor of Engineering (B.E.) in Computer Science and Engineering from K.S.Rangasamy College of Technology with First Class - Distinction in the year 2010. My areas of interest include Machine Learning and Data Analytics.",
+    "publications": 0,
+    "journals_count": 0,
+    "conferences_count": 0,
+    "books_count": 0,
+    "patents_count": 0,
+    "projects_count": 0,
+    "awards_count": 0,
+    "phd_guided_count": 0,
+    "programmes_organised_count": 1,
+    "programmes_attended_count": 5,
     "metrics": {
       "publications_count": 0,
       "journals_count": 0,
