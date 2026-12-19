@@ -2665,511 +2665,43 @@
     ],
     "photo": "images/faculty/C5816.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C5816",
-    "specialization": "Embedded system, Internet of Things (IoT), Wire less sensor network",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "Embedded system",
-      "Internet of Things (IoT)",
-      "Wire less sensor network"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Embedded system",
-      "Queuing Theory"
-    ],
+    "subject_expertise": [],
     "academic_experience": [],
-    "memberships": [
-      "Life Member - Computer Society of India, Mumbai"
-    ],
-    "bio": "12+ years of academic experience. 12+ years of experience working in the IT industry. Have vast experience working in the Telecommunications domain with clients such as Tellabs Inc, Lucent Technologies, Bell Laboratories, Verizon Communications.5+ years of experience as an Entrepreneur (CEO of Evolutech Networks Pvt. Ltd) in developing telecom products. Areas of Interest: Embedded Systems, Internet of Things, Computer Networks, Wireless Sensor Networks and Computer Vision",
-    "publications": 48,
-    "journals_count": 34,
-    "conferences_count": 13,
-    "books_count": 1,
+    "memberships": [],
+    "bio": "Dr. ARUL ANAND N serves as Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 01/08/2014. Holds B.E..",
+    "publications": 0,
+    "journals_count": 0,
+    "conferences_count": 0,
+    "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
-    "phd_guided_count": 3,
-    "programmes_organised_count": 6,
-    "programmes_attended_count": 8,
+    "phd_guided_count": 0,
+    "programmes_organised_count": 0,
+    "programmes_attended_count": 0,
     "metrics": {
-      "publications_count": 48,
-      "journals_count": 34,
-      "conferences_count": 13,
-      "books_count": 1,
+      "publications_count": 0,
+      "journals_count": 0,
+      "conferences_count": 0,
+      "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
-      "phd_guided_count": 3
+      "phd_guided_count": 0
     },
-    "yearly_publications": {
-      "2015": 2,
-      "2016": 3,
-      "2017": 4,
-      "2018": 1,
-      "2019": 2,
-      "2020": 6,
-      "2021": 6,
-      "2022": 3,
-      "2023": 4,
-      "2024": 5,
-      "2026": 1
-    },
-    "journals": [
-      {
-        "journal": "Research Journal Of Textile And Apparel",
-        "title": "Fabric defect image synthesis using GANs: Quality assessment and defect detection performance",
-        "year": 2026,
-        "role": "Co Author",
-        "volume": "0",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Fabric+defect+image+synthesis+using+GANs%3A+Quality+assessment+and+defect+detection+performance"
-      },
-      {
-        "journal": "AIP Conference Proceedings",
-        "title": "Wind Power Prediction Interval Forecasting using DeepAR and DeepState models",
-        "year": 2024,
-        "role": "Co Author",
-        "volume": "3131",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Wind+Power+Prediction+Interval+Forecasting+using+DeepAR+and+DeepState+models"
-      },
-      {
-        "journal": "Electric Power Components And Systems",
-        "title": "Enhancing Medium Term Wind Power Forecasting Accuracy With Dual Stage Attention Based TCN-GRU Model and White Shark Optimization",
-        "year": 2024,
-        "role": "Co Author",
-        "volume": "1",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Enhancing+Medium+Term+Wind+Power+Forecasting+Accuracy+With+Dual+Stage+Attention+Based+TCN-GRU+Model+and+White+Shark+Optimization"
-      },
-      {
-        "journal": "International Journal of Medical Engineering and Informatics",
-        "title": "An actigraph data-based early diagnosis of depression using ensemble classifiers",
-        "year": 2024,
-        "role": "Co Author",
-        "volume": "16",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=An+actigraph+data-based+early+diagnosis+of+depression+using+ensemble+classifiers"
-      },
-      {
-        "journal": "Journal Of Intelligent & Fuzzy Systems",
-        "title": "Early diagnosis of Parkinson disorder based on spiral drawing image modalities using hybrid transfer learning architecture",
-        "year": 2024,
-        "role": "Co Author",
-        "volume": "46",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Early+diagnosis+of+Parkinson+disorder+based+on+spiral+drawing+image+modalities+using+hybrid+transfer+learning+architecture"
-      },
-      {
-        "journal": "Journal Of Environmental Protection And Ecology",
-        "title": "Design Of Prediction Intervals Using LUBE Transformer Framework With Multi-objective Optimisation for Wind Power Forecasting",
-        "year": 2024,
-        "role": "Co Author",
-        "volume": "25",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Design+Of+Prediction+Intervals+Using+LUBE+Transformer+Framework+With+Multi-objective+Optimisation+for+Wind+Power+Forecasting"
-      },
-      {
-        "journal": "Journal of Soft Computing Paradigm",
-        "title": "Homogenous Decision Tree Regressor Ensemble Model for Voice Features Modality Based Early Diagnosis of Parkinson Disorder",
-        "year": 2023,
-        "role": "Co Author",
-        "volume": "5",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Homogenous+Decision+Tree+Regressor+Ensemble+Model+for+Voice+Features+Modality+Based+Early+Diagnosis+of+Parkinson+Disorder"
-      },
-      {
-        "journal": "Journal of Artificial Intelligence and Capsule Networks",
-        "title": "Comparative Analysis of Machine Learning (ML) algorithms for Early Prediction of Parkinson’s Disorder (PD) based on voice features",
-        "year": 2023,
-        "role": "Co Author",
-        "volume": "4",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Comparative+Analysis+of+Machine+Learning+%28ML%29+algorithms+for+Early+Prediction+of+Parkinson%E2%80%99s+Disorder+%28PD%29+based+on+voice+features"
-      },
-      {
-        "journal": "Journal of Artificial Intelligence and Capsule Networks",
-        "title": "Tuned Ensemble Regressor Model for Early Diagnosis of Parkinson Disorder Based on Voice Features Modality",
-        "year": 2022,
-        "role": "Co Author",
-        "volume": "4",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Tuned+Ensemble+Regressor+Model+for+Early+Diagnosis+of+Parkinson+Disorder+Based+on+Voice+Features+Modality"
-      },
-      {
-        "journal": "Wireless Personal Communications",
-        "title": "Compressive Sensing Node Localization Method Using Autonomous Underwater Vehicle Network",
-        "year": 2022,
-        "role": "Co Author",
-        "volume": "126",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Compressive+Sensing+Node+Localization+Method+Using+Autonomous+Underwater+Vehicle+Network"
-      },
-      {
-        "journal": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
-        "title": "An Intensive Review on The Symptoms and Advancements In Diagnosis System Of Parkinson Disorder",
-        "year": 2022,
-        "role": "Co Author",
-        "volume": "8",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=An+Intensive+Review+on+The+Symptoms+and+Advancements+In+Diagnosis+System+Of+Parkinson+Disorder"
-      },
-      {
-        "journal": "International Journal of Mechanical Engineering",
-        "title": "A Non-Invasive Early Diagnosis of Osteoarthritis Using Random Forest and ANN",
-        "year": 2021,
-        "role": "Co Author",
-        "volume": "6",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+Non-Invasive+Early+Diagnosis+of+Osteoarthritis+Using+Random+Forest+and+ANN"
-      },
-      {
-        "journal": "WIRELESS PERSONAL COMMUNICATIONS",
-        "title": "Network Support for IP Trace Back Model in Wireless Sensor Networks Using Quantum Annealing Method",
-        "year": 2021,
-        "role": "Co Author",
-        "volume": "0",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Network+Support+for+IP+Trace+Back+Model+in+Wireless+Sensor+Networks+Using+Quantum+Annealing+Method"
-      },
-      {
-        "journal": "",
-        "title": "Smart Rehabilitation Exercise Monitoring System for Knee Osteoarthritis Patients",
-        "year": 2021,
-        "role": "Co Author",
-        "volume": "50",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Smart+Rehabilitation+Exercise+Monitoring+System+for+Knee+Osteoarthritis+Patients"
-      },
-      {
-        "journal": "COMPUTATIONAL INTELLIGENCE",
-        "title": "Static Localization for Underwater Acoustics Sensor Networks using Nelder-Mead algorithm for smart cities",
-        "year": 2021,
-        "role": "Co Author",
-        "volume": "0",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Static+Localization+for+Underwater+Acoustics+Sensor+Networks+using+Nelder-Mead+algorithm+for+smart+cities"
-      },
-      {
-        "journal": "",
-        "title": "Univariate and multivariate models for Short-term wind speed forecasting",
-        "year": 2021,
-        "role": "Co Author",
-        "volume": "0",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Univariate+and+multivariate+models+for+Short-term+wind+speed+forecasting"
-      },
-      {
-        "journal": "",
-        "title": "Controlled Prosthesis For Upper Limb Amputees Using Pattern Recognition Techniques",
-        "year": 2020,
-        "role": "Co Author",
-        "volume": "1",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Controlled+Prosthesis+For+Upper+Limb+Amputees+Using+Pattern+Recognition+Techniques"
-      },
-      {
-        "journal": "",
-        "title": "EMG based diagnosis of myopathy and neuropathy using machine learning techniques",
-        "year": 2020,
-        "role": "Co Author",
-        "volume": "4",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=EMG+based+diagnosis+of+myopathy+and+neuropathy+using+machine+learning+techniques"
-      },
-      {
-        "journal": "Procedia Computer Science",
-        "title": "Skill Development through Experiential Learning -A Case Study for Product Development Scenario",
-        "year": 2020,
-        "role": "Co Author",
-        "volume": "0",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Skill+Development+through+Experiential+Learning+-A+Case+Study+for+Product+Development+Scenario"
-      },
-      {
-        "journal": "Procedia Computer Science",
-        "title": "Enriched Learning Experience using Augmented Reality Framework in Engineering Education",
-        "year": 2019,
-        "role": "Main Author",
-        "volume": "172",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Enriched+Learning+Experience+using+Augmented+Reality+Framework+in+Engineering+Education"
-      },
-      {
-        "journal": "International Journal of Ad Hoc and Ubiquitous Computing (Inderscience)",
-        "title": "Smart Vehicles for Urban Sensing based on Content-centric Approach",
-        "year": 2018,
-        "role": "Main Author",
-        "volume": "",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Smart+Vehicles+for+Urban+Sensing+based+on+Content-centric+Approach"
-      },
-      {
-        "journal": "Elsevier’s SSRN eLibrary - Journal of Information Systems and eBusiness Network",
-        "title": "Type 2 Fuzzy Logic Clustering Algorithm for Multi-Hop Wireless Sensor Network for Balancing Effective Energy",
-        "year": 2017,
-        "role": "Main Author",
-        "volume": "",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Type+2+Fuzzy+Logic+Clustering+Algorithm+for+Multi-Hop+Wireless+Sensor+Network+for+Balancing+Effective+Energy"
-      },
-      {
-        "journal": "International Journal of Technology Enhancements and Emerging Engineering Research",
-        "title": "A Hybrid Nelder-Mead Method For Biclustering Of Gene Expression Data",
-        "year": 2016,
-        "role": "Main Author",
-        "volume": "4",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+Hybrid+Nelder-Mead+Method+For+Biclustering+Of+Gene+Expression+Data"
-      },
-      {
-        "journal": "World Academy of Science, Engineering and Technology, International Journal of Computer, Control, Quantum and Information Engineering",
-        "title": "Optimized weight vector for QoS Aware web service selection algorithm using Particle swarm optimization",
-        "year": 2015,
-        "role": "Main Author",
-        "volume": "9",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Optimized+weight+vector+for+QoS+Aware+web+service+selection+algorithm+using+Particle+swarm+optimization"
-      },
-      {
-        "journal": "World Academy of Science, Engineering and Technology, International Journal of Computer, Information, Systems and Control Engineering",
-        "title": "Optimizing PID Parameters Using Harmony Search",
-        "year": 2015,
-        "role": "Main Author",
-        "volume": "9",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Optimizing+PID+Parameters+Using+Harmony+Search"
-      },
-      {
-        "journal": "World Academy of Science, Engineering and Technology, International Journal of Computer, Control, Quantum and Information Engineering",
-        "title": "Bin Bloom Filter Using Heuristic Optimization Techniques for Spam Detection",
-        "year": 2014,
-        "role": "Main Author",
-        "volume": "8",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Bin+Bloom+Filter+Using+Heuristic+Optimization+Techniques+for+Spam+Detection"
-      },
-      {
-        "journal": "Global Journal for Computer Science and Technology",
-        "title": "An Enhanced Cuckoo Search for Optimization of Bloom Filter in Spam Filtering",
-        "year": 2012,
-        "role": "Main Author",
-        "volume": "12",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=An+Enhanced+Cuckoo+Search+for+Optimization+of+Bloom+Filter+in+Spam+Filtering"
-      },
-      {
-        "journal": "International Journal of Bio-Inspired Computation",
-        "title": "A Comparison study of cuckoo search and bat algorithm for Bloom Filter Optimization in Spam Filtering",
-        "year": 2012,
-        "role": "Main Author",
-        "volume": "4",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+Comparison+study+of+cuckoo+search+and+bat+algorithm+for+Bloom+Filter+Optimization+in+Spam+Filtering"
-      },
-      {
-        "journal": "European Journal of Scientific Research",
-        "title": "Optimized Bin Bloom Filter for Spam filtering using Particle Swarm Optimization",
-        "year": 2011,
-        "role": "Main Author",
-        "volume": "68",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Optimized+Bin+Bloom+Filter+for+Spam+filtering+using+Particle+Swarm+Optimization"
-      },
-      {
-        "journal": "International Journal of Networking and Communication Engineering",
-        "title": "Enhanced Matrix Bloom Filter for Weak Password Identification",
-        "year": 2011,
-        "role": "Main Author",
-        "volume": "3",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Enhanced+Matrix+Bloom+Filter+for+Weak+Password+Identification"
-      },
-      {
-        "journal": "Journal of Computer Science",
-        "title": "Combined Heuristic Technique for Optimization of Bloom Filter in Spam Filtering",
-        "year": 2011,
-        "role": "Main Author",
-        "volume": "7",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Combined+Heuristic+Technique+for+Optimization+of+Bloom+Filter+in+Spam+Filtering"
-      },
-      {
-        "journal": "International Journal of Advances in Soft computing and its Applications",
-        "title": "Optimization of Bloom Filter using Simulated Annealing",
-        "year": 2011,
-        "role": "Main Author",
-        "volume": "41",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Optimization+of+Bloom+Filter+using+Simulated+Annealing"
-      },
-      {
-        "journal": "Computer and Information Science",
-        "title": "Payload Inspection Using Parallel Bloom Filter in Dual Core Processor",
-        "year": 2010,
-        "role": "Main Author",
-        "volume": "3",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Payload+Inspection+Using+Parallel+Bloom+Filter+in+Dual+Core+Processor"
-      },
-      {
-        "journal": "International Journal of Advanced Research in Computer Science",
-        "title": "Bloom Filter: A review",
-        "year": 2010,
-        "role": "Main Author",
-        "volume": "1",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Bloom+Filter%3A+A+review"
-      }
-    ],
-    "conferences": [
-      {
-        "conference": "Aip Conference Proceedings",
-        "title": "Wind Power Prediction Interval Forecasting using DeepAR and DeepState models",
-        "date": "20-10-2023",
-        "year": 2023,
-        "role": "Main Author",
-        "venue": "Nagarjuna College of Engineering and Technology in Bengaluru, India",
-        "url": "https://scholar.google.com/scholar?q=Wind+Power+Prediction+Interval+Forecasting+using+DeepAR+and+DeepState+models"
-      },
-      {
-        "conference": "International Virtual conference on Advances in Communication, Machine Learning, Embedded with Internet of Things",
-        "title": "Depth Based Routing Protocol using cluster pattern with Robust Data Transmission Range in UWSNs",
-        "date": "09-04-2021",
-        "year": 2021,
-        "role": "Co Author",
-        "venue": "Kongu Engineering College",
-        "url": "https://scholar.google.com/scholar?q=Depth+Based+Routing+Protocol+using+cluster+pattern+with+Robust+Data+Transmission+Range+in+UWSNs"
-      },
-      {
-        "conference": "Conference on Data Science and Cyber Security -2020",
-        "title": "Activity Recognition using data collected from mobile phone accelerometer and gyroscope",
-        "date": "28-11-2020",
-        "year": 2020,
-        "role": "Co Author",
-        "venue": "PSG CARE",
-        "url": "https://scholar.google.com/scholar?q=Activity+Recognition+using+data+collected+from+mobile+phone+accelerometer+and+gyroscope"
-      },
-      {
-        "conference": "International Conference on Automation, Signal Processing, Instrumentation and Control",
-        "title": "Fresh water Aqua culturing using under water Sensors",
-        "date": "28-02-2020",
-        "year": 2020,
-        "role": "Co Author",
-        "venue": "Conference Proceedings",
-        "url": "https://scholar.google.com/scholar?q=Fresh+water+Aqua+culturing+using+under+water+Sensors"
-      },
-      {
-        "conference": "2020 International Conference on Innovative Trends in Information Technology (ICITIIT)",
-        "title": "Early Prediction of Parkinson's Disease (PD) Using Ensemble Classifiers",
-        "date": "13-02-2020",
-        "year": 2020,
-        "role": "Co Author",
-        "venue": "Conference Proceedings",
-        "url": "https://scholar.google.com/scholar?q=Early+Prediction+of+Parkinson%27s+Disease+%28PD%29+Using+Ensemble+Classifiers"
-      },
-      {
-        "conference": "International Conference on Industrial Water, Energy and Environment",
-        "title": "An IoT Framework on Predictive Analytics for Wind Turbines to improve Energy Production",
-        "date": "25-01-2019",
-        "year": 2019,
-        "role": "Co Author",
-        "venue": "OTHERS",
-        "url": "https://scholar.google.com/scholar?q=An+IoT+Framework+on+Predictive+Analytics+for+Wind+Turbines+to+improve+Energy+Production"
-      },
-      {
-        "conference": "International Conference on Intelligent Computing Systems",
-        "title": "Type 2 Fuzzy Logic Clustering Algorithm for Multi-Hop Wireless Sensor Network for Balancing Effective Energy",
-        "date": "24-11-2017",
-        "year": 2017,
-        "role": "Main Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Type+2+Fuzzy+Logic+Clustering+Algorithm+for+Multi-Hop+Wireless+Sensor+Network+for+Balancing+Effective+Energy"
-      },
-      {
-        "conference": "International Conference on Nurturing Global Mental Health",
-        "title": "An Efficient Assistive Solutions for Elderly dementia care",
-        "date": "19-05-2017",
-        "year": 2017,
-        "role": "Main Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=An+Efficient+Assistive+Solutions+for+Elderly+dementia+care"
-      },
-      {
-        "conference": "IEEE International Conference on Science, Technology, Engineering and Management (ICSTEM)",
-        "title": "Human Activity Monitoring and Recognition of Elderly People with mild Cognitive decline",
-        "date": "17-03-2017",
-        "year": 2017,
-        "role": "Main Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Human+Activity+Monitoring+and+Recognition+of+Elderly+People+with+mild+Cognitive+decline"
-      },
-      {
-        "conference": "National Conference on Data Intensive Computing",
-        "title": "Reconstruction of neuronal network from Calcium Imaging Signal data using Random Forest",
-        "date": "20-05-2016",
-        "year": 2016,
-        "role": "Main Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Reconstruction+of+neuronal+network+from+Calcium+Imaging+Signal+data+using+Random+Forest"
-      },
-      {
-        "conference": "National Conference on Data Intensive Computing",
-        "title": "Biclustering of Gene Expression Data based on various quality measures using heuristic optimization methods",
-        "date": "20-05-2016",
-        "year": 2016,
-        "role": "Main Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Biclustering+of+Gene+Expression+Data+based+on+various+quality+measures+using+heuristic+optimization+methods"
-      },
-      {
-        "conference": "International Conference on Computer Applications",
-        "title": "Hybrid Genetic Algorithm for Optimization of Bloom Filter in Spam Filtering",
-        "date": "09-03-2012",
-        "year": 2012,
-        "role": "Main Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Hybrid+Genetic+Algorithm+for+Optimization+of+Bloom+Filter+in+Spam+Filtering"
-      },
-      {
-        "conference": "IEEE Proceedings of International Conference on Computer Communication and Informatics",
-        "title": "Bloom Filter Optimization using Cuckoo Search",
-        "date": "10-02-2012",
-        "year": 2012,
-        "role": "Main Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Bloom+Filter+Optimization+using+Cuckoo+Search"
-      }
-    ],
+    "yearly_publications": {},
+    "journals": [],
+    "conferences": [],
     "books": [],
-    "contributions": [
-      {
-        "title": "Detection of Road Potholes Using Computer Vision and Machine Learning Approaches to Assist the Visually Challenged",
-        "author": "U Akshaya Devi, M.E Student Dr.Arul Anand N",
-        "nature": "Chapter",
-        "date": "28-02-2023",
-        "year": 2023
-      }
-    ],
+    "contributions": [],
     "patents": [],
     "projects": [],
     "awards": [],
-    "phd_guidance": [
-      {
-        "candidate": "Anisha C D",
-        "thesis": "Certain Investigations on non-invasive modalities for early diagnosis and assessment of Parkinson's disorder using hybrid computational techniques",
-        "date": "26-08-2025"
-      },
-      {
-        "candidate": "Madhumitha",
-        "thesis": "Static Localization with Compression sensing for Underwater Acoustic Sensor Networks",
-        "date": "02-06-2025"
-      },
-      {
-        "candidate": "Bharathi Priya",
-        "thesis": "Certain Investigations on Deterministic and Prediction Interval wind power forecasting using statistical and AI approaches",
-        "date": "03-01-2025"
-      }
-    ],
+    "phd_guidance": [],
     "scholar_url": "https://scholar.google.com/citations?user=FNeCQv0AAAAJ&hl=en&oi=ao",
     "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=57203763994",
     "scopus_id": "57203763994",
@@ -5689,7 +5221,7 @@
     "auFin": "2666781979",
     "au_fin": "2666781979",
     "date_of_joining": "02/06/2008",
-    "experience": "26+ Years",
+    "experience": "18+ Years",
     "email": "ngr.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
@@ -5700,182 +5232,39 @@
     ],
     "photo": "images/faculty/C3517.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C3517",
-    "specialization": "Distributed Systems",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "Distributed Systems"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Cryptography and Network Security",
-      "swarm intelligence",
-      "Distributed Systems",
-      "Java Programming",
-      "Operating Systems",
-      "Unix System Programming"
-    ],
-    "academic_experience": [
-      "Lecturer, Sri krishna College of Engineering & Technology, coimbatore, during ( 26/06/2000 - 23/09/2006 )",
-      "Assistant professor Sl.Grade, PSG college of Technology, coimbatore, during ( 01/06/2015 - Till Date )"
-    ],
+    "subject_expertise": [],
+    "academic_experience": [],
     "memberships": [],
-    "bio": "I have 20 + years of teaching experience. My area of interests include Distributed systems, Cryptography,.",
-    "publications": 14,
-    "journals_count": 6,
-    "conferences_count": 6,
-    "books_count": 2,
+    "bio": "Dr. GOPIKA RANI N serves as Assistant Professor (Sl. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 02/06/2008. Holds B.E..",
+    "publications": 0,
+    "journals_count": 0,
+    "conferences_count": 0,
+    "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 4,
-    "programmes_attended_count": 6,
+    "programmes_organised_count": 0,
+    "programmes_attended_count": 0,
     "metrics": {
-      "publications_count": 14,
-      "journals_count": 6,
-      "conferences_count": 6,
-      "books_count": 2,
+      "publications_count": 0,
+      "journals_count": 0,
+      "conferences_count": 0,
+      "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {
-      "2015": 2,
-      "2016": 1,
-      "2020": 3,
-      "2021": 2,
-      "2022": 1,
-      "2023": 3,
-      "2025": 1
-    },
-    "journals": [
-      {
-        "journal": "Journal Of Intelligent & Fuzzy Systems",
-        "title": "Safemedchain—drug counterfeit prevention and recommendation using blockchain and machine learning",
-        "year": 2023,
-        "role": "Main Author",
-        "volume": "44",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Safemedchain%E2%80%94drug+counterfeit+prevention+and+recommendation+using+blockchain+and+machine+learning"
-      },
-      {
-        "journal": "YMER",
-        "title": "A Novel Collaborative Caching Technique To Improve Performance on Data Storage In Hadoop",
-        "year": 2022,
-        "role": "Main Author",
-        "volume": "21",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+Novel+Collaborative+Caching+Technique+To+Improve+Performance+on+Data+Storage+In+Hadoop"
-      },
-      {
-        "journal": "INTERNATIONAL JOURNAL OF rojar MULTIDISCIPLINARY EDUCATIONAL RESEARCH",
-        "title": "DETECTION OF BRAIN TUMOR USING CONVOLUTIONAL NEURAL NETWORK IN MEDICAL IMAGING",
-        "year": 2020,
-        "role": "Main Author",
-        "volume": "9",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=DETECTION+OF+BRAIN+TUMOR+USING+CONVOLUTIONAL+NEURAL+NETWORK+IN+MEDICAL+IMAGING"
-      },
-      {
-        "journal": "WSEAS Transactions on Computers",
-        "title": "Comparative Analysis of Turbo and LDPC Codes for Reduced Storage and Retrieval of Data Reduced Storage and Retrieval of Data",
-        "year": 2015,
-        "role": "Main Author",
-        "volume": "14",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Comparative+Analysis+of+Turbo+and+LDPC+Codes+for+Reduced+Storage+and+Retrieval+of+Data+Reduced+Storage+and+Retrieval+of+Data"
-      },
-      {
-        "journal": "International Journal of Applied Engineering Research",
-        "title": "A Novel Approach To Tornado Codes For Archival Storage System",
-        "year": 2015,
-        "role": "Main Author",
-        "volume": "10",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+Novel+Approach+To+Tornado+Codes+For+Archival+Storage+System"
-      },
-      {
-        "journal": "European Journal of Scientific Research",
-        "title": "A Novel Approach to Enhance Reliability in Hadoop with Reduced Storage Requirement",
-        "year": 2012,
-        "role": "Main Author",
-        "volume": "80",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+Novel+Approach+to+Enhance+Reliability+in+Hadoop+with+Reduced+Storage+Requirement"
-      }
-    ],
-    "conferences": [
-      {
-        "conference": "International Conference on Communication Computing Networking and Control in Cyber Physical Systems Ccncps 2025",
-        "title": "Hashed Nebula: Self-attention with Feature Engineering for Dynamic Malware Detection",
-        "date": "10-06-2025",
-        "year": 2025,
-        "role": "Co Author",
-        "venue": "Outside India",
-        "url": "https://scholar.google.com/scholar?q=Hashed+Nebula%3A+Self-attention+with+Feature+Engineering+for+Dynamic+Malware+Detection"
-      },
-      {
-        "conference": "2023 International Conference on Intelligent Systems for Communication, IoT and Security (ICISCoIS)",
-        "title": "Image Based Plant Disease Classification with Cause and Severity Analysis and Remedial Action",
-        "date": "19-04-2023",
-        "year": 2023,
-        "role": "Main Author",
-        "venue": "Conference Proceedings",
-        "url": "https://scholar.google.com/scholar?q=Image+Based+Plant+Disease+Classification+with+Cause+and+Severity+Analysis+and+Remedial+Action"
-      },
-      {
-        "conference": "2023 International Conference on Intelligent Systems for Communication, IoT and Security (ICISCoIS)",
-        "title": "Analysis of Trust aware Web Services using Federated Learning",
-        "date": "10-02-2023",
-        "year": 2023,
-        "role": "Co Author",
-        "venue": "Conference Proceedings",
-        "url": "https://scholar.google.com/scholar?q=Analysis+of+Trust+aware+Web+Services+using+Federated+Learning"
-      },
-      {
-        "conference": "ISTE Sponsored 6th International E-Conference on Latest Trends in Science, Engineering and Technology (ICLTSET‘20)",
-        "title": "SYSTEMATIZED IMAGE PROCESSING BASED MALARIA DIAGNOSTIC SYSTEM",
-        "date": "13-04-2020",
-        "year": 2020,
-        "role": "Main Author",
-        "venue": "Karpagam Institute of Technology, Coimbatore",
-        "url": "https://scholar.google.com/scholar?q=SYSTEMATIZED+IMAGE+PROCESSING+BASED+MALARIA+DIAGNOSTIC+SYSTEM"
-      },
-      {
-        "conference": "6th International Conference on Advanced Computing and Communication Systems (ICACCS)",
-        "title": "Detection of Brain Tumor in Medical Imaging",
-        "date": "06-03-2020",
-        "year": 2020,
-        "role": "Co Author",
-        "venue": "Sri Eshwar college of Engineering",
-        "url": "https://scholar.google.com/scholar?q=Detection+of+Brain+Tumor+in+Medical+Imaging"
-      },
-      {
-        "conference": "National Conference on Data Intensive Computing",
-        "title": "High Availability in HDFS : Forming Distributed Cluster of NameNodes",
-        "date": "29-04-2016",
-        "year": 2016,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=High+Availability+in+HDFS+%3A+Forming+Distributed+Cluster+of+NameNodes"
-      }
-    ],
+    "yearly_publications": {},
+    "journals": [],
+    "conferences": [],
     "books": [],
-    "contributions": [
-      {
-        "title": "Optimizing Supply Chain System for Smart Manufacturing",
-        "author": "Dr. Hema Priya N., IT Dr.Gopika Rani N Dr.Rathika P D, RAE",
-        "nature": "Chapter",
-        "date": "31-08-2021",
-        "year": 2021
-      },
-      {
-        "title": "Analysis of Heart Disease Prediction Using Machine Learning Techniques",
-        "author": "Dr. Hema Priya N., IT Dr.Gopika Rani N Dr.Shymala Gowri S, IT",
-        "nature": "Chapter",
-        "date": "30-03-2021",
-        "year": 2021
-      }
-    ],
+    "contributions": [],
     "patents": [],
     "projects": [],
     "awards": [],
@@ -8308,7 +7697,7 @@
   {
     "id": 24,
     "fac_id": "918",
-    "fac_code": "C6599",
+    "fac_code": "C6598",
     "name": "Ms. PAVITHRA K S",
     "designation": "Assistant Professor",
     "category": "asst",
@@ -8319,50 +7708,48 @@
     "aicte_id": "1-9431680750",
     "auFin": "2692661990",
     "au_fin": "2692661990",
-    "date_of_joining": "02/04/2025",
-    "experience": "3+ Years",
-    "email": "ksp.cse@psgtech.ac.in",
-    "degrees": "B.Tech.",
+    "date_of_joining": "24/03/2025",
+    "experience": "4+ Years",
+    "email": "pur.cse@psgtech.ac.in",
+    "degrees": "B.E.",
     "qualifications": [
       {
-        "raw": "B.Tech ( Information Technology ) - Karunanidhi Institute of Technology, Coimbatore Affiliated to Anna University, Chennai - 2012M.E ( Computer Science ) - Coimbatore Institute of Technology, Coimbatore Affiliated to Anna University, Chennai - 2014",
+        "raw": "B.E ( Computer Science ) - K.S.Rangasamy College of Technology - 2010M.E ( Computer Science ) - Government College of Technology - 2017",
         "supervisor": ""
       }
     ],
-    "photo": "images/faculty/C6599.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6599",
-    "specialization": "Cyber security, Cryptography and Network Security",
+    "photo": "images/faculty/C6598.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6598",
+    "specialization": "Blockchain, Machine Learning",
     "research_areas": [
-      "Cyber security",
-      "Cryptography and Network Security"
+      "Blockchain",
+      "Machine Learning"
     ],
     "subject_expertise": [
-      "Cryptography and Network Security",
-      "Database Management System",
-      "web security"
+      "Data Structures",
+      "Machine Learning"
     ],
     "academic_experience": [
-      "Assistant Professor, Hindusthan Institute of Technology, coimbatore, during ( 07/07/2023 - 29/03/2025 )",
-      "Assistant Professor, PSG College of Technology, coimbatore, during ( 02/04/2025 - Till Date )"
+      "Assistant Professor(Contract), Government College of Technology, Coimbatore, during ( 22/11/2022 - 31/01/2025 )"
     ],
     "memberships": [],
-    "bio": "I serve as an Assistant Professor in the Department of Computer Science and Engineering, bringing two years of academic experience. I have qualified the GATE and leveraged the opportunity to complete a Master of Engineering in Computer Science and Engineering from Coimbatore Institute of Technology, affiliated with Anna University, graduating with Distinction. I hold a Bachelor of Technology in Information Technology from Kalaignar Karunanidhi Institute of Technology with First Class. My academic journey is driven by a deep passion for Cyber Security and a dedication to fostering innovation, research, and student development in the field of computer science.",
+    "bio": "I am working as Assistant Professor at PSG College of Technology since March 2025 with over 2 years of academic experience and more than 3 years of industrial experience. I have completed my Master of Engineering (M.E.) in Computer Science and Engineering from Government College of Technology with First class in the year 2017 and Bachelor of Engineering (B.E.) in Computer Science and Engineering from K.S.Rangasamy College of Technology with First Class - Distinction in the year 2010. My areas of interest include Machine Learning and Data Analytics.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 1,
+    "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
+    "programmes_organised_count": 1,
     "programmes_attended_count": 5,
     "metrics": {
       "publications_count": 0,
       "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 1,
+      "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
@@ -8372,17 +7759,7 @@
     "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [
-      {
-        "role": "Co Investigator",
-        "application_no": "202641044776",
-        "title": "A SYSTEM WITH MULTI SENSOR CONSENSUS TAILGATING DETECTION USING VIDEO ANALYTICS AND DOOR EVENT SIGNAL",
-        "level": "National",
-        "registered_with": "",
-        "year": 2026,
-        "status": "Published"
-      }
-    ],
+    "patents": [],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
