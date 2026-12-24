@@ -1,5 +1,5 @@
 {
-  "last_synced_utc": "2026-12-24T07:21:27Z",
+  "last_synced_utc": "2026-12-24T20:16:51Z",
   "last_synced_display": "24 Dec 2026",
   "source": "https://www.psgtech.edu/ (facultyDetails.php, prografac.php, facgen.php, detailed_profile.php, projects.php)",
   "total_faculty": 35,
@@ -7,7 +7,7 @@
   "professors_count": 4,
   "associate_professors_count": 5,
   "assistant_professors_count": 26,
-  "total_publications": 585,
-  "total_patents": 20,
-  "total_projects": 19
+  "total_publications": 541,
+  "total_patents": 14,
+  "total_projects": 12
 }
