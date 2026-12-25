@@ -1370,67 +1370,94 @@
         "title": "Design and Development of AI powered Cognitive Remediation Therapy through Gaming for Schizophrenia patients",
         "agency": "DST",
         "role": "Co Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Ongoing",
+        "from": "2020",
+        "to": "2023",
+        "co_investigators": "Dr.Karpagam G R Dr. Vidhyapriya R, BME Dr.Umamaheswari K, IT Dr. Pradeep Palaniappan, Dr. G Raghuthaman, Dr. Syed Ummar Ibrahim, Dr. Anuja S Panicker,"
       },
       {
         "title": "DBT sponsored Postgraduate Certificate Course in Data analytics and Management in Bioinformatics",
         "agency": "DBT",
         "role": "Co Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2018",
+        "to": "2021",
+        "co_investigators": "Dr.Karpagam G R Dr. Banu Rekha B, BME"
       },
       {
         "title": "The Green Cloud Project: Innovative Product Lifecycle Management Solutions through Energy - Efficient Cloud Computing for Small and Medium Enterprises",
         "agency": "AICTE and Siemens",
         "role": "Principal Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2013",
+        "to": "2016",
+        "co_investigators": "Dr.Venkatesan R Dr.Neelakrishnan S, AUT"
       },
       {
         "title": "The Green Cloud Project NAFETIC Innovative Product Lifecycle Management (PLM) Solutions through Energy-Efficient Cloud Computing for Small and Medium Enterprises",
         "agency": "AICTE, New Delhi",
         "role": "Co Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2013",
+        "to": "2016",
+        "co_investigators": "Dr.Rajesh P K, AUT Dr.Karpagam G R"
       },
       {
         "title": "Cloud based Dynamic Service Discovery for Emergency Management",
         "agency": "AICTE RPS",
         "role": "Co Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2013",
+        "to": "2016",
+        "co_investigators": "Dr.Karpagam G R Dr.Venkatesan R"
       },
       {
         "title": "Setting up og PSG-Cordys Cloud Computing Laboratory",
         "agency": "Cordys, Hyderabad and Vanenburg ,Coimbatore",
         "role": "Principal Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2009",
+        "to": "2012"
       },
       {
         "title": "Setting up of PSG-Cordys Service Oriented Architecture Laboratory",
         "agency": "Cordys, Hyderabad",
         "role": "Principal Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2008",
+        "to": "2010"
       },
       {
         "title": "Cordys Process Factory challenges – Mash Apps ’09 -E-Governance in Academics",
         "agency": "Vanenburg",
         "role": "Principal Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2009",
+        "to": "2010"
       },
       {
         "title": "Investigations of Bugs /Complaints in Open Hardware Platform Interface",
         "agency": "HP USA",
         "role": "Principal Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2008",
+        "to": "2009"
       },
       {
         "title": "Plugins for Open HPI",
         "agency": "HP USA",
         "role": "Principal Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2008",
+        "to": "2009"
       },
       {
         "title": "Setting up of Open Source Software Laboratory",
         "agency": "COGNIZANT TECHNOLOGY SOLUTIONS",
         "role": "Principal Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed",
+        "from": "2006",
+        "to": "2008"
       }
     ],
     "awards": [
@@ -1613,7 +1640,7 @@
   {
     "id": 2,
     "fac_id": "522",
-    "fac_code": "C1154",
+    "fac_code": "C6010",
     "name": "Dr. JAYASHREE L S",
     "designation": "Professor",
     "category": "prof",
@@ -1624,64 +1651,991 @@
     "aicte_id": "1-3210656770",
     "auFin": "2621081974",
     "au_fin": "2621081974",
-    "date_of_joining": "24/02/1997",
-    "experience": "29+ Years",
-    "email": "grk.cse@psgtech.ac.in",
-    "degrees": "M.E., Ph.D.",
+    "date_of_joining": "01/06/2016",
+    "experience": "10+ Years",
+    "email": "lsj.cse@psgtech.ac.in",
+    "degrees": "B.E.",
     "qualifications": [
       {
-        "raw": "ME ( CSE ) - PSG College of Technology,Bharathiar University - 1998 ( Certi.A COURSE ON PB,ORACLE, V ) - Hi Tech Computers, Malleshwaram, Bangalore - 1996BE ( CSE ) - Kongu Engineering College , Bharathiar - 1992",
+        "raw": "B.E ( Electronics and Communication ) - Government College of Technology - 1995M.E ( Computer Science & Engineering ) - Government College of Technology - 1997Ph.D (Computer Science ) - Anna university, Chennai - 05/05/2009",
         "supervisor": ""
-      },
-      {
-        "raw": "Ph.D (Information and Communication ) - PSG College of Technology,Anna University - 05/05/2008",
-        "supervisor": "Dr.S.N.Sivanandam"
       }
     ],
-    "photo": "images/faculty/C1154.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C1154",
-    "specialization": "Computer Science & Engineering",
+    "photo": "images/faculty/C6010.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6010",
+    "specialization": "IoT Data Analytics, Computer Networks Performance Optimization, Evolutionary Algorithms, Mobile Computing, Biomedical Sensors, Computational Intelligence",
     "research_areas": [
-      "Computer Science & Engineering"
+      "IoT Data Analytics",
+      "Computer Networks Performance Optimization",
+      "Evolutionary Algorithms",
+      "Mobile Computing",
+      "Biomedical Sensors",
+      "Computational Intelligence",
+      "Development of Biomedical Devices",
+      "Wireless Networks",
+      "Internet of Things (IoT)"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Internet of Things (IoT)",
+      "Computer Networks",
+      "Mobile Computing",
+      "Development of Wearable Health care devices",
+      "Edge computing & Edge Analytics",
+      "AI in Healthcare",
+      "Design Thinking"
+    ],
     "academic_experience": [],
-    "memberships": [],
-    "bio": "Dr. JAYASHREE L S serves as Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 24/02/1997. Holds M.E., Ph.D..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
-    "books_count": 0,
-    "patents_count": 0,
-    "projects_count": 0,
-    "awards_count": 0,
-    "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "memberships": [
+      "Member - INSTITUTION OF ELECTRICAL AND ELECTRONICS ENGINEERS, USA",
+      "Fellow - INSTITUTION OF ENGINRERS(INDIA), KOLKATTA",
+      "Life Member - COMPUTER SOCIETY OF INDA, DELHI",
+      "Life Member - COMPUTER SCIENCE TEACHERS ASSOCIATION, USA",
+      "Member - Association for Computing Machinery, New York , US",
+      "Member - ACM India Expanding Regions Technology Policy Committee , New York"
+    ],
+    "bio": "Professor L. S. Jayashree has over 25 years of teaching experience and 20+ years of research leadership in Computer Science and Engineering, with core expertise in Computer Networks, Wireless Networks, Internet of Things (IoT), Edge Computing, and Embedded Machine Learning, and a strong specialization in IoT-enabled smart wearable systems for assistive and connected healthcare applications. She has authored 300+ publications in indexed, peer-reviewed international journals and conferences and has led several externally funded R&D initiatives, including serving as Principal Investigator for major DST-funded projects under the DST-SEED and DST-BDTD schemes and also under BIRAC . She played a pivotal role in establishing the DST supported Centre of Excellence for Assistive Technology and Rehabilitation Engineering Solutions (PSG CARES) in 2019. As a Professor-in-charge and Coordinator of the Center, she is actively involved in developing, clinically validating, and commercializing wearable assistive devices for geriatric and neurological care. With close collaboration with a few leading medical institutions like PSG Institute of Medical Sciece & Research, Neuro Foundation etc., she has successfully taken multiple assistive devices ( Gait Watch R, Memory Aide, Dia Sole, Vita Link etc.) through clinical validation and commercialization. Her work also includes industry consultancy engagements with Agna Inc. and Glibster Lifestyle Inc., supporting technology translation and deployment. Professor Jayashree holds three published patents in the assistive healthcare and wearable technology domain. She has successfully guided six Ph.D. scholars to completion and is currently supervising three doctoral researchers, contributing significantly to advanced research training. She serves as Vice President of the Institution’s Innovation Cell since 2020 onwards and she is instrumental in drafting the Innovation & Start up policy of the institution. Several major Innovation & Entrepreneurship events have been organized under her leadership including a series of Innovation Ambassador training programmes, Regional Entrepreneurship Conference conducted in collaboration with EDII , Ahmedabad etc. She is a recipient of prestigious national awards, including the INAE Innovative Project Potential Award and the ISTE National Award for Innovative Work in Engineering and Technology. She was shortlisted as a Finalist for the AICTE National Teachers’ Award (2023 & 2024), received the Nokia Best Paper Award, and was conferred the Best Outstanding Academic Award of PSG College of Technology (2018–19). She has received the honor of being awarded USD 30000 in cloud credits from Google , USA in September 2026 under Gemini Academic Research Programme , for advancing her research in healthcare using Responsible AI models . https://lsjpsgcse.github.io/Portfolio/ https://sites.google.com/psgtech.ac.in/prof-l-s-jayashree/ https://lsjpsgcse.github.io/PSG_CARES/",
+    "publications": 79,
+    "journals_count": 52,
+    "conferences_count": 21,
+    "books_count": 6,
+    "patents_count": 5,
+    "projects_count": 7,
+    "awards_count": 11,
+    "phd_guided_count": 6,
+    "programmes_organised_count": 19,
+    "programmes_attended_count": 4,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
-      "books_count": 0,
-      "patents_count": 0,
-      "funded_projects_count": 0,
-      "awards_count": 0,
-      "phd_guided_count": 0
+      "publications_count": 79,
+      "journals_count": 52,
+      "conferences_count": 21,
+      "books_count": 6,
+      "patents_count": 5,
+      "funded_projects_count": 7,
+      "awards_count": 11,
+      "phd_guided_count": 6
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
-    "books": [],
-    "contributions": [],
-    "patents": [],
-    "projects": [],
-    "awards": [],
-    "phd_guidance": [],
-    "scholar_url": "https://scholar.google.com/citations?hl=en&user=MsVSOuwAAAAJ",
-    "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=36131590200",
-    "scopus_id": "36131590200",
+    "yearly_publications": {
+      "2015": 6,
+      "2016": 10,
+      "2017": 10,
+      "2018": 4,
+      "2019": 11,
+      "2020": 1,
+      "2021": 2,
+      "2022": 5,
+      "2023": 2,
+      "2024": 4,
+      "2025": 1
+    },
+    "journals": [
+      {
+        "journal": "Medical Data Mining",
+        "title": "Medical image enhancement for improved diagnostic accuracy using generative adversarial network",
+        "year": 2025,
+        "role": "Co Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Medical+image+enhancement+for+improved+diagnostic+accuracy+using+generative+adversarial+network"
+      },
+      {
+        "journal": "Journal of Gerontology & Geriatric Medicine",
+        "title": "Severity Assessment Framework for Parkinson’s Disease with Real-Time Bio-Kinematic Movement Tracking Using Multi-Kinect System",
+        "year": 2024,
+        "role": "Main Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Severity+Assessment+Framework+for+Parkinson%E2%80%99s+Disease+with+Real-Time+Bio-Kinematic+Movement+Tracking+Using+Multi-Kinect+System"
+      },
+      {
+        "journal": "International Journal of Biology and Biomedicine",
+        "title": "Optimising Seismocardiography for Precision Cardiac Diagnosis with Advanced Signal Processing Algorithms",
+        "year": 2024,
+        "role": "Main Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Optimising+Seismocardiography+for+Precision+Cardiac+Diagnosis+with+Advanced+Signal+Processing+Algorithms"
+      },
+      {
+        "journal": "Journal of Artificial Intelligence and Capsule Networks",
+        "title": "Deep Learning Model for Estimation of LV Ejection Fraction from Echocardiogram",
+        "year": 2024,
+        "role": "Main Author",
+        "volume": "6",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Deep+Learning+Model+for+Estimation+of+LV+Ejection+Fraction+from+Echocardiogram"
+      },
+      {
+        "journal": "Topics In Geriatric Rehabilitation",
+        "title": "A Quantitative Gait Assessment Approach Using a Wearable Device and Its Validation for Different Neurological Disorder Conditions",
+        "year": 2024,
+        "role": "Main Author",
+        "volume": "40",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Quantitative+Gait+Assessment+Approach+Using+a+Wearable+Device+and+Its+Validation+for+Different+Neurological+Disorder+Conditions"
+      },
+      {
+        "journal": "Journal Of Enabling Technologies",
+        "title": "System for classification of human gaits using markerless motion capture sensor",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "17",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=System+for+classification+of+human+gaits+using+markerless+motion+capture+sensor"
+      },
+      {
+        "journal": "Computer Systems Science And Engineering",
+        "title": "Latency minization using adaptive load balancing technique in microservices applications",
+        "year": 2023,
+        "role": "Co Author",
+        "volume": "46",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Latency+minization+using+adaptive+load+balancing+technique+in+microservices+applications"
+      },
+      {
+        "journal": "Ksii Transactions On Internet And Information Systems",
+        "title": "Fusion of Blockchain-IoT Network to improve supplychain traceability using Ethermint Smartchain - A Review",
+        "year": 2022,
+        "role": "Co Author",
+        "volume": "16",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Fusion+of+Blockchain-IoT+Network+to+improve+supplychain+traceability+using+Ethermint+Smartchain+-+A+Review"
+      },
+      {
+        "journal": "International Journal of Biology and Biomedicine",
+        "title": "A Real-time Gait Monitoring System based on Edge Computing using Motion Capture Techniques for Knee Injury Analysis",
+        "year": 2022,
+        "role": "Main Author",
+        "volume": "7",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Real-time+Gait+Monitoring+System+based+on+Edge+Computing+using+Motion+Capture+Techniques+for+Knee+Injury+Analysis"
+      },
+      {
+        "journal": "Sensors",
+        "title": "Toward Better Food Security Using Concepts from Industry 5.0",
+        "year": 2022,
+        "role": "Co Author",
+        "volume": "22",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Toward+Better+Food+Security+Using+Concepts+from+Industry+5.0"
+      },
+      {
+        "journal": "Cybernetics and Systems",
+        "title": "Ethereum Blockchain-Based Authentication Approach for Data Sharing in Cloud Storage Model",
+        "year": 2022,
+        "role": "Co Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Ethereum+Blockchain-Based+Authentication+Approach+for+Data+Sharing+in+Cloud+Storage+Model"
+      },
+      {
+        "journal": "International Journal of Information Privacy,Security and Integrity",
+        "title": "A Survey on User Privacy Preserving Blockchain for Health Insurance uding Ethereum Smart Contract",
+        "year": 2022,
+        "role": "Co Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Survey+on+User+Privacy+Preserving+Blockchain+for+Health+Insurance+uding+Ethereum+Smart+Contract"
+      },
+      {
+        "journal": "Wireless Personal Communications, Springer",
+        "title": "A Survey on Successive Interference Cancellation Schemes in Non-Orthogonal Multiple Access for Future Radio Access",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Survey+on+Successive+Interference+Cancellation+Schemes+in+Non-Orthogonal+Multiple+Access+for+Future+Radio+Access"
+      },
+      {
+        "journal": "MDPI Journal on Algorithms",
+        "title": "Incremental learning for Classfication of Unstructured Data Using Extreme Learning Machine",
+        "year": 2018,
+        "role": "Co Author",
+        "volume": "11",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Incremental+learning+for+Classfication+of+Unstructured+Data+Using+Extreme+Learning+Machine"
+      },
+      {
+        "journal": "Springer ,Cluster Computing, The Journal of Networks, Software Tools and Applications",
+        "title": "Fuzzy Rough Set Inspired Rate Adaptation and resource allocation using Hidden Markov Model (FRSIRA-HMM) in mobile ad hoc networks",
+        "year": 2018,
+        "role": "Main Author",
+        "volume": "20",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Fuzzy+Rough+Set+Inspired+Rate+Adaptation+and+resource+allocation+using+Hidden+Markov+Model+%28FRSIRA-HMM%29+in+mobile+ad+hoc+networks"
+      },
+      {
+        "journal": "Journal of Ambient Intelligence and Smart Environments, IOS PRESS",
+        "title": "Biogeography-Based Krill Herd algorithm for Energy Efficient Clustering in Wireless Sensor Networks for Structural Health Monitoring Application",
+        "year": 2018,
+        "role": "Co Author",
+        "volume": "10",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Biogeography-Based+Krill+Herd+algorithm+for+Energy+Efficient+Clustering+in+Wireless+Sensor+Networks+for+Structural+Health+Monitoring+Application"
+      },
+      {
+        "journal": "Pakistan Journal of BioTechnonolgy (Scopus Indexed)",
+        "title": "AUTOMATED INTEGRATED CLUSTERING ALGORITHM FOR MAMMOGRAPHIC MASS SEGMENTATION",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "14",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=AUTOMATED+INTEGRATED+CLUSTERING+ALGORITHM+FOR+MAMMOGRAPHIC+MASS+SEGMENTATION"
+      },
+      {
+        "journal": "International Journal of Computer Applications",
+        "title": "Threshold-based Energy Efficient Clustering Protocol for Corrosion Risk Monitoring of Reinforced Concrete",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "157",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Threshold-based+Energy+Efficient+Clustering+Protocol+for+Corrosion+Risk+Monitoring+of+Reinforced+Concrete"
+      },
+      {
+        "journal": "Inderscience",
+        "title": "Combined Vibration and RF Harvester (Cvrh) Technique for Energy Management in Sensor Device",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Combined+Vibration+and+RF+Harvester+%28Cvrh%29+Technique+for+Energy+Management+in+Sensor+Device"
+      },
+      {
+        "journal": "Computational Intelligence Studies",
+        "title": "Intelligent comfort management agent for smart residential buildings using an updated Q learning algorithm",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "6",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Intelligent+comfort+management+agent+for+smart+residential+buildings+using+an+updated+Q+learning+algorithm"
+      },
+      {
+        "journal": "Elsevier,Computers & Electrical Engineering",
+        "title": "An Erlang Factor Integrated Channel Allocation Method for Boosting Quality of Services in mobile ad hoc networks",
+        "year": 2017,
+        "role": "Co Author",
+        "volume": "65",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Erlang+Factor+Integrated+Channel+Allocation+Method+for+Boosting+Quality+of+Services+in+mobile+ad+hoc+networks"
+      },
+      {
+        "journal": "Springer, Neural Computing and Applications",
+        "title": "Application of fuzzy cognitive maps for crack catagorization in columns of reinforced concrete structures",
+        "year": 2017,
+        "role": "Co Author",
+        "volume": "28",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Application+of+fuzzy+cognitive+maps+for+crack+catagorization+in+columns+of+reinforced+concrete+structures"
+      },
+      {
+        "journal": "Elsevier, Computers and Electronics in Agriculture",
+        "title": "Hybrid learning of fuzzy cognitive maps for sugarcane yield classification",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Hybrid+learning+of+fuzzy+cognitive+maps+for+sugarcane+yield+classification"
+      },
+      {
+        "journal": "Springer (SCI-E Indexed), Wireless Personal Communications",
+        "title": "An Enhanced delay sensitive packet scheduling to maximize network life time",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Enhanced+delay+sensitive+packet+scheduling+to+maximize+network+life+time"
+      },
+      {
+        "journal": "Middle-East Journal of Scientific Research",
+        "title": "A Computer-assisted Crack Predicting System for Oil and Gas Pipelines Using Fuzzy Cognitive Map",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "24",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Computer-assisted+Crack+Predicting+System+for+Oil+and+Gas+Pipelines+Using+Fuzzy+Cognitive+Map"
+      },
+      {
+        "journal": "Medwell Journals",
+        "title": "A Novel Smart Home Energy Management System for Residential Buildings",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "15",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Novel+Smart+Home+Energy+Management+System+for+Residential+Buildings"
+      },
+      {
+        "journal": "International journal of Printing, Packaging and Allied Sciences",
+        "title": "Hybrid ANFIS Models for Short Term Energy Demand Forecasting",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "4",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Hybrid+ANFIS+Models+for+Short+Term+Energy+Demand+Forecasting"
+      },
+      {
+        "journal": "Springer, Smart Innovation, Systems and Technologies (SIST)",
+        "title": "Soil Moisture Forecasting using Ensembles of Classifiers",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Soil+Moisture+Forecasting+using+Ensembles+of+Classifiers"
+      },
+      {
+        "journal": "Neural computing and Applications",
+        "title": "Application of fuzzy cognitive maps for crack catagorization in columns of reinforced concrete structures",
+        "year": 2016,
+        "role": "Co Author",
+        "volume": "27",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Application+of+fuzzy+cognitive+maps+for+crack+catagorization+in+columns+of+reinforced+concrete+structures"
+      },
+      {
+        "journal": "Elsevier, Computer Methods and Programmes in Bio-medicine",
+        "title": "A Risk Management Model for Familial Breast Cancer: A New Application using Fuzzy Cognitive Map method",
+        "year": 2015,
+        "role": "Main Author",
+        "volume": "122",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Risk+Management+Model+for+Familial+Breast+Cancer%3A+A+New+Application+using+Fuzzy+Cognitive+Map+method"
+      },
+      {
+        "journal": "Elsevier, Computer Methods and Programmes in Bio-medicine",
+        "title": "An Integrated breast cancer risk assessment and Risk Management model based on Fuzzy Cognitive Maps",
+        "year": 2015,
+        "role": "Main Author",
+        "volume": "118",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Integrated+breast+cancer+risk+assessment+and+Risk+Management+model+based+on+Fuzzy+Cognitive+Maps"
+      },
+      {
+        "journal": "Elsevier, Procedia Computer Science",
+        "title": "Mammographic Image Enhancement Using Indirect Contrast Enhancement Techniques–A Comparative Study",
+        "year": 2015,
+        "role": "Main Author",
+        "volume": "47",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Mammographic+Image+Enhancement+Using+Indirect+Contrast+Enhancement+Techniques%E2%80%93A+Comparative+Study"
+      },
+      {
+        "journal": "International Journal of Applied Engineering Research",
+        "title": "Early Warning System for Dengue outbreak- a preliminary approach using time series forecasting",
+        "year": 2015,
+        "role": "Main Author",
+        "volume": "10",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Early+Warning+System+for+Dengue+outbreak-+a+preliminary+approach+using+time+series+forecasting"
+      },
+      {
+        "journal": "Procedia Elsevier",
+        "title": "A Review of Image Processing Techniques in Digital Mammography",
+        "year": 2015,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Review+of+Image+Processing+Techniques+in+Digital+Mammography"
+      },
+      {
+        "journal": "European Journal of Applied Science",
+        "title": "A Computer-assisted Crack Predicting System for Oil and Gas Pipelines Using Fuzzy Cognitive Map",
+        "year": 2015,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Computer-assisted+Crack+Predicting+System+for+Oil+and+Gas+Pipelines+Using+Fuzzy+Cognitive+Map"
+      },
+      {
+        "journal": "International Journal of Advance Research in Computer Science and Management Studies",
+        "title": "Cross Layer Based QOS Models and Metrics for Wireless Networks",
+        "year": 2014,
+        "role": "Main Author",
+        "volume": "2",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Cross+Layer+Based+QOS+Models+and+Metrics+for+Wireless+Networks"
+      },
+      {
+        "journal": "International Journal of Innovative Research in Computer and Communication Engineering",
+        "title": "Clustering of Data with Mixed Attributes based on Unified Similarity Metric",
+        "year": 2014,
+        "role": "Main Author",
+        "volume": "2",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Clustering+of+Data+with+Mixed+Attributes+based+on+Unified+Similarity+Metric"
+      },
+      {
+        "journal": "International Journal of Computer Applications",
+        "title": "Communication Efficient Spatial-Temporal Correlation aware Soil Moisture Monitoring Framework using Wireless Sensor Networks",
+        "year": 2013,
+        "role": "Main Author",
+        "volume": "1",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Communication+Efficient+Spatial-Temporal+Correlation+aware+Soil+Moisture+Monitoring+Framework+using+Wireless+Sensor+Networks"
+      },
+      {
+        "journal": "Wireless Communication",
+        "title": "Queuing Delay Analysis in Wireless Networks",
+        "year": 2012,
+        "role": "Main Author",
+        "volume": "4",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Queuing+Delay+Analysis+in+Wireless+Networks"
+      },
+      {
+        "journal": "Wireless Communication, CiiT",
+        "title": "Queuing Delay Analysis in Wireless Networks",
+        "year": 2012,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Queuing+Delay+Analysis+in+Wireless+Networks"
+      },
+      {
+        "journal": "Wireless Communication",
+        "title": "A Study on Query Processing in Wireless Sensor Networks",
+        "year": 2011,
+        "role": "Main Author",
+        "volume": "3",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Study+on+Query+Processing+in+Wireless+Sensor+Networks"
+      },
+      {
+        "journal": "Networking and Communication Engineering",
+        "title": "A Survey on Resource Management in Cloud Computing using Ontology Approach",
+        "year": 2011,
+        "role": "Main Author",
+        "volume": "3",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Survey+on+Resource+Management+in+Cloud+Computing+using+Ontology+Approach"
+      },
+      {
+        "journal": "Networking and Communication Engineering",
+        "title": "Survey of Routing Protocols and Attacks for Mobile Ad hoc Networks",
+        "year": 2011,
+        "role": "Main Author",
+        "volume": "3",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Survey+of+Routing+Protocols+and+Attacks+for+Mobile+Ad+hoc+Networks"
+      },
+      {
+        "journal": "Wireless Communication, CiiT",
+        "title": "A Study on Query Processing in Wireless Sensor Networks",
+        "year": 2011,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Study+on+Query+Processing+in+Wireless+Sensor+Networks"
+      },
+      {
+        "journal": "Networking and Communication, CiiT",
+        "title": "A Survey on Resource Management in Cloud Computing using Ontology Approach",
+        "year": 2011,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Survey+on+Resource+Management+in+Cloud+Computing+using+Ontology+Approach"
+      },
+      {
+        "journal": "International Journal of Computer Applications",
+        "title": "A Communication Efficient Framework for Soil Moisture Monitoring using Wireless Sensor Networks",
+        "year": 2010,
+        "role": "Main Author",
+        "volume": "1",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Communication+Efficient+Framework+for+Soil+Moisture+Monitoring+using+Wireless+Sensor+Networks"
+      },
+      {
+        "journal": "Wiley Blackwell, International Journal of Network Management,",
+        "title": "A Communication Efficient Framework for Outlier Free Data Reporting in Data Gathering Sensor Networks",
+        "year": 2008,
+        "role": "Main Author",
+        "volume": "18",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Communication+Efficient+Framework+for+Outlier+Free+Data+Reporting+in+Data+Gathering+Sensor+Networks"
+      },
+      {
+        "journal": "Journal of Digital Information Management",
+        "title": "A Robust Outlier Detection Scheme for Collaborative Sensor Networks",
+        "year": 2007,
+        "role": "Main Author",
+        "volume": "4",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Robust+Outlier+Detection+Scheme+for+Collaborative+Sensor+Networks"
+      },
+      {
+        "journal": "IEEE Press",
+        "title": "Design Challenges in Optimizing the Performance of Energy Constrained Wireless Sensor Networks",
+        "year": 2007,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Design+Challenges+in+Optimizing+the+Performance+of+Energy+Constrained+Wireless+Sensor+Networks"
+      },
+      {
+        "journal": "International Journal of Systemics, Cybernetics and Informatics",
+        "title": "An Efficient and Fault Tolerant Aggregation Scheme for Distributed Sensor Networks using Modified Z-Score Method",
+        "year": 2006,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Efficient+and+Fault+Tolerant+Aggregation+Scheme+for+Distributed+Sensor+Networks+using+Modified+Z-Score+Method"
+      },
+      {
+        "journal": "Journal of Computer Science",
+        "title": "ESAC: An Energy and Stability Aware Clustering for Heterogeneous Wireless Sensor Networks",
+        "year": 2006,
+        "role": "Main Author",
+        "volume": "1",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=ESAC%3A+An+Energy+and+Stability+Aware+Clustering+for+Heterogeneous+Wireless+Sensor+Networks"
+      },
+      {
+        "journal": "Indian Journal of Computing Technology",
+        "title": "Design Optimizations in Clustered Wireless Sensor Networks: A Survey’",
+        "year": 2006,
+        "role": "Main Author",
+        "volume": "1",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Design+Optimizations+in+Clustered+Wireless+Sensor+Networks%3A+A+Survey%E2%80%99"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "International Conference on Artificial Intelligence, Smart Grid and Smart City Applications AISGSC 2019",
+        "title": "A Smart Agricultural Model Using IoT, Mobile and Cloud-based Predictive Data Analytics",
+        "date": "25-12-2019",
+        "year": 2019,
+        "role": "Co Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=A+Smart+Agricultural+Model+Using+IoT%2C+Mobile+and+Cloud-based+Predictive+Data+Analytics"
+      },
+      {
+        "conference": "International Conference on Artificial Intelligence, Smart Grid and Smart City Applications AISGSC 2019",
+        "title": "Machine Translation using Deep Learning – A Comparison",
+        "date": "25-12-2019",
+        "year": 2019,
+        "role": "Co Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Machine+Translation+using+Deep+Learning+%E2%80%93+A+Comparison"
+      },
+      {
+        "conference": "International Conference on Artificial Intelligence, Smart Grid and Smart City Applications AISGSC 2019",
+        "title": "Agile Supply Chain Management enabled by Internet of Things and Micro services",
+        "date": "25-12-2019",
+        "year": 2019,
+        "role": "Co Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Agile+Supply+Chain+Management+enabled+by+Internet+of+Things+and+Micro+services"
+      },
+      {
+        "conference": "International Conference on Artificial Intelligence, Smart Grid and Smart City Applications AISGSC 2019",
+        "title": "Spectrum Sensing Based on Cascaded Approach for Cognitive Radios",
+        "date": "25-12-2019",
+        "year": 2019,
+        "role": "Co Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Spectrum+Sensing+Based+on+Cascaded+Approach+for+Cognitive+Radios"
+      },
+      {
+        "conference": "International Conference on Artificial Intelligence, Smart Grid and Smart City Applications AISGSC 2019",
+        "title": "A Survey on Medical Image Registration Using Deep Learning Techniques",
+        "date": "25-12-2019",
+        "year": 2019,
+        "role": "Co Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=A+Survey+on+Medical+Image+Registration+Using+Deep+Learning+Techniques"
+      },
+      {
+        "conference": "International Conference on Artificial Intelligence, Smart Grid and Smart City Applications AISGSC 2019",
+        "title": "Agent Based Temperature Monitoring System",
+        "date": "25-12-2019",
+        "year": 2019,
+        "role": "Co Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Agent+Based+Temperature+Monitoring+System"
+      },
+      {
+        "conference": "International Conference on Artificial Intelligence, Smart Grid and Smart City Applications AISGSC 2019",
+        "title": "Safest Secure and Consistent Data Services in the Storage of Cloud Computing",
+        "date": "25-12-2019",
+        "year": 2019,
+        "role": "Co Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Safest+Secure+and+Consistent+Data+Services+in+the+Storage+of+Cloud+Computing"
+      },
+      {
+        "conference": "International Conference on Artificial Intelligence, Smart Grid and Smart City Applications AISGSC 2019",
+        "title": "Smart Cultivation on Oryza Sativa using IoT",
+        "date": "25-12-2019",
+        "year": 2019,
+        "role": "Co Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Smart+Cultivation+on+Oryza+Sativa+using+IoT"
+      },
+      {
+        "conference": "Proceedings of 3rd IEEE and IFIP International Conference on Wireless and Optical Networks (WOCN 2006)",
+        "title": "E² LBC: An Energy Efficient Load Balanced Clustering Technique for Heterogeneous Wireless Sensor Networks",
+        "date": "11-04-2017",
+        "year": 2017,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=E%C2%B2+LBC%3A+An+Energy+Efficient+Load+Balanced+Clustering+Technique+for+Heterogeneous+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "First International Conference on innovations in Electrical, Information, and Communication Engineering",
+        "title": "An Integrated Erlang Factor-based Contextual Channel Allocation Scheme for Provisioning QOS in ad hoc networks",
+        "date": "04-04-2017",
+        "year": 2017,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=An+Integrated+Erlang+Factor-based+Contextual+Channel+Allocation+Scheme+for+Provisioning+QOS+in+ad+hoc+networks"
+      },
+      {
+        "conference": "International Conference on Big Data and Cloud Computig, 2017 (ICBDCC'17)",
+        "title": "Grey Wolf optimization bases Big Data Analytics for Dengue Outbreak prediction",
+        "date": "01-04-2017",
+        "year": 2017,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Grey+Wolf+optimization+bases+Big+Data+Analytics+for+Dengue+Outbreak+prediction"
+      },
+      {
+        "conference": "Proceedings of RTCNC",
+        "title": "Robust Data Aggregation Techniques in Wireless Sensor Networks",
+        "date": "10-03-2017",
+        "year": 2017,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Robust+Data+Aggregation+Techniques+in+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "IEEE TENCON 2016, IEEE Xplore, Digital library",
+        "title": "Precision agriculture: On the accuracy of multilevel and clustered ANFIS models for sugarcane yield categorization",
+        "date": "22-11-2016",
+        "year": 2016,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Precision+agriculture%3A+On+the+accuracy+of+multilevel+and+clustered+ANFIS+models+for+sugarcane+yield+categorization"
+      },
+      {
+        "conference": "IEEE TENCON 2016, IEEE Xplore , Digital library",
+        "title": "Energy Efficient Grid Clustering based Data Aggregation in Wireless Sensor Networks",
+        "date": "22-11-2016",
+        "year": 2016,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Energy+Efficient+Grid+Clustering+based+Data+Aggregation+in+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "IEEE TENCON 2016 , IEEE Xplore, Digital library",
+        "title": "Application of Novel Swarm Intelligence Algorithm for Congestion Control in Structural Health Monitoring",
+        "date": "22-11-2016",
+        "year": 2016,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Application+of+Novel+Swarm+Intelligence+Algorithm+for+Congestion+Control+in+Structural+Health+Monitoring"
+      },
+      {
+        "conference": "Proceedings of 23rd edition of Indian Engineering Congress",
+        "title": "Home Energy Management for Energy Conservation using Wireless Sensor Networks",
+        "date": "10-12-2014",
+        "year": 2014,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Home+Energy+Management+for+Energy+Conservation+using+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "Proceedings of 23rd edition of Indian Engineering Congress",
+        "title": "Spatial-Temporal Correlation Aware Soil Moisture monitoring Framework using Wireless Sensor networks",
+        "date": "10-12-2014",
+        "year": 2014,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Spatial-Temporal+Correlation+Aware+Soil+Moisture+monitoring+Framework+using+Wireless+Sensor+networks"
+      },
+      {
+        "conference": "National Ground Water Conference on Problems, Challenges and Management of Groundwater in Agriculture",
+        "title": "Communication Efficient Spatial-Temporal Correlation aware Soil Moisture Monitoring Framework using Wireless Sensor Networks",
+        "date": "04-06-2014",
+        "year": 2014,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Communication+Efficient+Spatial-Temporal+Correlation+aware+Soil+Moisture+Monitoring+Framework+using+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "Proceedings of RTCNC 2006",
+        "title": "Coverage Problem in Wireless Sensor Networks",
+        "date": "10-03-2006",
+        "year": 2006,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Coverage+Problem+in+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "Proceedings of RTCNC",
+        "title": "Clustering Techniques in Wireless Sensor Networks",
+        "date": "10-03-2006",
+        "year": 2006,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Clustering+Techniques+in+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "Proceedings of the International Conference on Information Security (ICIS’05)",
+        "title": "A Report on Secure Information Processing in Wireless Sensor Networks",
+        "date": "07-12-2005",
+        "year": 2005,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=A+Report+on+Secure+Information+Processing+in+Wireless+Sensor+Networks"
+      }
+    ],
+    "books": [
+      {
+        "publisher": "Springer International Publishing",
+        "title": "Artificial Intelligence, Smart Grid and Smart City Applications",
+        "year": 2019,
+        "role": "Co Author",
+        "edition": "1"
+      },
+      {
+        "publisher": "Springer Nature Switzerland AG",
+        "title": "Getting Started with Enterprise Internet of Things: Design Approaches and Software Architecture Models",
+        "year": 2019,
+        "role": "Main Author",
+        "edition": "1"
+      }
+    ],
+    "contributions": [
+      {
+        "title": "Role of Edge Computing to Leverage IoT-Assisted AAL Ecosystem",
+        "author": "K.Madhana, Dr.Jayashree L S",
+        "nature": "Chapter",
+        "date": "05-01-2021",
+        "year": 2021
+      },
+      {
+        "title": "Early Detection of Cognitive Impairment of Elders using Wearable Sensors",
+        "author": "S. Meenakshi Ammal, Research Scholar Dr.Jayashree L S",
+        "nature": "Chapter",
+        "date": "01-03-2020",
+        "year": 2020
+      },
+      {
+        "title": "A Risk Assessment Model for Alzheimer's Disease using Fuzzy Cognitive Map",
+        "author": "S. Meenakshi Ammal, Research Scholar Dr.Jayashree L S",
+        "nature": "Chapter",
+        "date": "08-11-2019",
+        "year": 2019
+      },
+      {
+        "title": "Industry 4.0 in Supply Chain Management",
+        "author": "Dr.Jayashree L S",
+        "nature": "Article",
+        "date": "01-11-2018",
+        "year": 2018
+      }
+    ],
+    "patents": [
+      {
+        "role": "Principal Investigator",
+        "application_no": "201941053600",
+        "title": "System and Method for Predicting the Gait wellness and Fall state of an Individual",
+        "level": "",
+        "registered_with": "Agna Inc",
+        "year": "-0001",
+        "status": "Granted"
+      },
+      {
+        "role": "Principal Investigator",
+        "application_no": "355119-001",
+        "title": "Design Registration under Medical Diagnostic Device class",
+        "level": "National",
+        "registered_with": "",
+        "year": 2021,
+        "status": "Granted"
+      },
+      {
+        "role": "Principal Investigator",
+        "application_no": "202041009311",
+        "title": "ARTIFICIAL INTELLIGENCE BASED ASSISTIVE DEVICE FOR FITNESS AND REHABILITATION APPLICATIONS",
+        "level": "National",
+        "registered_with": "Yazh Physiotherapy",
+        "year": 2020,
+        "status": "Applied"
+      },
+      {
+        "role": "Principal Investigator",
+        "application_no": "201941047865 TEMP/E1/50574/2019CHE",
+        "title": "A WEARABLE NAVIGATION ASSISTANT SYSTEM FOR COGNITIVELY-IMPAIRED INDIVIDUAL",
+        "level": "National",
+        "registered_with": "",
+        "year": 2019,
+        "status": "Published"
+      },
+      {
+        "role": "Principal Investigator",
+        "application_no": "Application No: 201941053600, TEMP/E-1/56590/2019- CHE CBR No. 42551",
+        "title": "System and Method for Predicting a Fall State and a Gait Wellness of a Person",
+        "level": "National",
+        "registered_with": "Agna Inc",
+        "year": 2020,
+        "status": "Published"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Towards Trustworthy AI for Healthcare: Evaluation, Benchmarking and Continuous Validation",
+        "agency": "Others",
+        "role": "Principal Investigator",
+        "status": "Ongoing",
+        "from": "2026",
+        "to": "2027"
+      },
+      {
+        "title": "Wearable Thoracic Fluid Content Measurement Prototype for Congestive Heart Failure Patients",
+        "agency": "Others",
+        "role": "Principal Investigator",
+        "status": "Ongoing",
+        "from": "2022",
+        "to": "2023"
+      },
+      {
+        "title": "PSG CT- PSG IMSR Joint Innovotive Projects for Preventive Cardiology Applications",
+        "agency": "Others",
+        "role": "Principal Investigator",
+        "status": "Ongoing",
+        "from": "2022",
+        "to": "2023",
+        "co_investigators": "Dr.Vasanthamani K, ECE"
+      },
+      {
+        "title": "AERO ACOUSTIC ANALYSIS CODE DEVELOPMENT FOR INTERNAL FLOW MISSILE SYSTEMS",
+        "agency": "DRDL",
+        "role": "Co Investigator",
+        "status": "Ongoing",
+        "from": "2020",
+        "to": "2022",
+        "co_investigators": "Dr.Kannan K, MEC Dr.Rudramoorthy R, PRO Dr.Jayashree L S"
+      },
+      {
+        "title": "DESIGN AND DEVELEOPMENT OF A WEARABLE NAVIGATION GUIDANCE ( WING) KIT FOR ELDERLY WITH DEMENTIA WITH A FALL PREDICTOR",
+        "agency": "DST",
+        "role": "Principal Investigator",
+        "status": "Completed and Submitted UC",
+        "from": "2018",
+        "to": "2022"
+      },
+      {
+        "title": "Design and development of Virtual Reality based Rehabilitation Device for Upper Extremity Stroke Survivors.",
+        "agency": "DST BDTD",
+        "role": "Co Investigator",
+        "status": "Ongoing",
+        "from": "2019",
+        "to": "2022",
+        "co_investigators": "Dr.Jayashree L S"
+      },
+      {
+        "title": "Dengue Outbreak Analysis in Urban Slum Area of Chennai using Machine Learning",
+        "agency": "MSSW",
+        "role": "Principal Investigator",
+        "status": "Completed",
+        "from": "2014",
+        "to": "2015"
+      }
+    ],
+    "awards": [
+      {
+        "title": "Felicitation",
+        "awarded_by": "ITEF, Kuwait chapter",
+        "date": "30/11/2026"
+      },
+      {
+        "title": "GCP Award",
+        "awarded_by": "Google Inc, USA",
+        "date": "25/09/2026"
+      },
+      {
+        "title": "G.Srinivasan Award for Best Project Guided",
+        "awarded_by": "PSG TECH Alumni Association",
+        "date": "02/07/2026"
+      },
+      {
+        "title": "Certificate of Excellence",
+        "awarded_by": "Samsung Prism",
+        "date": "05/11/2021"
+      },
+      {
+        "title": "National Award for Innovative Work in Engineering and Technology",
+        "awarded_by": "ISTE",
+        "date": "29/11/2019"
+      },
+      {
+        "title": "Dr.Sundaramurthy Best Outstanding Academic of PSG CT",
+        "awarded_by": "PSG & Sons Charities Trust",
+        "date": "01/03/2019"
+      },
+      {
+        "title": "BEST WHITE PAPER AWARD",
+        "awarded_by": "NOKIA",
+        "date": "13/10/2017"
+      },
+      {
+        "title": "Best Paper Award",
+        "awarded_by": "International Conference on Big-Data and Cloud Computing (ICBDCC17)",
+        "date": "01/04/2017"
+      },
+      {
+        "title": "Senior Member Status of IEEE",
+        "awarded_by": "IEEE",
+        "date": "01/06/2016"
+      },
+      {
+        "title": "Fellow",
+        "awarded_by": "Institution of Engineers (India)",
+        "date": "07/05/2015"
+      },
+      {
+        "title": "Innovative Project Potential Award",
+        "awarded_by": "Indian National Academy of Engineering",
+        "date": "15/12/2004"
+      }
+    ],
+    "phd_guidance": [
+      {
+        "candidate": "Geethu Mary George",
+        "thesis": "INVESTIGATIONS ON USER PRIVACY PRESERVATION DURING DATA STORAGE AND DISTRIBUTION IN SUPPLYCHAIN SYSTEM USING ETHEREUM SMARTCHAIN",
+        "date": "12-07-2024"
+      },
+      {
+        "candidate": "R Suganya",
+        "thesis": "Policies based Approaches and Techniques for QOS Adaptations in Mobile Ad-Hoc Network",
+        "date": "12-09-2019"
+      },
+      {
+        "candidate": "Vijayalakshmi",
+        "thesis": "Application of Soft Computing Techniques for Intelligent Sensor Data Aggregation in Structural Health Monitoring",
+        "date": "09-12-2017"
+      },
+      {
+        "candidate": "N Rajathi",
+        "thesis": "Certain Investigations on Soft Computer Techniques for Sensor Data Processing in Precision Agriculture Applications",
+        "date": "09-10-2017"
+      },
+      {
+        "candidate": "R Lakshmi Devi",
+        "thesis": "Empirical Studies on the Performance of Soft Computing Techniques for the Development of Early Warning System for Dengue Outbreak",
+        "date": "04-10-2017"
+      },
+      {
+        "candidate": "K Akila",
+        "thesis": "Early Detection of Breast Cancer using Image Processing Algorithms and Estimation of Overall Risk Grade",
+        "date": "05-06-2017"
+      }
+    ],
+    "scholar_url": "https://scholar.google.com/citations?user=mmNPmLoAAAAJ&hl=en",
+    "scopus_url": "",
+    "scopus_id": "",
     "orcid_id": "",
-    "linkedin_url": "https://in.linkedin.com/in/g-r-karpagam-rangaraju-68ab8353",
+    "linkedin_url": "",
     "irins_url": "https://psgtech.irins.org/",
     "source_url": "https://www.psgtech.edu/prografac.php"
   },
@@ -2886,7 +3840,9 @@
         "title": "Testing of Proposed Congestion Control Scheme in Health Care Wireless Sensor Network",
         "agency": "UGC",
         "role": "Principal Investigator",
-        "status": "PSG Tech Official Record"
+        "status": "Completed and Submitted UC",
+        "from": "2017",
+        "to": ""
       }
     ],
     "awards": [
@@ -7364,7 +8320,7 @@
     "auFin": "2692661990",
     "au_fin": "2692661990",
     "date_of_joining": "02/04/2025",
-    "experience": "1 Year 8 Mos",
+    "experience": "3+ Years",
     "email": "ksp.cse@psgtech.ac.in",
     "degrees": "B.Tech.",
     "qualifications": [
@@ -7375,30 +8331,38 @@
     ],
     "photo": "images/faculty/C6599.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6599",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Cyber security, Cryptography and Network Security",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Cyber security",
+      "Cryptography and Network Security"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
+    "subject_expertise": [
+      "Cryptography and Network Security",
+      "Database Management System",
+      "web security"
+    ],
+    "academic_experience": [
+      "Assistant Professor, Hindusthan Institute of Technology, coimbatore, during ( 07/07/2023 - 29/03/2025 )",
+      "Assistant Professor, PSG College of Technology, coimbatore, during ( 02/04/2025 - Till Date )"
+    ],
     "memberships": [],
-    "bio": "Ms. PAVITHRA K S serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 02/04/2025. Holds B.Tech..",
+    "bio": "I serve as an Assistant Professor in the Department of Computer Science and Engineering, bringing two years of academic experience. I have qualified the GATE and leveraged the opportunity to complete a Master of Engineering in Computer Science and Engineering from Coimbatore Institute of Technology, affiliated with Anna University, graduating with Distinction. I hold a Bachelor of Technology in Information Technology from Kalaignar Karunanidhi Institute of Technology with First Class. My academic journey is driven by a deep passion for Cyber Security and a dedication to fostering innovation, research, and student development in the field of computer science.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 0,
+    "patents_count": 1,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_attended_count": 5,
     "metrics": {
       "publications_count": 0,
       "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 0,
+      "patents_count": 1,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
@@ -7408,7 +8372,17 @@
     "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [],
+    "patents": [
+      {
+        "role": "Co Investigator",
+        "application_no": "202641044776",
+        "title": "A SYSTEM WITH MULTI SENSOR CONSENSUS TAILGATING DETECTION USING VIDEO ANALYTICS AND DOOR EVENT SIGNAL",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      }
+    ],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
@@ -7979,21 +8953,28 @@
     "aicte_id": "1-47948893375",
     "auFin": "2730342001",
     "au_fin": "2730342001",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
+    "date_of_joining": "15/06/2026",
+    "experience": "6 Months",
     "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "degrees": "B.Tech.",
+    "qualifications": [
+      {
+        "raw": "B.Tech ( Computer Science and Engineering ) - APJ Abdul Kalam Technological University - 2024M.Tech ( Computer Science and Engineering ) - NSS College of Engineering - 2026",
+        "supervisor": ""
+      }
+    ],
     "photo": "images/faculty/C6679.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6679",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Artificial Intelligence",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Artificial Intelligence"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Artificial Intelligence"
+    ],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Ms. ANASWARA C serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
+    "bio": "Ms. ANASWARA C serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 15/06/2026. Holds B.Tech..",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
@@ -8128,19 +9109,31 @@
     ],
     "photo": "images/faculty/C6688.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6688",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Cloud Computing, Database Management System, Operating Systems, Parallel and distributed systems, Blockchain AIEnabled 5G Networks",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Cloud Computing",
+      "Database Management System",
+      "Operating Systems",
+      "Parallel and distributed systems",
+      "Blockchain AIEnabled 5G Networks"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Cloud Computing",
+      "Database Management System",
+      "Operating Systems",
+      "Parallel and distributed systems",
+      "Blockchain AIEnabled 5G Networks"
+    ],
     "academic_experience": [],
-    "memberships": [],
-    "bio": "Mrs. SUDHA K serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 24/06/2026. Holds B.E..",
+    "memberships": [
+      "Life Member - International Association of Engineers, Hong Kong"
+    ],
+    "bio": "Ms. K. Sudha holds a B.E. and M.E. in Computer Science and Engineering and is currently pursuing her Ph.D. at PSG College of Technology, Anna University. She has over 12 years of teaching experience. Her teaching interests include Database Management Systems, Cloud Computing, Parallel and Distributed Systems, Operating Systems, and 5G Networks. Her research interests include emerging technologies, and she has published research papers in international journals and IEEE conference proceedings, along with patent filings. She has actively participated in various Faculty Development Programmes, workshops, and research initiatives.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 0,
+    "patents_count": 1,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
@@ -8151,7 +9144,7 @@
       "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 0,
+      "patents_count": 1,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
@@ -8161,7 +9154,17 @@
     "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [],
+    "patents": [
+      {
+        "role": "Co Investigator",
+        "application_no": "202641083724",
+        "title": "System for PoEH-Based Secure Resource Allocation in 5G Multi-Access Edge Computing Using Trust-Aware Consensus",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      }
+    ],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
