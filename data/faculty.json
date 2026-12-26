@@ -8081,37 +8081,59 @@
     ],
     "photo": "images/faculty/C6509.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6509",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Blockchain, Cryptography, Security in Cloud Computing, Cryptography and Network Security",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Blockchain",
+      "Cryptography",
+      "Security in Cloud Computing",
+      "Cryptography and Network Security"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Blockchain",
+      "Cloud Computing",
+      "Computer Architecture",
+      "Distributed Systems",
+      "Security in Cloud Computing",
+      "Programming in C, R, Python"
+    ],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Ms. ABIRAMI S K serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 28/07/2023. Holds B.Tech., Ph.D..",
-    "publications": 0,
+    "bio": "I have 5 years of teaching experience, currently serving as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology. My Research Interest includes Parallel and Distributed Systems Privacy Preservation Blockchain Technology Cloud Computing",
+    "publications": 1,
     "journals_count": 0,
-    "conferences_count": 0,
+    "conferences_count": 1,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_attended_count": 12,
     "metrics": {
-      "publications_count": 0,
+      "publications_count": 1,
       "journals_count": 0,
-      "conferences_count": 0,
+      "conferences_count": 1,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
+    "yearly_publications": {
+      "2025": 1
+    },
     "journals": [],
-    "conferences": [],
+    "conferences": [
+      {
+        "conference": "Advancing Societally Relevant Applications of Knowledge Through Scientific Research",
+        "title": "zk-ID: A privacy-preserving identity verification framework for healthcare using blockchain, ECDSA, and zero-knowledge proofs",
+        "date": "15-05-2025",
+        "year": 2025,
+        "role": "Main Author",
+        "venue": "PSG College of Technology",
+        "url": "https://scholar.google.com/scholar?q=zk-ID%3A+A+privacy-preserving+identity+verification+framework+for+healthcare+using+blockchain%2C+ECDSA%2C+and+zero-knowledge+proofs"
+      }
+    ],
     "books": [],
     "contributions": [],
     "patents": [],
@@ -8141,7 +8163,7 @@
     "auFin": "2615351993",
     "au_fin": "2615351993",
     "date_of_joining": "31/01/2025",
-    "experience": "1 Year 11 Mos",
+    "experience": "7+ Years",
     "email": "svk.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
@@ -8152,14 +8174,23 @@
     ],
     "photo": "images/faculty/C6594.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6594",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Deep Learning, Machine Learning",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Deep Learning",
+      "Machine Learning"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
+    "subject_expertise": [
+      "Database Management System",
+      "C Programming",
+      "Data Mining",
+      "Data Structures",
+      "Compiler Design"
+    ],
+    "academic_experience": [
+      "Assistant Professor, KPR Institute of Engineering & Technology, Coimbatore, during ( 02/05/2019 - 02/05/2020 )"
+    ],
     "memberships": [],
-    "bio": "Mr. VEERAKUMAR S serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 31/01/2025. Holds B.E..",
+    "bio": "I am working as Assistant Professor since January 2025. I Have 2 years of Industrial experience and 2 year of Teaching experience. Completed M.E Computer science & Engineering from Amrita University and B.E Computer Science & Engineering from PSG College of Technology in 2018 and 2014 respectively. My Area of interests include DBMS, Data Structures, Data Mining.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
@@ -8168,7 +8199,7 @@
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
+    "programmes_organised_count": 1,
     "programmes_attended_count": 0,
     "metrics": {
       "publications_count": 0,
@@ -8922,21 +8953,28 @@
     "aicte_id": "1-47948893375",
     "auFin": "2730342001",
     "au_fin": "2730342001",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
+    "date_of_joining": "15/06/2026",
+    "experience": "6 Months",
     "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "degrees": "B.Tech.",
+    "qualifications": [
+      {
+        "raw": "B.Tech ( Computer Science and Engineering ) - APJ Abdul Kalam Technological University - 2024M.Tech ( Computer Science and Engineering ) - NSS College of Engineering - 2026",
+        "supervisor": ""
+      }
+    ],
     "photo": "images/faculty/C6679.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6679",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Artificial Intelligence",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Artificial Intelligence"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Artificial Intelligence"
+    ],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Ms. ANASWARA C serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
+    "bio": "Ms. ANASWARA C serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 15/06/2026. Holds B.Tech..",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
@@ -9071,19 +9109,31 @@
     ],
     "photo": "images/faculty/C6688.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6688",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Cloud Computing, Database Management System, Operating Systems, Parallel and distributed systems, Blockchain AIEnabled 5G Networks",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Cloud Computing",
+      "Database Management System",
+      "Operating Systems",
+      "Parallel and distributed systems",
+      "Blockchain AIEnabled 5G Networks"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Cloud Computing",
+      "Database Management System",
+      "Operating Systems",
+      "Parallel and distributed systems",
+      "Blockchain AIEnabled 5G Networks"
+    ],
     "academic_experience": [],
-    "memberships": [],
-    "bio": "Mrs. SUDHA K serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 24/06/2026. Holds B.E..",
+    "memberships": [
+      "Life Member - International Association of Engineers, Hong Kong"
+    ],
+    "bio": "Ms. K. Sudha holds a B.E. and M.E. in Computer Science and Engineering and is currently pursuing her Ph.D. at PSG College of Technology, Anna University. She has over 12 years of teaching experience. Her teaching interests include Database Management Systems, Cloud Computing, Parallel and Distributed Systems, Operating Systems, and 5G Networks. Her research interests include emerging technologies, and she has published research papers in international journals and IEEE conference proceedings, along with patent filings. She has actively participated in various Faculty Development Programmes, workshops, and research initiatives.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 0,
+    "patents_count": 1,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
@@ -9094,7 +9144,7 @@
       "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 0,
+      "patents_count": 1,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
@@ -9104,7 +9154,17 @@
     "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [],
+    "patents": [
+      {
+        "role": "Co Investigator",
+        "application_no": "202641083724",
+        "title": "System for PoEH-Based Secure Resource Allocation in 5G Multi-Access Edge Computing Using Trust-Aware Consensus",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      }
+    ],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
