@@ -3193,7 +3193,7 @@
     "auFin": "2691791979",
     "au_fin": "2691791979",
     "date_of_joining": "02/06/2008",
-    "experience": "18+ Years",
+    "experience": "25+ Years",
     "email": "vsr.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
@@ -3204,43 +3204,686 @@
     ],
     "photo": "images/faculty/C3518.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C3518",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Data Communication Networks, Distributed Systems, Java Programming, Machine Learning, Neural Networks, Data Structures",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Data Communication Networks",
+      "Distributed Systems",
+      "Java Programming",
+      "Machine Learning",
+      "Neural Networks",
+      "Data Structures",
+      "Operating Systems",
+      "TCP/IP Networks and Applications",
+      "Wireless Sensor Networks"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Dr. SANTHI V serves as Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 02/06/2008. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
-    "books_count": 0,
-    "patents_count": 0,
-    "projects_count": 0,
-    "awards_count": 0,
-    "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "subject_expertise": [
+      "Compiler Design",
+      "Data Analytics",
+      "Data Communication Networks",
+      "Design and Analysis of Algorithms",
+      "Distributed Systems",
+      "Object Oriented Programming",
+      "Machine Learning",
+      "Data Structures",
+      "Operating Systems",
+      "Principles of Programming Languages",
+      "Java Programming",
+      "TCP/IP Networks and Applications",
+      "C Programming"
+    ],
+    "academic_experience": [
+      "Lecturer, Sona College of Technology, Salem, during ( 16/07/2001 - 22/07/2002 )",
+      "Lecturer, Sri Krishna College of Technology, Coimbatore, during ( 02/06/2004 - 19/07/2005 )",
+      "Lecturer, Kongu Engineering College , Perundurai, during ( 19/06/2006 - 20/05/2008 )"
+    ],
+    "memberships": [
+      "Member - Association for Computing Machinery, New York"
+    ],
+    "bio": "I have 20+ year teaching experience and 1 year industry experience. My area of interest includes wireless sensor networks, Computer Networks, Machine learning, Distributed computing and Data Analytics.",
+    "publications": 61,
+    "journals_count": 29,
+    "conferences_count": 29,
+    "books_count": 3,
+    "patents_count": 1,
+    "projects_count": 1,
+    "awards_count": 3,
+    "phd_guided_count": 4,
+    "programmes_organised_count": 16,
+    "programmes_attended_count": 22,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
-      "books_count": 0,
-      "patents_count": 0,
-      "funded_projects_count": 0,
-      "awards_count": 0,
-      "phd_guided_count": 0
+      "publications_count": 61,
+      "journals_count": 29,
+      "conferences_count": 29,
+      "books_count": 3,
+      "patents_count": 1,
+      "funded_projects_count": 1,
+      "awards_count": 3,
+      "phd_guided_count": 4
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2015": 2,
+      "2016": 6,
+      "2017": 3,
+      "2018": 4,
+      "2019": 2,
+      "2020": 2,
+      "2021": 6,
+      "2022": 3,
+      "2023": 5,
+      "2024": 7,
+      "2025": 5,
+      "2026": 2
+    },
+    "journals": [
+      {
+        "journal": "",
+        "title": "Real-Time Safety Helmet Detection and Restricted Zone Alert using Enhanced YOLOv8 with Sparse Spatial Attention",
+        "year": 2026,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Real-Time+Safety+Helmet+Detection+and+Restricted+Zone+Alert+using+Enhanced+YOLOv8+with+Sparse+Spatial+Attention"
+      },
+      {
+        "journal": "Complex & Intelligent Systems",
+        "title": "Privacy-adaptive end-to-end federated learning framework with self-learning differential privacy and personalized optimization for secure healthcare intelligence",
+        "year": 2026,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Privacy-adaptive+end-to-end+federated+learning+framework+with+self-learning+differential+privacy+and+personalized+optimization+for+secure+healthcare+intelligence"
+      },
+      {
+        "journal": "Journal Of Cloud Computing-Advances Systems And Applications",
+        "title": "Integrating machine learning and encryption for effective data management in blood bank supply chains",
+        "year": 2025,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Integrating+machine+learning+and+encryption+for+effective+data+management+in+blood+bank+supply+chains"
+      },
+      {
+        "journal": "Journal Of Electronic Imaging",
+        "title": "Temporal attention–based hybrid neural network model for human behavior analysis in video surveillance",
+        "year": 2025,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Temporal+attention%E2%80%93based+hybrid+neural+network+model+for+human+behavior+analysis+in+video+surveillance"
+      },
+      {
+        "journal": "New Generation Computing",
+        "title": "An Intelligent Lightweight Signing Signature and Secured Jellyfsh Data Aggregation (LS3 JDA) Based Privacy Preserving Model in Cloud",
+        "year": 2024,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Intelligent+Lightweight+Signing+Signature+and+Secured+Jellyfsh+Data+Aggregation+%28LS3+JDA%29+Based+Privacy+Preserving+Model+in+Cloud"
+      },
+      {
+        "journal": "Xi'an Dianzi Keji Daxue Xuebao/Journal of Xidian University",
+        "title": "Detection of Erratic Data using Fuzzy AutoEncoder",
+        "year": 2024,
+        "role": "Co Author",
+        "volume": "18",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Detection+of+Erratic+Data+using+Fuzzy+AutoEncoder"
+      },
+      {
+        "journal": "Signal Image And Video Processing",
+        "title": "YOLO-based anomaly activity detection system for human behavior analysis and crime mitigation",
+        "year": 2024,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=YOLO-based+anomaly+activity+detection+system+for+human+behavior+analysis+and+crime+mitigation"
+      },
+      {
+        "journal": "Immunologic Research",
+        "title": "Empirical Analysis for Classification of Fake News through Text Representation",
+        "year": 2024,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Empirical+Analysis+for+Classification+of+Fake+News+through+Text+Representation"
+      },
+      {
+        "journal": "Journal of Advanced Research in Applied Sciences and Engineering Technology",
+        "title": "AnEfficient and Privacy-Preserving Hybrid Classification model forPatient-Centric Clinical Decision Support System",
+        "year": 2023,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=AnEfficient+and+Privacy-Preserving+Hybrid+Classification+model+forPatient-Centric+Clinical+Decision+Support+System"
+      },
+      {
+        "journal": "International Journal Of Fuzzy Systems",
+        "title": "Rule-Based Outlier Detection with a Modified Variational AutoEncoder for Enhancing Data Accuracy in Wireless Sensor Networks",
+        "year": 2023,
+        "role": "Co Author",
+        "volume": "6",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Rule-Based+Outlier+Detection+with+a+Modified+Variational+AutoEncoder+for+Enhancing+Data+Accuracy+in+Wireless+Sensor+Networks"
+      },
+      {
+        "journal": "Cellular and Molecular Life Sciences",
+        "title": "Storing and Computation of Real-Time Data on the Cloud Through Medical Sensors",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Storing+and+Computation+of+Real-Time+Data+on+the+Cloud+Through+Medical+Sensors"
+      },
+      {
+        "journal": "Biomedical Signal Processing And Control",
+        "title": "Hybrid optimized convolutional neural network for efficient classification of ECG signals in healthcare monitoringTitle of the Paper",
+        "year": 2022,
+        "role": "Co Author",
+        "volume": "76",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Hybrid+optimized+convolutional+neural+network+for+efficient+classification+of+ECG+signals+in+healthcare+monitoringTitle+of+the+Paper"
+      },
+      {
+        "journal": "Intelligent Automation & Soft Computing",
+        "title": "A Secure Encrypted Classified Electronic Healthcare Data for Public Cloud Environment",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Secure+Encrypted+Classified+Electronic+Healthcare+Data+for+Public+Cloud+Environment"
+      },
+      {
+        "journal": "Wireless Networks",
+        "title": "A wireless sensor network for remote detection of arrhythmias using convolutional neural network",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "28",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+wireless+sensor+network+for+remote+detection+of+arrhythmias+using+convolutional+neural+network"
+      },
+      {
+        "journal": "",
+        "title": "Deep Learning Based Neural Network Model for Anomaly Detection in Automobile Industry",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "12",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Deep+Learning+Based+Neural+Network+Model+for+Anomaly+Detection+in+Automobile+Industry"
+      },
+      {
+        "journal": "International journal of Aquatic Science",
+        "title": "Glimas Autonomous Segmentation using Advanced Deep Learning Techniques",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Glimas+Autonomous+Segmentation+using+Advanced+Deep+Learning+Techniques"
+      },
+      {
+        "journal": "EURASIP JOURNAL ON WIRELESS COMMUNICATIONS AND NETWORKING",
+        "title": "Load balance technique with adaptive position updates (LAPU) for geographic routing in MANETs",
+        "year": 2018,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Load+balance+technique+with+adaptive+position+updates+%28LAPU%29+for+geographic+routing+in+MANETs"
+      },
+      {
+        "journal": "International Journal of Business Information system",
+        "title": "Optimal sentence clustering for web database using hierarchical fuzzy relational clustering integrated with artificial bee colony algorithm",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "27",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Optimal+sentence+clustering+for+web+database+using+hierarchical+fuzzy+relational+clustering+integrated+with+artificial+bee+colony+algorithm"
+      },
+      {
+        "journal": "Turkish journal of Electrical Engineering and Computer Science",
+        "title": "An optimized multiobjective CPU job scheduling using evolutionary algorithms",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "26",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+optimized+multiobjective+CPU+job+scheduling+using+evolutionary+algorithms"
+      },
+      {
+        "journal": "International Journal of Wireless Networks and Applications",
+        "title": "A New Fair Active Queue Mangement Algorithm for Improving Unresponsive Flow Control",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+New+Fair+Active+Queue+Mangement+Algorithm+for+Improving+Unresponsive+Flow+Control"
+      },
+      {
+        "journal": "Journal of Information Technology",
+        "title": "An Efficient Algorithm for Job Scheduling Problem-Enhanced Artificial Bee Colony Algorithm",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "15",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Efficient+Algorithm+for+Job+Scheduling+Problem-Enhanced+Artificial+Bee+Colony+Algorithm"
+      },
+      {
+        "journal": "International Journal of Wireless Networks and Applications",
+        "title": "“A New Fair Active Queue Management Algorithm for Improving Unresponsive Flow Control",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=%E2%80%9CA+New+Fair+Active+Queue+Management+Algorithm+for+Improving+Unresponsive+Flow+Control"
+      },
+      {
+        "journal": "Research Journal Applied Sciences, Engineering & Technology",
+        "title": "Stego-Audio Using Genetic Algorithm Approach",
+        "year": 2014,
+        "role": "Main Author",
+        "volume": "7",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Stego-Audio+Using+Genetic+Algorithm+Approach"
+      },
+      {
+        "journal": "European Journal of Scientific Research",
+        "title": "Active Queue Management Algorithm for TCP Networks Congestion control",
+        "year": 2011,
+        "role": "Main Author",
+        "volume": "54",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Active+Queue+Management+Algorithm+for+TCP+Networks+Congestion+control"
+      },
+      {
+        "journal": "WSEAS Transactions on Communication",
+        "title": "PerNEWQUE: An Active Queue Management for controlling Unresponsive flows",
+        "year": 2011,
+        "role": "Main Author",
+        "volume": "10",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=PerNEWQUE%3A+An+Active+Queue+Management+for+controlling+Unresponsive+flows"
+      },
+      {
+        "journal": "International Journal of Computer Applications",
+        "title": "MNEWQUE: A New Approach to TCP/AQM with ECN",
+        "year": 2010,
+        "role": "Main Author",
+        "volume": "3",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=MNEWQUE%3A+A+New+Approach+to+TCP%2FAQM+with+ECN"
+      },
+      {
+        "journal": "International Journal of Computer Science and Network Security",
+        "title": "NEWQUE: A New Approach to Active Queue Management for TCP with ECN",
+        "year": 2010,
+        "role": "Main Author",
+        "volume": "10",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=NEWQUE%3A+A+New+Approach+to+Active+Queue+Management+for+TCP+with+ECN"
+      },
+      {
+        "journal": "IACSIT International Journal of Engineering and Technology",
+        "title": "Performance Improvement on the Robustness of TCP/Active Queue Management with ECN",
+        "year": 2010,
+        "role": "Main Author",
+        "volume": "2",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Performance+Improvement+on+the+Robustness+of+TCP%2FActive+Queue+Management+with+ECN"
+      },
+      {
+        "journal": "International Journal of Information Sciences and Computing",
+        "title": "Performance Analysis of Active Queue Management Algorithms",
+        "year": 2009,
+        "role": "Main Author",
+        "volume": "3",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Performance+Analysis+of+Active+Queue+Management+Algorithms"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "2025 International Conference on Intelligent Innovations in Engineering and Technology Iciiet 2025",
+        "title": "Evaluating Time–Frequency Feature Extraction Methods for Respiratory Sound Analysis Using Deep Learning",
+        "date": "04-12-2025",
+        "year": 2025,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Evaluating+Time%E2%80%93Frequency+Feature+Extraction+Methods+for+Respiratory+Sound+Analysis+Using+Deep+Learning"
+      },
+      {
+        "conference": "2025 International Conference on Intelligent Innovations in Engineering and Technology Iciiet 2025",
+        "title": "Multi-Layer Analysis of Wi-Fi Man-in-the-Middle Attacks",
+        "date": "04-12-2025",
+        "year": 2025,
+        "role": "Co Author",
+        "venue": "PSGTech, Coimbatore",
+        "url": "https://scholar.google.com/scholar?q=Multi-Layer+Analysis+of+Wi-Fi+Man-in-the-Middle+Attacks"
+      },
+      {
+        "conference": "10th International Conference on Wireless Communications Signal Processing and Networking Wispnet 2025",
+        "title": "Smart Lab Management: Real-Time Occupancy Monitoring and Analysis using Edge Computing and Deep Learning",
+        "date": "20-03-2025",
+        "year": 2025,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Smart+Lab+Management%3A+Real-Time+Occupancy+Monitoring+and+Analysis+using+Edge+Computing+and+Deep+Learning"
+      },
+      {
+        "conference": "2024 International Conference on Emerging Trends in Networks and Computer Communications, ETNCC 2024 - Proceedings",
+        "title": "Blockchain - Enhanced Secure and Efficient IPFS - based EHR Management: A Decentralized Approach",
+        "date": "04-12-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "Outside India",
+        "url": "https://scholar.google.com/scholar?q=Blockchain+-+Enhanced+Secure+and+Efficient+IPFS+-+based+EHR+Management%3A+A+Decentralized+Approach"
+      },
+      {
+        "conference": "International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering, ICSSEEC 2024 - Proceedings",
+        "title": "Flood Detection and Segmentation Using Deep Learning Models",
+        "date": "28-06-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Flood+Detection+and+Segmentation+Using+Deep+Learning+Models"
+      },
+      {
+        "conference": "International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering, ICSSEEC 2024 - Proceedings",
+        "title": "Electronic Health Records Reimagined: A Blockchain Approach Combined with IPFS and Brain Tumor Detection Through Machine Learning",
+        "date": "28-06-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Electronic+Health+Records+Reimagined%3A+A+Blockchain+Approach+Combined+with+IPFS+and+Brain+Tumor+Detection+Through+Machine+Learning"
+      },
+      {
+        "conference": "Proceedings of the 2023 International Conference on Intelligent Systems for Communication, IoT and Security, ICISCoIS 2023",
+        "title": "A Hybrid feature extraction method with machine learning for detecting the presence of network attacks",
+        "date": "09-02-2023",
+        "year": 2023,
+        "role": "Main Author",
+        "venue": "PSG College of Technology",
+        "url": "https://scholar.google.com/scholar?q=A+Hybrid+feature+extraction+method+with+machine+learning+for+detecting+the+presence+of+network+attacks"
+      },
+      {
+        "conference": "Proceedings of 1st International Conference on EMMA-2021",
+        "title": "Colorizing Images Using Generative Adversarial Network",
+        "date": "26-12-2021",
+        "year": 2021,
+        "role": "Main Author",
+        "venue": "Outside India",
+        "url": "https://scholar.google.com/scholar?q=Colorizing+Images+Using+Generative+Adversarial+Network"
+      },
+      {
+        "conference": "Advanced Computing and Communication Systems",
+        "title": "IoT based Door Open or Close monitoring for home security with emergency notification system using LoRa Technology",
+        "date": "19-03-2021",
+        "year": 2021,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=IoT+based+Door+Open+or+Close+monitoring+for+home+security+with+emergency+notification+system+using+LoRa+Technology"
+      },
+      {
+        "conference": "2020 International Conference on Emerging Trends in Information Technology and Engineering (ic-ETITE)",
+        "title": "Real Time Mold Quality Inspection in Foundries using Image Processing Techniques",
+        "date": "27-04-2020",
+        "year": 2020,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Real+Time+Mold+Quality+Inspection+in+Foundries+using+Image+Processing+Techniques"
+      },
+      {
+        "conference": "2020 6th International Conference on Advanced Computing and Communication Systems",
+        "title": "Video Based Vehicle Counting Using Deep Learning Algorithms",
+        "date": "06-03-2020",
+        "year": 2020,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Video+Based+Vehicle+Counting+Using+Deep+Learning+Algorithms"
+      },
+      {
+        "conference": "",
+        "title": "Comparison of Congestion Control Algorithms in Healthcare Wireless Sensor Networks",
+        "date": "22-03-2019",
+        "year": 2019,
+        "role": "Main Author",
+        "venue": "Conference Proceedings",
+        "url": "https://scholar.google.com/scholar?q=Comparison+of+Congestion+Control+Algorithms+in+Healthcare+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "International Conference on Electrical, Communication, Electronics, Instrumentation and Computing",
+        "title": "Energy Efficient Adaptive Data Transmission Congestion Control Protocol for Health care WSN",
+        "date": "30-01-2019",
+        "year": 2019,
+        "role": "Main Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Energy+Efficient+Adaptive+Data+Transmission+Congestion+Control+Protocol+for+Health+care+WSN"
+      },
+      {
+        "conference": "IEEE International Conference for Convergence in Technology (I2CT)",
+        "title": "i-Shopping with Sensor Fusion for finding Customer Behavior using Deep Learning Algorithm",
+        "date": "27-10-2018",
+        "year": 2018,
+        "role": "Main Author",
+        "venue": "Conference Proceedings",
+        "url": "https://scholar.google.com/scholar?q=i-Shopping+with+Sensor+Fusion+for+finding+Customer+Behavior+using+Deep+Learning+Algorithm"
+      },
+      {
+        "conference": "",
+        "title": "Classification of Medical Datasets using Machine Learning Techniques Integrated with Artificial Bee Colony",
+        "date": "01-04-2018",
+        "year": 2018,
+        "role": "Co Author",
+        "venue": "NIT",
+        "url": "https://scholar.google.com/scholar?q=Classification+of+Medical+Datasets+using+Machine+Learning+Techniques+Integrated+with+Artificial+Bee+Colony"
+      },
+      {
+        "conference": "Springer:ICDCIT 2018",
+        "title": "Performance Analysis of Parallel K-Means with Optimization Algorithms for Clustering on Spark",
+        "date": "11-01-2018",
+        "year": 2018,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Performance+Analysis+of+Parallel+K-Means+with+Optimization+Algorithms+for+Clustering+on+Spark"
+      },
+      {
+        "conference": "IEEE IEMENTech 2017",
+        "title": "An Efficient Algorithm for Coverage Hole Detection and Healing in Wireless Sensor Networks",
+        "date": "28-04-2017",
+        "year": 2017,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=An+Efficient+Algorithm+for+Coverage+Hole+Detection+and+Healing+in+Wireless+Sensor+Networks"
+      },
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Dimensionality Reduction by Intrinsic Dimension Estimation Using Box counting method and Correlation dimension Method",
+        "date": "22-04-2016",
+        "year": 2016,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Dimensionality+Reduction+by+Intrinsic+Dimension+Estimation+Using+Box+counting+method+and+Correlation+dimension+Method"
+      },
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Internet Traffic Classification using Machine Learning",
+        "date": "22-04-2016",
+        "year": 2016,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Internet+Traffic+Classification+using+Machine+Learning"
+      },
+      {
+        "conference": "FACT 2016",
+        "title": "An Optimized Multi-Objective CPU Job Scheduling in Distributed Computing Systems using Firefly Algorithm",
+        "date": "18-03-2016",
+        "year": 2016,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=An+Optimized+Multi-Objective+CPU+Job+Scheduling+in+Distributed+Computing+Systems+using+Firefly+Algorithm"
+      },
+      {
+        "conference": "National Conference on Research issues in Computing",
+        "title": "Load balance technique with Adaptive Position Updates for Geographic Routing in MANETs",
+        "date": "24-04-2015",
+        "year": 2015,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Load+balance+technique+with+Adaptive+Position+Updates+for+Geographic+Routing+in+MANETs"
+      },
+      {
+        "conference": "National Conference on Research issues in Computing",
+        "title": "Optimal Sentence Clustering using Hierarchical Fuzzy Relational Clustering integrated with Artificial Bee Colony algorithm",
+        "date": "24-04-2015",
+        "year": 2015,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Optimal+Sentence+Clustering+using+Hierarchical+Fuzzy+Relational+Clustering+integrated+with+Artificial+Bee+Colony+algorithm"
+      },
+      {
+        "conference": "NCATICS’ 14",
+        "title": "Implementing Queue Data structure for Crawler Module",
+        "date": "25-04-2014",
+        "year": 2014,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Implementing+Queue+Data+structure+for+Crawler+Module"
+      },
+      {
+        "conference": "IEEE International Conference on Computational Intelligence and Computing Research",
+        "title": "NEWQUE with Per-flow scheduling: Performance improvement of Active Queue Management",
+        "date": "28-12-2010",
+        "year": 2010,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=NEWQUE+with+Per-flow+scheduling%3A+Performance+improvement+of+Active+Queue+Management"
+      },
+      {
+        "conference": "ICAC 2009",
+        "title": "A New Approach to Active Queue Management for TCP with ECN",
+        "date": "13-12-2009",
+        "year": 2009,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=A+New+Approach+to+Active+Queue+Management+for+TCP+with+ECN"
+      },
+      {
+        "conference": "SPIE – The International Society for Optical Engineering",
+        "title": "Per-flow Admission Control over Differentiated Service",
+        "date": "20-04-2009",
+        "year": 2009,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Per-flow+Admission+Control+over+Differentiated+Service"
+      },
+      {
+        "conference": "National Conference on Social Benefits through Applications of IT",
+        "title": "Performance Analysis in Active Queue Management",
+        "date": "25-04-2008",
+        "year": 2008,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Performance+Analysis+in+Active+Queue+Management"
+      },
+      {
+        "conference": "ICCIIS – 2007",
+        "title": "Congestion Avoidance Using Active Queue Management",
+        "date": "22-11-2007",
+        "year": 2007,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Congestion+Avoidance+Using+Active+Queue+Management"
+      },
+      {
+        "conference": "International Conference on Electronics, Materials Engineering & Nano-Technology",
+        "title": "A Delaunay Triangulation based algorithm for coverage hole detection in Wireless Sensor Networks",
+        "date": "01-01-1970",
+        "year": 1970,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=A+Delaunay+Triangulation+based+algorithm+for+coverage+hole+detection+in+Wireless+Sensor+Networks"
+      }
+    ],
     "books": [],
-    "contributions": [],
-    "patents": [],
-    "projects": [],
-    "awards": [],
-    "phd_guidance": [],
+    "contributions": [
+      {
+        "title": "Blockchain-based incessant, user-friendly, secure, and unlimited patient care services and management",
+        "author": "M. Karthiga, Dhivya P., Sankarananth S, Dr.Santhi V",
+        "nature": "Chapter",
+        "date": "01-04-2023",
+        "year": 2023
+      },
+      {
+        "title": "Multimodal Architecture for Emotion Prediction in Videos Using Ensemble Learning Multimodal Architecture for Emotion Prediction in Videos Using Ensemble Learning",
+        "author": "Dr.Santhi V Puja Saha,",
+        "nature": "Chapter",
+        "date": "10-10-2022",
+        "year": 2022
+      },
+      {
+        "title": "Robotic Assistants from Personalized Care to Disease Diagnosis and Treatment Plans in Healthcare Applications",
+        "author": ", , , Dr.Santhi V",
+        "nature": "Chapter",
+        "date": "01-09-2022",
+        "year": 2022
+      }
+    ],
+    "patents": [
+      {
+        "role": "Co Investigator",
+        "application_no": "202541113019",
+        "title": "AUTOMATED IN-LINE INSPECTION SYSTEM USING MACHINE VISION",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Testing of Proposed Congestion Control Scheme in Health Care Wireless Sensor Network",
+        "agency": "UGC",
+        "role": "Principal Investigator",
+        "status": "Completed and Submitted UC",
+        "from": "2017",
+        "to": ""
+      }
+    ],
+    "awards": [
+      {
+        "title": "Award of Excellence",
+        "awarded_by": "Samsung Prism",
+        "date": "25/05/2025"
+      },
+      {
+        "title": "Award of Excellence",
+        "awarded_by": "Samsung Prism",
+        "date": "31/05/2023"
+      },
+      {
+        "title": "Best Project Award",
+        "awarded_by": "TCS Award and PSG Tech Alumni Association",
+        "date": "28/08/2017"
+      }
+    ],
+    "phd_guidance": [
+      {
+        "candidate": "Ganagavalli K",
+        "thesis": "Certain Investigations on Anomaly Detection Techniques for Human Behaviour Analysis and Crime Mitigation using Deep Learning Techniques",
+        "date": "20-04-2026"
+      },
+      {
+        "candidate": "Dr.Arul Jothi S Dr R Venkatesan",
+        "thesis": "CERTAIN INVESTIGATIONS ON IMPROVING OUTLIER DETECTION ACCURACY IN WIRELESS SENSOR NETWORKS",
+        "date": "20-11-2023"
+      },
+      {
+        "candidate": "Dr.Arul Jothi S Dr R Venkatesan",
+        "thesis": "CERTAIN INVESTIGATIONS ON IMPROVING OUTLIER DETECTION ACCURACY IN WIRELESS SENSOR NETWORKS",
+        "date": "20-11-2023"
+      },
+      {
+        "candidate": "Karthiga M",
+        "thesis": "CERTAIN INVESTIGATION ON REMOTE DETECTION OF ARRHYTHMIA USING META- HEURISTICS OPTIMIZATION TECHNIQUES",
+        "date": "02-03-2023"
+      }
+    ],
     "scholar_url": "https://scholar.google.co.in/citations?user=JUw98xcAAAAJ&hl=en",
     "scopus_url": "",
     "scopus_id": "",
@@ -4667,39 +5310,358 @@
     ],
     "photo": "images/faculty/C5227.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C5227",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Machine Learning, Data Mining, Intelligent Information Retrieval, Evolutionary Algorithms, Social Network Analytics, Information Retrieval",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Machine Learning",
+      "Data Mining",
+      "Intelligent Information Retrieval",
+      "Evolutionary Algorithms",
+      "Social Network Analytics",
+      "Information Retrieval",
+      "Personalized Information Retrieval",
+      "Semantic Web"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Dr. SARANYA K G serves as Associate Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 01/06/2010. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
-    "books_count": 0,
+    "subject_expertise": [
+      "Semantic Web",
+      "Software Testing and Quality Assurance",
+      "Data Mining",
+      "Distributed Systems",
+      "Intelligent Information Retrieval",
+      "Software Project Management and Quality Assurance"
+    ],
+    "academic_experience": [
+      "ASSISTANT PROFESSOR, PSG COLLEGE OF TECHNOLOGY, COIMBATORE, during ( 01/06/2010 - 31/05/2015 )",
+      "ASSISTANT PROFESSOR(S.Gr), PSG COLLEGE OF TECHNOLOGY, COIMBATORE, during ( 01/06/2015 - 13/03/2019 )",
+      "Assistant Professor (Sl.Gr), PSG College of Technology, Coimbatore, during ( 01/01/2023 - 01/12/2023 )",
+      "Associate Professor, PSG College of Technology, Coimbatore, during ( 03/06/2024 - Till Date )"
+    ],
+    "memberships": [
+      "Member - Association for Computing Machinery, NEW YORK, US"
+    ],
+    "bio": "I have 7 years of teaching experience. I am working as an Assistant Professor(Sr.Gr) in CSE Department of PSG College of Technology. My areas of interest are Information Retrieval, Machine Learning and Semantic web technology.",
+    "publications": 32,
+    "journals_count": 22,
+    "conferences_count": 9,
+    "books_count": 1,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_organised_count": 6,
+    "programmes_attended_count": 7,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
-      "books_count": 0,
+      "publications_count": 32,
+      "journals_count": 22,
+      "conferences_count": 9,
+      "books_count": 1,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2015": 1,
+      "2016": 5,
+      "2017": 2,
+      "2019": 7,
+      "2020": 2,
+      "2021": 4,
+      "2023": 6,
+      "2024": 2
+    },
+    "journals": [
+      {
+        "journal": "Recent Research Reviews Journal",
+        "title": "The Role of Artificial Intelligence Techniques in Analyzing the Sustainable Development Goals, Practice, Indicators, Values and Environment",
+        "year": 2024,
+        "role": "Main Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=The+Role+of+Artificial+Intelligence+Techniques+in+Analyzing+the+Sustainable+Development+Goals%2C+Practice%2C+Indicators%2C+Values+and+Environment"
+      },
+      {
+        "journal": "Recent Research Reviews Journal",
+        "title": "A Review on Role of Advances in Computing in Achieving Sustainable Development Goals",
+        "year": 2024,
+        "role": "Main Author",
+        "volume": "3",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Review+on+Role+of+Advances+in+Computing+in+Achieving+Sustainable+Development+Goals"
+      },
+      {
+        "journal": "Recent Research Reviews Journal",
+        "title": "A Machine Learning Based Parkinson Prediction System – A Comprehensive Review",
+        "year": 2023,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Machine+Learning+Based+Parkinson+Prediction+System+%E2%80%93+A+Comprehensive+Review"
+      },
+      {
+        "journal": "The Scientific Temper",
+        "title": "Significance of artificial intelligence in the development of sustainable transportation",
+        "year": 2023,
+        "role": "Co Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Significance+of+artificial+intelligence+in+the+development+of+sustainable+transportation"
+      },
+      {
+        "journal": "Journal of Soft Computing Paradigm",
+        "title": "A Critical Review on Location Based Hybrid Filtering Recommender Systems",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Critical+Review+on+Location+Based+Hybrid+Filtering+Recommender+Systems"
+      },
+      {
+        "journal": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
+        "title": "A Review on Sustainable Agriculture and Production- Challenges and Opportunities",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "9",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Review+on+Sustainable+Agriculture+and+Production-+Challenges+and+Opportunities"
+      },
+      {
+        "journal": "International Journal of Scientific Development and Research",
+        "title": "Sustainable Development for Smart Cities: Challenges and Opportunities",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Sustainable+Development+for+Smart+Cities%3A+Challenges+and+Opportunities"
+      },
+      {
+        "journal": "International Journal of Nonlinear Analysis and Applications",
+        "title": "Early diagnosis of stroke disorder using homogenous logistic regression ensemble classifier",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "12",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Early+diagnosis+of+stroke+disorder+using+homogenous+logistic+regression+ensemble+classifier"
+      },
+      {
+        "journal": "International Journal of Artificial Intelligence",
+        "title": "A Comprehensive Review on Artificial Intelligence Techniques for Covid-19 Pandemic",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Comprehensive+Review+on+Artificial+Intelligence+Techniques+for+Covid-19+Pandemic"
+      },
+      {
+        "journal": "International Journal of Innovative Science and Research Technology",
+        "title": "A Comprehensive Survey on Artificial Intelligence and Machine Learning Techniques",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "6",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Comprehensive+Survey+on+Artificial+Intelligence+and+Machine+Learning+Techniques"
+      },
+      {
+        "journal": "INTERNATIONAL JOURNAL OF COMPUTER SCIENCE ENGINEERING",
+        "title": "Crop yield prediction, forecasting and fertilizer recommendation using Data mining algorithm",
+        "year": 2020,
+        "role": "Main Author",
+        "volume": "9",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Crop+yield+prediction%2C+forecasting+and+fertilizer+recommendation+using+Data+mining+algorithm"
+      },
+      {
+        "journal": "INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY EDUCATIONAL RESEARCH",
+        "title": "MALL CUSTOMER SEGMENTATION USING CLUSTERING ALGORITHM",
+        "year": 2019,
+        "role": "Co Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=MALL+CUSTOMER+SEGMENTATION+USING+CLUSTERING+ALGORITHM"
+      },
+      {
+        "journal": "INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY EDUCATIONAL RESEARCH",
+        "title": "Bee Hive Health Prediction Using Ensemble Voting Classifier",
+        "year": 2019,
+        "role": "Co Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Bee+Hive+Health+Prediction+Using+Ensemble+Voting+Classifier"
+      },
+      {
+        "journal": "",
+        "title": "Survey on Document Classification Using Deep Learning Techniques",
+        "year": 2019,
+        "role": "Main Author",
+        "volume": "17",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Survey+on+Document+Classification+Using+Deep+Learning+Techniques"
+      },
+      {
+        "journal": "JOURNAL OF APPLIED SCIENCE AND COMPUTATIONS",
+        "title": "FOOD IMAGE RECOGNITION AND CLASSIFICATION BASED ON NUTRITION INFORMATION USING MACHINE LEARNING TECHNIQUES",
+        "year": 2019,
+        "role": "Main Author",
+        "volume": "1474",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=FOOD+IMAGE+RECOGNITION+AND+CLASSIFICATION+BASED+ON+NUTRITION+INFORMATION+USING+MACHINE+LEARNING+TECHNIQUES"
+      },
+      {
+        "journal": "Mobile Networks and Applications",
+        "title": "Personalized News Article Recommendation with Novelty Using Collaborative Filtering Based Rough Set Theory",
+        "year": 2017,
+        "role": "Co Author",
+        "volume": "22",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Personalized+News+Article+Recommendation+with+Novelty+Using+Collaborative+Filtering+Based+Rough+Set+Theory"
+      },
+      {
+        "journal": "Applied Mathematics and Information Sciences- An International Journal",
+        "title": "Modified heuristic similarity measure for personalization using collaborative filtering technique",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "11",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Modified+heuristic+similarity+measure+for+personalization+using+collaborative+filtering+technique"
+      },
+      {
+        "journal": "International Journal of Computer Applications",
+        "title": "Biclustering based Collaborative Filtering Algorithm for Personalized Web Service Recommendation",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "142",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Biclustering+based+Collaborative+Filtering+Algorithm+for+Personalized+Web+Service+Recommendation"
+      },
+      {
+        "journal": "Indian Journal of Science and Technology",
+        "title": "Performance comparison of different similarity measures for collaborative filtering technique",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "9",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Performance+comparison+of+different+similarity+measures+for+collaborative+filtering+technique"
+      },
+      {
+        "journal": "International Journal on Recent and Innovation Trends in Computing and Communication",
+        "title": "A Survey on Personalized Recommendation Techniques",
+        "year": 2014,
+        "role": "Main Author",
+        "volume": "2",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Survey+on+Personalized+Recommendation+Techniques"
+      },
+      {
+        "journal": "International Journal of Web Science, Inderscience,",
+        "title": "Hypergraph-based Wikipedia search with semantics",
+        "year": 2014,
+        "role": "Co Author",
+        "volume": "2",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Hypergraph-based+Wikipedia+search+with+semantics"
+      },
+      {
+        "journal": "International Journal of Computer Applications",
+        "title": "A Personalized Online News Recommendation System",
+        "year": 2012,
+        "role": "Main Author",
+        "volume": "57",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Personalized+Online+News+Recommendation+System"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "Intelligent Systems for Communication, IoT and Security (ICISCoIS), International Conference on",
+        "title": "A Study on Machine Learning Techniques for Precision Medicine Recommendation",
+        "date": "09-02-2023",
+        "year": 2023,
+        "role": "Co Author",
+        "venue": "PSG College of Technology",
+        "url": "https://scholar.google.com/scholar?q=A+Study+on+Machine+Learning+Techniques+for+Precision+Medicine+Recommendation"
+      },
+      {
+        "conference": "2020 International Conference on Communication and Signal Processing (ICCSP)",
+        "title": "A Survey on Different Consensus Mechanisms for the Blockchain Technology",
+        "date": "09-04-2020",
+        "year": 2020,
+        "role": "Co Author",
+        "venue": "IEEE International Conference on Communication and Signal Processing",
+        "url": "https://scholar.google.com/scholar?q=A+Survey+on+Different+Consensus+Mechanisms+for+the+Blockchain+Technology"
+      },
+      {
+        "conference": "Proceedings of the IEEE International Conference on Computer Vision",
+        "title": "Clustering Reporeapers Using Data Mining Techniques",
+        "date": "26-04-2019",
+        "year": 2019,
+        "role": "Main Author",
+        "venue": "ASSAM UNIVERSITY",
+        "url": "https://scholar.google.com/scholar?q=Clustering+Reporeapers+Using+Data+Mining+Techniques"
+      },
+      {
+        "conference": "Proceedings of the IEEE International Conference on Computer Vision",
+        "title": "A Comprehensive Review of Machine Learning Based Methods For PARKINSON Disease Prediction",
+        "date": "26-04-2019",
+        "year": 2019,
+        "role": "Main Author",
+        "venue": "PSG COLLEGE OF TECHNOLOGY",
+        "url": "https://scholar.google.com/scholar?q=A+Comprehensive+Review+of+Machine+Learning+Based+Methods+For+PARKINSON+Disease+Prediction"
+      },
+      {
+        "conference": "Proceedings of the IEEE International Conference on Computer Vision",
+        "title": "A Survey on Technologies, Challenges and Opportunities of IOT For Smart HealthCare",
+        "date": "26-04-2019",
+        "year": 2019,
+        "role": "Main Author",
+        "venue": "PSG COLLEGE OF TECHNOLOGY",
+        "url": "https://scholar.google.com/scholar?q=A+Survey+on+Technologies%2C+Challenges+and+Opportunities+of+IOT+For+Smart+HealthCare"
+      },
+      {
+        "conference": "International Conference on Eco-friendly Computing and Communication Systems (ICECCS)",
+        "title": "Personalization of News Recommendation using Genetic Algorithm",
+        "date": "08-12-2016",
+        "year": 2016,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Personalization+of+News+Recommendation+using+Genetic+Algorithm"
+      },
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Location-Aware Web Service Recommendation Using Collaborative Filtering Technique",
+        "date": "29-04-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Location-Aware+Web+Service+Recommendation+Using+Collaborative+Filtering+Technique"
+      },
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Location Aware Web Service Recommendation using Collaborative Filtering Technique",
+        "date": "22-04-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Location+Aware+Web+Service+Recommendation+using+Collaborative+Filtering+Technique"
+      },
+      {
+        "conference": "National Conference on Research Issues in Computing",
+        "title": "Rough Set based user profile construction in recommender systems",
+        "date": "24-04-2015",
+        "year": 2015,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Rough+Set+based+user+profile+construction+in+recommender+systems"
+      }
+    ],
     "books": [],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "An Intense Study on Intelligent Service Provisioning for Multi-Cloud Based on Machine Learning Techniques",
+        "author": "Anisha.C.D, Student Dr.Saranya K G",
+        "nature": "Chapter",
+        "date": "06-05-2021",
+        "year": 2021
+      }
+    ],
     "patents": [],
     "projects": [],
     "awards": [],
@@ -4726,77 +5688,6 @@
     "aicte_id": "1-422720860",
     "auFin": "2666781979",
     "au_fin": "2666781979",
-    "date_of_joining": "02/06/2008",
-    "experience": "18+ Years",
-    "email": "ngr.cse@psgtech.ac.in",
-    "degrees": "B.E.",
-    "qualifications": [
-      {
-        "raw": "B.E ( Computer Science ) - Avinashilingam University - 2000M.E ( Computer Science & Engineering ) - Anna University - 2008Ph.D (Computer Science ) - Anna University - 19/01/2018",
-        "supervisor": "Dr.G.Sudha sadasivam"
-      }
-    ],
-    "photo": "images/faculty/C3517.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C3517",
-    "specialization": "Computer Science & Engineering",
-    "research_areas": [
-      "Computer Science & Engineering"
-    ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Dr. GOPIKA RANI N serves as Assistant Professor (Sl. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 02/06/2008. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
-    "books_count": 0,
-    "patents_count": 0,
-    "projects_count": 0,
-    "awards_count": 0,
-    "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
-    "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
-      "books_count": 0,
-      "patents_count": 0,
-      "funded_projects_count": 0,
-      "awards_count": 0,
-      "phd_guided_count": 0
-    },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
-    "books": [],
-    "contributions": [],
-    "patents": [],
-    "projects": [],
-    "awards": [],
-    "phd_guidance": [],
-    "scholar_url": "https://scholar.google.com/citations?user=wsBQqgoAAAAJ&hl=en",
-    "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=56826114200",
-    "scopus_id": "56826114200",
-    "orcid_id": "",
-    "linkedin_url": "",
-    "irins_url": "https://psgtech.irins.org/",
-    "source_url": "https://www.psgtech.edu/prografac.php"
-  },
-  {
-    "id": 11,
-    "fac_id": "84",
-    "fac_code": "C3517",
-    "name": "Dr. RAMESH A C",
-    "designation": "Assistant Professor (Sl. Gr.)",
-    "category": "asst",
-    "isHod": false,
-    "admin_role": "",
-    "programme_stream": "B.E Computer Science and Engineering",
-    "aicteId": "1-421880865",
-    "aicte_id": "1-421880865",
-    "auFin": "2688781977",
-    "au_fin": "2688781977",
     "date_of_joining": "02/06/2008",
     "experience": "26+ Years",
     "email": "ngr.cse@psgtech.ac.in",
@@ -4992,6 +5883,131 @@
     "scholar_url": "https://scholar.google.com/citations?user=wsBQqgoAAAAJ&hl=en",
     "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=56826114200",
     "scopus_id": "56826114200",
+    "orcid_id": "",
+    "linkedin_url": "",
+    "irins_url": "https://psgtech.irins.org/",
+    "source_url": "https://www.psgtech.edu/prografac.php"
+  },
+  {
+    "id": 11,
+    "fac_id": "84",
+    "fac_code": "C3146",
+    "name": "Dr. RAMESH A C",
+    "designation": "Assistant Professor (Sl. Gr.)",
+    "category": "asst",
+    "isHod": false,
+    "admin_role": "",
+    "programme_stream": "B.E Computer Science and Engineering",
+    "aicteId": "1-421880865",
+    "aicte_id": "1-421880865",
+    "auFin": "2688781977",
+    "au_fin": "2688781977",
+    "date_of_joining": "19/06/2006",
+    "experience": "24+ Years",
+    "email": "acr.cse@psgtech.ac.in",
+    "degrees": "B.E.",
+    "qualifications": [
+      {
+        "raw": "B.E ( CSE ) - Manonmaniam Sundaranar University - 2000M.E ( CSE ) - Manonmaniam Sundaranar University - 2002Ph.D (Computer Science ) - Anna University - 04/11/2026",
+        "supervisor": "Dr. G. Srivatsun"
+      }
+    ],
+    "photo": "images/faculty/C3146.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C3146",
+    "specialization": "Digital Image Processing, Evolutionary Algorithms, Neural Networks",
+    "research_areas": [
+      "Digital Image Processing",
+      "Evolutionary Algorithms",
+      "Neural Networks"
+    ],
+    "subject_expertise": [
+      "Data Structures",
+      "Operating Systems",
+      "Machine Learning",
+      "Data Analytics"
+    ],
+    "academic_experience": [
+      "Lecturer, Noorul Islam College of Engineering, Kumaracoil., Nagercoil, during ( 13/12/2002 - 13/06/2005 )",
+      "Lecturer, PSG College of Technology, Coimbatore, during ( 19/06/2006 - 31/05/2010 )",
+      "Senior Lecturer, PSG College of Technology, Coimbatore, during ( 01/06/2010 - 30/09/2010 )",
+      "Assistant Professor (Senior Grade), PSG College of Technology, Coimbatore, during ( 01/10/2010 - 31/07/2016 )",
+      "Assistant Professor (Selection Grade), PSG College of Technology, Coimbatore, during ( 01/08/2016 - 21/12/2017 )"
+    ],
+    "memberships": [],
+    "bio": "I have been working as an Assistant Professor since 2006. My overarching goal is to create learning materials in Tamil for computer science courses. http://in.linkedin.com/in/rameshac",
+    "publications": 4,
+    "journals_count": 1,
+    "conferences_count": 3,
+    "books_count": 0,
+    "patents_count": 0,
+    "projects_count": 0,
+    "awards_count": 0,
+    "phd_guided_count": 0,
+    "programmes_organised_count": 1,
+    "programmes_attended_count": 34,
+    "metrics": {
+      "publications_count": 4,
+      "journals_count": 1,
+      "conferences_count": 3,
+      "books_count": 0,
+      "patents_count": 0,
+      "funded_projects_count": 0,
+      "awards_count": 0,
+      "phd_guided_count": 0
+    },
+    "yearly_publications": {
+      "2016": 1,
+      "2021": 1
+    },
+    "journals": [
+      {
+        "journal": "APPLIED SOFT COMPUTING",
+        "title": "Evolutionary Algorithm for overlapping community detection using a merged maximal cliques representation scheme",
+        "year": 2021,
+        "role": "Main Author",
+        "volume": "112",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Evolutionary+Algorithm+for+overlapping+community+detection+using+a+merged+maximal+cliques+representation+scheme"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Effective Social Voting Recommendation Systems and Evaluation",
+        "date": "29-04-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Effective+Social+Voting+Recommendation+Systems+and+Evaluation"
+      },
+      {
+        "conference": "Proceedings of PSG-ACM National Conference on Trends in Computing",
+        "title": "Comparative Analysis of Alternate Approaches to SVD In Remote Sensing Image Segmentation",
+        "date": "25-04-2014",
+        "year": 2014,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Comparative+Analysis+of+Alternate+Approaches+to+SVD+In+Remote+Sensing+Image+Segmentation"
+      },
+      {
+        "conference": "International Conference on Process Automation, Control and Computing (PACC)",
+        "title": "Image segmentation using artificial neural network and genetic algorithm: a comparative analysis",
+        "date": "20-07-2011",
+        "year": 2011,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Image+segmentation+using+artificial+neural+network+and+genetic+algorithm%3A+a+comparative+analysis"
+      }
+    ],
+    "books": [],
+    "contributions": [],
+    "patents": [],
+    "projects": [],
+    "awards": [],
+    "phd_guidance": [],
+    "scholar_url": "https://scholar.google.com/scholar?q=Dr.+RAMESH+A+C+PSG+College+of+Technology",
+    "scopus_url": "",
+    "scopus_id": "",
     "orcid_id": "",
     "linkedin_url": "",
     "irins_url": "https://psgtech.irins.org/",
@@ -5414,42 +6430,257 @@
     ],
     "photo": "images/faculty/C3247.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C3247",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Cloud Computing, Cryptography and Network Security, Blockchain",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Cloud Computing",
+      "Cryptography and Network Security",
+      "Blockchain"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Dr. VIJAYALAKSHMI S serves as Assistant Professor (Sl. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 08/09/2006. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
+    "subject_expertise": [
+      "Blockchain",
+      "Cryptography and Network Security",
+      "Data Mining",
+      "Database Management Systems",
+      "Distributed Systems"
+    ],
+    "academic_experience": [
+      "Lecturer, PSG College of Technology, Coimbatore, during ( 09/08/2006 - 31/08/2010 )",
+      "Assistant Professor, PSG College of Technology, Coimbatore, during ( 01/09/2010 - 31/12/2013 )",
+      "Assistant Professor (Senior.Grade), PSG College of Technology, Coimbatore, during ( 01/01/2014 - 31/12/2022 )",
+      "Assistant Professor( Selection Grade), PSG College of Technology, Coimbatore, during ( 01/01/2023 - Till Date )"
+    ],
+    "memberships": [
+      "Life Member - INDIAN SOCIETY OF SYSTEMS FOR SCIENCE & ENGINEERING, Thiruvananthapuram",
+      "Member - Association for Computing Machinery, US &Canada"
+    ],
+    "bio": "I have 14 years of teaching experience.My areas of interest are Cryptography and Network Security, Blockchain, Data Mining, Database Management System. Published research papers in National Conferences and International Journals.",
+    "publications": 20,
+    "journals_count": 11,
+    "conferences_count": 9,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
-    "awards_count": 0,
+    "awards_count": 1,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_organised_count": 8,
+    "programmes_attended_count": 25,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
+      "publications_count": 20,
+      "journals_count": 11,
+      "conferences_count": 9,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
-      "awards_count": 0,
+      "awards_count": 1,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2015": 1,
+      "2016": 2,
+      "2017": 1,
+      "2018": 1,
+      "2020": 2,
+      "2022": 2,
+      "2023": 2,
+      "2024": 4,
+      "2025": 3,
+      "2026": 2
+    },
+    "journals": [
+      {
+        "journal": "Journal of Artificial Intelligence and Capsule Networks",
+        "title": "Natural Language Driven Leave Management Using Lang Chain Agents and Few-Shot Learning",
+        "year": 2026,
+        "role": "Main Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Natural+Language+Driven+Leave+Management+Using+Lang+Chain+Agents+and+Few-Shot+Learning"
+      },
+      {
+        "journal": "Remote Sensing in Earth Systems Sciences",
+        "title": "Deep Learning Based Diabetic Retinopathy Classification using ResNet50",
+        "year": 2026,
+        "role": "Main Author",
+        "volume": "15",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Deep+Learning+Based+Diabetic+Retinopathy+Classification+using+ResNet50"
+      },
+      {
+        "journal": "JRANNS",
+        "title": "Voice-Driven Medical Department Recommendation: Integrating Named Entity Recognition with Distinct Clustering and Multi-Class Classification on Unlabeled and Labeled Data For Enhanced Analysis.",
+        "year": 2025,
+        "role": "Main Author",
+        "volume": "1",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Voice-Driven+Medical+Department+Recommendation%3A+Integrating+Named+Entity+Recognition+with+Distinct+Clustering+and+Multi-Class+Classification+on+Unlabeled+and+Labeled+Data+For+Enhanced+Analysis."
+      },
+      {
+        "journal": "International Journal for Research in Applied Science & Engineering Technology (IJRASET)",
+        "title": "Drowsiness Detection Using CNN-LSTM",
+        "year": 2025,
+        "role": "Main Author",
+        "volume": "13",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Drowsiness+Detection+Using+CNN-LSTM"
+      },
+      {
+        "journal": "Journal of Electrical Engineering and Automation",
+        "title": "Automated Water Level Monitoring System using Arduino and GSM Module",
+        "year": 2023,
+        "role": "Co Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Automated+Water+Level+Monitoring+System+using+Arduino+and+GSM+Module"
+      },
+      {
+        "journal": "Journal of Innovative Image Processing",
+        "title": "Face Detection and Recognition using Machine Learning Techniques",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "4",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Face+Detection+and+Recognition+using+Machine+Learning+Techniques"
+      },
+      {
+        "journal": "International Journal for Research in Applied Science”, Engineering Technology (IJRASET)",
+        "title": "Blockchain Technology and its Applications - An Overview",
+        "year": 2020,
+        "role": "Co Author",
+        "volume": "8",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Blockchain+Technology+and+its+Applications+-+An+Overview"
+      },
+      {
+        "journal": "International Journal of Engineering and Advanced Technology (IJEAT)",
+        "title": "Using Petri-Net for Modeling and Formal Verification of Crypto-security in Driverless Vehicles",
+        "year": 2020,
+        "role": "Main Author",
+        "volume": "9",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Using+Petri-Net+for+Modeling+and+Formal+Verification+of+Crypto-security+in+Driverless+Vehicles"
+      },
+      {
+        "journal": "International Journal of Enterprise Network Management",
+        "title": "Authentication as a service in cloud from a fuzzy perspective",
+        "year": 2018,
+        "role": "Main Author",
+        "volume": "9",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Authentication+as+a+service+in+cloud+from+a+fuzzy+perspective"
+      },
+      {
+        "journal": "iNDERSCIENCE - Electronic Government, An International Journal,",
+        "title": "Secure online voting system in cloud",
+        "year": 2017,
+        "role": "Main Author",
+        "volume": "10",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Secure+online+voting+system+in+cloud"
+      },
+      {
+        "journal": "Asian Journal of Information Technology",
+        "title": "An Agent Based Online Voting System in Cloud Using Blind Signature",
+        "year": 2016,
+        "role": "Main Author",
+        "volume": "15",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Agent+Based+Online+Voting+System+in+Cloud+Using+Blind+Signature"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "https://ieeexplore.ieee.org/document/11377685",
+        "title": "Machine Learning Driven Predictive Maintenance System for Failure Detection",
+        "date": "04-12-2025",
+        "year": 2025,
+        "role": "Main Author",
+        "venue": "PSG College of Technology, Coimbatore",
+        "url": "https://scholar.google.com/scholar?q=Machine+Learning+Driven+Predictive+Maintenance+System+for+Failure+Detection"
+      },
+      {
+        "conference": "International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering (ICSSEECC)",
+        "title": "Network Intrusion Detection in Simulated Military Environment Using Machine Learning and Blockchain",
+        "date": "28-06-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "Department of Electronics and Communication Engineering PSG Institute of Technology and Applied Research, Coimbatore",
+        "url": "https://scholar.google.com/scholar?q=Network+Intrusion+Detection+in+Simulated+Military+Environment+Using+Machine+Learning+and+Blockchain"
+      },
+      {
+        "conference": "Proceedings of International Conference on Paradigms of Communication, Computing and Data Analytics",
+        "title": "Secure Sharing of Electronic Health Records Using Smart Contracts and Role-Based Access Control",
+        "date": "20-04-2024",
+        "year": 2024,
+        "role": "Co Author",
+        "venue": "Pt. Lalit Mohan Sharma Campus, Rishikesh, Sri Dev Suman Uttarakhand University, Uttarakhand, India",
+        "url": "https://scholar.google.com/scholar?q=Secure+Sharing+of+Electronic+Health+Records+Using+Smart+Contracts+and+Role-Based+Access+Control"
+      },
+      {
+        "conference": "IEEE 10th International Conference on Advanced Computing and Communication Systems (ICACCS-2004)",
+        "title": "Electronic Medical Record Sharing Using Blockchain in India",
+        "date": "16-03-2024",
+        "year": 2024,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Electronic+Medical+Record+Sharing+Using+Blockchain+in+India"
+      },
+      {
+        "conference": "IEEE 10th International Conference on Advanced Computing and Communication Systems (ICACCS-2004)",
+        "title": "Analysis of Students Attention in Online Learning from Electroencephalogram Based Brain Control Interfaces Data",
+        "date": "15-03-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "Select",
+        "url": "https://scholar.google.com/scholar?q=Analysis+of+Students+Attention+in+Online+Learning+from+Electroencephalogram+Based+Brain+Control+Interfaces+Data"
+      },
+      {
+        "conference": "International Conference on Automation, Computing and Renewable Systems (ICACRS 2022)",
+        "title": "Attribute based Encryption in Healthcare Application",
+        "date": "13-12-2022",
+        "year": 2022,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Attribute+based+Encryption+in+Healthcare+Application"
+      },
+      {
+        "conference": "International Conference on Automation, Computing and Renewable Systems (ICACRS 2022)",
+        "title": "Data Privatization and Security using Bit Plane Complexity Segmentation",
+        "date": "13-12-2022",
+        "year": 2022,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Data+Privatization+and+Security+using+Bit+Plane+Complexity+Segmentation"
+      },
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Multifactor Authentication in banking",
+        "date": "29-04-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Multifactor+Authentication+in+banking"
+      },
+      {
+        "conference": "Conference on Research Issues in Computing(CRIC2015)",
+        "title": "Biometric Authentication System based on Facial Expressions",
+        "date": "25-04-2015",
+        "year": 2015,
+        "role": "Co Author",
+        "venue": "Dept . of CSE, PSG College of Technology",
+        "url": "https://scholar.google.com/scholar?q=Biometric+Authentication+System+based+on+Facial+Expressions"
+      }
+    ],
     "books": [],
     "contributions": [],
     "patents": [],
     "projects": [],
-    "awards": [],
+    "awards": [
+      {
+        "title": "best paper Award and outstanding presentation",
+        "awarded_by": "IEEE & Sri Eshwar college of Engineering",
+        "date": "15/03/2024"
+      }
+    ],
     "phd_guidance": [],
     "scholar_url": "https://scholar.google.co.in/citations?view_op=list_works&hl=en&hl=en&user=QPmSeNYAAAAJ",
     "scopus_url": "",
@@ -5750,7 +6981,7 @@
   {
     "id": 15,
     "fac_id": "468",
-    "fac_code": "C5933",
+    "fac_code": "C5782",
     "name": "Mr. PRAKASH J",
     "designation": "Assistant Professor (Sl. Gr.)",
     "category": "asst",
@@ -5761,58 +6992,484 @@
     "aicte_id": "1-2300114314",
     "auFin": "2674771990",
     "au_fin": "2674771990",
-    "date_of_joining": "16/06/2015",
-    "experience": "11+ Years",
-    "email": "saj.cse@psgtech.ac.in",
+    "date_of_joining": "09/09/2014",
+    "experience": "12+ Years",
+    "email": "jpk.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
       {
-        "raw": "B.E ( Computer Science ) - Anna University, Chennai - 2008M.E ( Computer Science ) - Anna University, Coimbatore - 2010Ph.D (Computer Science ) - Anna University, Chennai - 20/11/2023",
-        "supervisor": "Dr. R. Venkatesan, Dr. V. Santhi"
+        "raw": "B.E ( Computer Science ) - Hindusthan Institute of Technology - 2012M.E ( Software Engineering ) - PSG College of Technology - 2014Ph.D (Computer Science ) - Anna University",
+        "supervisor": "Dr.B.Vinoth Kumar"
       }
     ],
-    "photo": "images/faculty/C5933.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C5933",
-    "specialization": "Computer Science & Engineering",
+    "photo": "images/faculty/C5782.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C5782",
+    "specialization": "Computer Vision, Image Processing",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Computer Vision",
+      "Image Processing"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Mr. PRAKASH J serves as Assistant Professor (Sl. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 16/06/2015. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
-    "books_count": 0,
-    "patents_count": 0,
+    "subject_expertise": [
+      "Software Engineering",
+      "Data Structures",
+      "Software testing",
+      "Agile Software Development",
+      "Software Engineering Management"
+    ],
+    "academic_experience": [
+      "Assistant Professor, PSG College of Technology, Coimbatore, during ( 09/06/2014 - Till Date )"
+    ],
+    "memberships": [
+      "Life Member - International Association of Engineers, USA",
+      "Member - Association for Computing Machinery, New York"
+    ],
+    "bio": "Mr. Prakash J. is an Assistant Professor in the Department of Computer Science and Engineering, PSG College of Technology, Coimbatore. His research interests include Image Processing, Machine Learning and Computer Vision Applications. He is perusing his Ph. D. from the Department of Information and Communication Engineering, Anna University, Chennai. He completed his ME Software Engineering from PSG College of Technology, Coimbatore, and B.E. Computer Science & Engineering from Anna University, Chennai, in 2014 and 2012, respectively and Completed an Internship Project at Infosys Limited, Mysore Campus in 2014. He has over 8 years of teaching and research experience. He has published over 20+ research papers & Book Chapters in various Scopus-indexed and international journals and conferences. He has also organized Conferences, Seminar and Workshops and Guided UG & PG PG Students.",
+    "publications": 39,
+    "journals_count": 18,
+    "conferences_count": 13,
+    "books_count": 8,
+    "patents_count": 6,
     "projects_count": 0,
-    "awards_count": 0,
+    "awards_count": 2,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_organised_count": 21,
+    "programmes_attended_count": 25,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
-      "books_count": 0,
-      "patents_count": 0,
+      "publications_count": 39,
+      "journals_count": 18,
+      "conferences_count": 13,
+      "books_count": 8,
+      "patents_count": 6,
       "funded_projects_count": 0,
-      "awards_count": 0,
+      "awards_count": 2,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
-    "books": [],
-    "contributions": [],
-    "patents": [],
+    "yearly_publications": {
+      "2016": 2,
+      "2018": 2,
+      "2020": 8,
+      "2021": 9,
+      "2022": 6,
+      "2023": 4,
+      "2024": 4,
+      "2025": 4
+    },
+    "journals": [
+      {
+        "journal": "Scientific Reports",
+        "title": "DB-SegNet: optimized framework for glaucoma detection and optic structure segmentation from retinal fundus images",
+        "year": 2025,
+        "role": "Main Author",
+        "volume": "15",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=DB-SegNet%3A+optimized+framework+for+glaucoma+detection+and+optic+structure+segmentation+from+retinal+fundus+images"
+      },
+      {
+        "journal": "Journal of Research and Review: Machine Learning",
+        "title": "A Comprehensive Survey on Evolutionary Techniques and Its Application - A Research Perspective",
+        "year": 2025,
+        "role": "Main Author",
+        "volume": "1",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Comprehensive+Survey+on+Evolutionary+Techniques+and+Its+Application+-+A+Research+Perspective"
+      },
+      {
+        "journal": "International Journal of Innovative Science and Research Technology",
+        "title": "Pathogen Identification using Linear Regression and Convolutional Neural Networks",
+        "year": 2025,
+        "role": "Co Author",
+        "volume": "10",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Pathogen+Identification+using+Linear+Regression+and+Convolutional+Neural+Networks"
+      },
+      {
+        "journal": "Multimedia Tools And Applications",
+        "title": "An Ensemble Approach for Classification of Diabetic Retinopathy in Fundus Image",
+        "year": 2024,
+        "role": "Main Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Ensemble+Approach+for+Classification+of+Diabetic+Retinopathy+in+Fundus+Image"
+      },
+      {
+        "journal": "International Journal of Intelligent Systems Technologies and Applications",
+        "title": "Differential evolution variants for optic disc localisation in eye fundus images using entropy measure",
+        "year": 2023,
+        "role": "Co Author",
+        "volume": "2",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Differential+evolution+variants+for+optic+disc+localisation+in+eye+fundus+images+using+entropy+measure"
+      },
+      {
+        "journal": "Journal of Soft Computing Paradigm",
+        "title": "Optic Disc Localization using Fuzzy C Mean and DB Scan Clustering - A Comparative Analysis",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Optic+Disc+Localization+using+Fuzzy+C+Mean+and+DB+Scan+Clustering+-+A+Comparative+Analysis"
+      },
+      {
+        "journal": "Archives Of Computational Methods In Engineering",
+        "title": "An Extensive Survey on Superpixel Segmentation: A Research Perspective",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "0",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=An+Extensive+Survey+on+Superpixel+Segmentation%3A+A+Research+Perspective"
+      },
+      {
+        "journal": "IRO Journal on Sustainable Wireless Systems",
+        "title": "Real-Time Air and Sound Pollution Monitoring System",
+        "year": 2023,
+        "role": "Main Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Real-Time+Air+and+Sound+Pollution+Monitoring+System"
+      },
+      {
+        "journal": "International Journal of Computational Vision and Robotics",
+        "title": "A novel JAYA algorithm for optic disc localisation in eye fundus images",
+        "year": 2022,
+        "role": "Co Author",
+        "volume": "12",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+novel+JAYA+algorithm+for+optic+disc+localisation+in+eye+fundus+images"
+      },
+      {
+        "journal": "Stochastic Modeling & Applications",
+        "title": "Enhancing Security of Visual Cryptography using Public Key Encryption",
+        "year": 2021,
+        "role": "Main Author",
+        "volume": "25",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Enhancing+Security+of+Visual+Cryptography+using+Public+Key+Encryption"
+      },
+      {
+        "journal": "Stochastic Modeling & Applications",
+        "title": "Decentralized Cryptocurrency Exchange",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "25",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Decentralized+Cryptocurrency+Exchange"
+      },
+      {
+        "journal": "Stochastic Modeling & Applications",
+        "title": "Text Summarizer Using Bidirectional Encoder Representations From Transformers",
+        "year": 2021,
+        "role": "Main Author",
+        "volume": "25",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Text+Summarizer+Using+Bidirectional+Encoder+Representations+From+Transformers"
+      },
+      {
+        "journal": "International Journal of Innovative Science and Research Technology",
+        "title": "Image Captioning Using R-CNN & LSTM Deep Learning Model",
+        "year": 2021,
+        "role": "Co Author",
+        "volume": "6",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Image+Captioning+Using+R-CNN+%26+LSTM+Deep+Learning+Model"
+      },
+      {
+        "journal": "Journal of Xi'an University of Architecture & Technology",
+        "title": "A Comparative Analysis of Deep Learning Models to Predict Dermatological Disorder",
+        "year": 2020,
+        "role": "Main Author",
+        "volume": "",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Comparative+Analysis+of+Deep+Learning+Models+to+Predict+Dermatological+Disorder"
+      },
+      {
+        "journal": "Journal of Analysis and Computation (JAC)",
+        "title": "Impact Analysis and Combating Of Covid-19 Around The World",
+        "year": 2020,
+        "role": "Main Author",
+        "volume": "XIII",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Impact+Analysis+and+Combating+Of+Covid-19+Around+The+World"
+      },
+      {
+        "journal": "International Journal of Advanced Research in Computer and Communication Engineering",
+        "title": "Comparative Analysis of Machine Learning Techniques for Crop Yield Prediction",
+        "year": 2020,
+        "role": "Co Author",
+        "volume": "6",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Comparative+Analysis+of+Machine+Learning+Techniques+for+Crop+Yield+Prediction"
+      },
+      {
+        "journal": "International Journal of Innovative Science and Research Technology",
+        "title": "Crop Yield Prediction Analysis using Feed Forward and Recurrent Neural Network",
+        "year": 2020,
+        "role": "Co Author",
+        "volume": "5",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Crop+Yield+Prediction+Analysis+using+Feed+Forward+and+Recurrent+Neural+Network"
+      },
+      {
+        "journal": "Journal for Research",
+        "title": "Enhanced Mass Vehicle Surveillance System",
+        "year": 2018,
+        "role": "Main Author",
+        "volume": "4",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Enhanced+Mass+Vehicle+Surveillance+System"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "2024 International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering (ICSSEECC)",
+        "title": "Key-Point Driven Animation of Stick Figures and Children's Drawings using ResNet-50 and Shape Manipulation",
+        "date": "28-06-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "PSG iTech",
+        "url": "https://scholar.google.com/scholar?q=Key-Point+Driven+Animation+of+Stick+Figures+and+Children%27s+Drawings+using+ResNet-50+and+Shape+Manipulation"
+      },
+      {
+        "conference": "2024 International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering (ICSSEECC)",
+        "title": "Enhancing Clothing Size Prediction in E-Commerce: A Machine Learning Approach for Improved Customer Experience",
+        "date": "28-06-2024",
+        "year": 2024,
+        "role": "Main Author",
+        "venue": "PSG iTech",
+        "url": "https://scholar.google.com/scholar?q=Enhancing+Clothing+Size+Prediction+in+E-Commerce%3A+A+Machine+Learning+Approach+for+Improved+Customer+Experience"
+      },
+      {
+        "conference": "6th International Conference on Trends in Electronics and Informatics (ICOEI)",
+        "title": "Detection of Covid-19 Severity with CT Scan Images using Segmentation Techniques",
+        "date": "28-04-2022",
+        "year": 2022,
+        "role": "Main Author",
+        "venue": "Conference Proceedings",
+        "url": "https://scholar.google.com/scholar?q=Detection+of+Covid-19+Severity+with+CT+Scan+Images+using+Segmentation+Techniques"
+      },
+      {
+        "conference": "1st International Conference on Combinatorial and Optimization, ICCAP 2021",
+        "title": "3D - Learning Representations From Audio Using Autoencoders",
+        "date": "07-12-2021",
+        "year": 2021,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=3D+-+Learning+Representations+From+Audio+Using+Autoencoders"
+      },
+      {
+        "conference": "1st International Conference on Combinatorial and Optimization, ICCAP 2021,",
+        "title": "Comparative Analysis of Prediction Model In Weather Forecasting System For Agricultural Development",
+        "date": "07-12-2021",
+        "year": 2021,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Comparative+Analysis+of+Prediction+Model+In+Weather+Forecasting+System+For+Agricultural+Development"
+      },
+      {
+        "conference": "1st International Conference on Combinatorial and Optimization, ICCAP 2021",
+        "title": "Optic Disc Detection in Fundus Eye Images – A Detailed Survey",
+        "date": "07-12-2021",
+        "year": 2021,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Optic+Disc+Detection+in+Fundus+Eye+Images+%E2%80%93+A+Detailed+Survey"
+      },
+      {
+        "conference": "National Conference on Computational and Information Science",
+        "title": "Real-Time Air and Sound Pollution Monitoring System",
+        "date": "23-04-2021",
+        "year": 2021,
+        "role": "Co Author",
+        "venue": "PSG College of Technology",
+        "url": "https://scholar.google.com/scholar?q=Real-Time+Air+and+Sound+Pollution+Monitoring+System"
+      },
+      {
+        "conference": "Congress on Intelligent Systems (CIS 2020)",
+        "title": "An Empirical Analysis of Hierarchical and Partition Based Clustering Techniques in Optic Disc Segmentation",
+        "date": "05-09-2020",
+        "year": 2020,
+        "role": "Main Author",
+        "venue": "Conference Proceedings",
+        "url": "https://scholar.google.com/scholar?q=An+Empirical+Analysis+of+Hierarchical+and+Partition+Based+Clustering+Techniques+in+Optic+Disc+Segmentation"
+      },
+      {
+        "conference": "International Conference on Recent Trends in Engineering and Science",
+        "title": "Impact Analysis and Combating of Covid-19 around the World",
+        "date": "31-08-2020",
+        "year": 2020,
+        "role": "Main Author",
+        "venue": "Conference Proceedings",
+        "url": "https://scholar.google.com/scholar?q=Impact+Analysis+and+Combating+of+Covid-19+around+the+World"
+      },
+      {
+        "conference": "International Conference on Physics and Chemistry of Materials in Novel Engineering Materials (PCMNEA)",
+        "title": "A comparison of different surrogate models for delamination detection in composite laminates using Experimental modal analysis",
+        "date": "07-02-2020",
+        "year": 2020,
+        "role": "Main Author",
+        "venue": "KCT",
+        "url": "https://scholar.google.com/scholar?q=A+comparison+of+different+surrogate+models+for+delamination+detection+in+composite+laminates+using+Experimental+modal+analysis"
+      },
+      {
+        "conference": "National Conference on Advances in Computing",
+        "title": "Job Recommendation System Using Keyword Parser",
+        "date": "31-05-2018",
+        "year": 2018,
+        "role": "Co Author",
+        "venue": "PSG College of Technology",
+        "url": "https://scholar.google.com/scholar?q=Job+Recommendation+System+Using+Keyword+Parser"
+      },
+      {
+        "conference": "Communication and Power Engineering",
+        "title": "Predicting Flight Delay using ANN with Multicore Map reduce framework",
+        "date": "29-10-2016",
+        "year": 2016,
+        "role": "Main Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Predicting+Flight+Delay+using+ANN+with+Multicore+Map+reduce+framework"
+      },
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Privacy Preserving Data Publishing Using Slicing Technique",
+        "date": "29-04-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Privacy+Preserving+Data+Publishing+Using+Slicing+Technique"
+      }
+    ],
+    "books": [
+      {
+        "publisher": "Central West Publishing",
+        "title": "New Age of Robotics and Modern Computer Vision: Advances, Innovations and Applications",
+        "year": 2024,
+        "role": "Main Author",
+        "edition": "1"
+      }
+    ],
+    "contributions": [
+      {
+        "title": "Augmented and Mixed Reality in Education Sector Augmented Reality, Virtual Reality, Mixed Reality: A Comprehensive Description",
+        "author": "Mr.Prakash J",
+        "nature": "Chapter",
+        "date": "26-01-2025",
+        "year": 2025
+      },
+      {
+        "title": "JAYA Algorithm Versus Differential Evolution: A Comparative Case Study on Optic Disc Localization in Eye Fundus Images",
+        "author": "Mr.Prakash J Dr.Vinoth Kumar B, IT",
+        "nature": "Chapter",
+        "date": "05-12-2022",
+        "year": 2022
+      },
+      {
+        "title": "Digital Twin Pros and Cons",
+        "author": "Mr.Prakash J",
+        "nature": "Chapter",
+        "date": "12-09-2022",
+        "year": 2022
+      },
+      {
+        "title": "Intelligent Student Companion",
+        "author": "Mr.Prakash J Shyam Ganesh, UG Scholar",
+        "nature": "Chapter",
+        "date": "01-09-2022",
+        "year": 2022
+      },
+      {
+        "title": "Heart Disease Classification Using Regional Wall Thickness by Ensemble Classifier",
+        "author": "Mr.Prakash J Dr.Vinoth Kumar B, IT Sandhiya, PG Scholar",
+        "nature": "Chapter",
+        "date": "23-03-2022",
+        "year": 2022
+      },
+      {
+        "title": "Automatic Localization of Optic Disc in Retinal Fundus Image Based on Unsupervised Learning",
+        "author": "Mr.Prakash J Dr.Vinoth Kumar B, IT",
+        "nature": "Chapter",
+        "date": "06-11-2021",
+        "year": 2021
+      },
+      {
+        "title": "Exploration of Computational Intelligence Insights and Data Analytics to Combat COVID-19",
+        "author": "Mr.Prakash J Dr.Vinoth Kumar B, IT",
+        "nature": "Chapter",
+        "date": "30-09-2020",
+        "year": 2020
+      }
+    ],
+    "patents": [
+      {
+        "role": "Principal Investigator",
+        "application_no": "202641045319",
+        "title": "AN INTELLIGENT MULTI MODAL NAVIGATION AND SAFETY WEARABLE SYSTEM FOR VISUALLY IMPAIRED USER",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      },
+      {
+        "role": "Principal Investigator",
+        "application_no": "202641044776",
+        "title": "A SYSTEM WITH MULTI SENSOR CONSENSUS TAILGATING DETECTION USING VIDEO ANALYTICS AND DOOR EVENT SIGNAL",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      },
+      {
+        "role": "Co Investigator",
+        "application_no": "202541113019",
+        "title": "AUTOMATED IN-LINE INSPECTION SYSTEM USING MACHINE VISION",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      },
+      {
+        "role": "Principal Investigator",
+        "application_no": "202541039476",
+        "title": "A SYSTEM FOR ANALYSIS AND CLASSIFICATION OF AUTISM SPECTRUM DISORDER USING INTELLIGENT AND SIMULATION METHODS",
+        "level": "National",
+        "registered_with": "",
+        "year": 2025,
+        "status": "Published"
+      },
+      {
+        "role": "Principal Investigator",
+        "application_no": "L-150266/2024",
+        "title": "SOFTWARE TESTING & QUALITY ASSURANCE",
+        "level": "National",
+        "registered_with": "",
+        "year": 2024,
+        "status": "Published"
+      },
+      {
+        "role": "Principal Investigator",
+        "application_no": "202441023830",
+        "title": "A system and method for segmenting the optic disc in fundus image for glaucoma detection",
+        "level": "National",
+        "registered_with": "",
+        "year": 2024,
+        "status": "Published"
+      }
+    ],
     "projects": [],
-    "awards": [],
+    "awards": [
+      {
+        "title": "Best Faculty of the Year 2023",
+        "awarded_by": "PSG Institute of Advanced Studies",
+        "date": "25/03/2023"
+      },
+      {
+        "title": "Best Outgoing Faculty",
+        "awarded_by": "PSG CARE",
+        "date": "23/05/2022"
+      }
+    ],
     "phd_guidance": [],
-    "scholar_url": "https://scholar.google.co.in/citations?user=0hGbBvgAAAAJ&hl=en",
-    "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=56005976900",
-    "scopus_id": "56005976900",
+    "scholar_url": "https://scholar.google.com/citations?user=TOxsTO0AAAAJ&hl=en",
+    "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=57204881329",
+    "scopus_id": "57204881329",
     "orcid_id": "",
     "linkedin_url": "",
     "irins_url": "https://psgtech.irins.org/",
@@ -5892,7 +7549,7 @@
   {
     "id": 17,
     "fac_id": "902",
-    "fac_code": "C6011",
+    "fac_code": "C6553",
     "name": "Ms. AMSA SREE GAYATHRI D",
     "designation": "Assistant Professor (Sr. Gr.)",
     "category": "asst",
@@ -5903,181 +7560,60 @@
     "aicte_id": "1-44717741161",
     "auFin": "2652871977",
     "au_fin": "2652871977",
-    "date_of_joining": "01/06/2016",
-    "experience": "10+ Years",
-    "email": "ads.cse@psgtech.ac.in",
+    "date_of_joining": "15/07/2024",
+    "experience": "27+ Years",
+    "email": "asg.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
       {
-        "raw": "B.E ( Computer Science ) - THIAGARAJAR COLLEGE OF ENGINEERING - 2014M.E ( Computer Science & Engineering ) - THIAGARAJAR COLLEGE OF ENGINEERING - 2016",
+        "raw": "B.E ( Computer Science ) - Institute of Road and Transport Technology,Bharathiar University - 1999M.E ( Computer Science ) - Government college Of Technology,Anna University - 2006",
         "supervisor": ""
       }
     ],
-    "photo": "images/faculty/C6011.jpg",
-    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6011",
-    "specialization": "AFFECTIVE COMPUTING",
+    "photo": "images/faculty/C6553.jpg",
+    "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6553",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "AFFECTIVE COMPUTING"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Information Security",
-      "Database Management System",
-      "Computer Architecture, Advanced Computer Architecture",
-      "Cryptography and Network Security",
-      "Cloud Computing"
+    "subject_expertise": [],
+    "academic_experience": [
+      "Lecturer, Sree Narayana Guru Institute of Technology, Kuniamthur, during ( 01/07/1999 - 30/05/2000 )",
+      "Lecturer, Sri Krishna College of Engineering and Techoloy @TEcinoly, Coimbatore, during ( 31/12/2000 - 30/04/2007 )",
+      "Assistant Professor, SNS College of Technology, Coimbatore, during ( 04/01/2009 - 12/05/2011 )"
     ],
-    "academic_experience": [],
-    "memberships": [
-      "Associate - The Institution of Engineers(India), Kolkata",
-      "Member - Association for Computing Machinery, United States"
-    ],
-    "bio": "Assistant Professor - PSG College of Technology,Coimbatore in the Department of Computer Science and Engineering since June 2016. Strong education professional with a B.E and M.E focused in Computer Science Engineering from Thiagarajar College of Engineering, Madurai. I have a certificate on LaTeX and Python Conducted by IIT Bombay.Published research papers in National , International Conferences and International Journals with research interest as Mutimodal Affective Computing",
-    "publications": 10,
-    "journals_count": 3,
-    "conferences_count": 6,
-    "books_count": 1,
-    "patents_count": 2,
+    "memberships": [],
+    "bio": "Ms. AMSA SREE GAYATHRI D serves as Assistant Professor (Sr. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 15/07/2024. Holds B.E..",
+    "publications": 0,
+    "journals_count": 0,
+    "conferences_count": 0,
+    "books_count": 0,
+    "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 1,
-    "programmes_attended_count": 22,
+    "programmes_organised_count": 0,
+    "programmes_attended_count": 1,
     "metrics": {
-      "publications_count": 10,
-      "journals_count": 3,
-      "conferences_count": 6,
-      "books_count": 1,
-      "patents_count": 2,
+      "publications_count": 0,
+      "journals_count": 0,
+      "conferences_count": 0,
+      "books_count": 0,
+      "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {
-      "2015": 1,
-      "2016": 3,
-      "2019": 2,
-      "2024": 1,
-      "2026": 1
-    },
-    "journals": [
-      {
-        "journal": "Scientific Reports",
-        "title": "A LOGIC-BASED KNOWLEDGE-DRIVEN BIDIRECTIONAL MULTI-ATTENTION GRU FRAMEWORK FOR FEAR LEVEL CLASSIFICATION IN HUMANS",
-        "year": 2026,
-        "role": "Main Author",
-        "volume": "16",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+LOGIC-BASED+KNOWLEDGE-DRIVEN+BIDIRECTIONAL+MULTI-ATTENTION+GRU+FRAMEWORK+FOR+FEAR+LEVEL+CLASSIFICATION+IN+HUMANS"
-      },
-      {
-        "journal": "International Journal of Applied Engineering Research",
-        "title": "Towards Efficient and Secure Data Storage (ESDS) Framework for Cloud Computing",
-        "year": 2015,
-        "role": "Co Author",
-        "volume": "10",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Towards+Efficient+and+Secure+Data+Storage+%28ESDS%29+Framework+for+Cloud+Computing"
-      },
-      {
-        "journal": "ICTACT Journal on Communication Technology",
-        "title": "A Unified Approach for Detection and Prevention of DDOS Attack using Enhanced Support Vector Machines and Filtering Mechanisms",
-        "year": 2013,
-        "role": "Co Author",
-        "volume": "4",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+Unified+Approach+for+Detection+and+Prevention+of+DDOS+Attack+using+Enhanced+Support+Vector+Machines+and+Filtering+Mechanisms"
-      }
-    ],
-    "conferences": [
-      {
-        "conference": "TEQIP III sponsored Joint National Conference on Emerging Computing Technologies & its Applications",
-        "title": "Image Captioning and Audio Generation using CNN-RNN models",
-        "date": "26-04-2019",
-        "year": 2019,
-        "role": "Main Author",
-        "venue": "OTHERS",
-        "url": "https://scholar.google.com/scholar?q=Image+Captioning+and+Audio+Generation+using+CNN-RNN+models"
-      },
-      {
-        "conference": "National Conference on Optimization of Smart Grid Energy System",
-        "title": "Cloud Storage with Secure atop for Access Control and Guaranteed Deletion",
-        "date": "29-03-2019",
-        "year": 2019,
-        "role": "Main Author",
-        "venue": "OTHERS",
-        "url": "https://scholar.google.com/scholar?q=Cloud+Storage+with+Secure+atop+for+Access+Control+and+Guaranteed+Deletion"
-      },
-      {
-        "conference": "National Conference on Data Intensive Computing",
-        "title": "Secure Data Sharing with Efficient User Revocation using Proxy Re-signature for Mobile Users Group in Cloud",
-        "date": "29-04-2016",
-        "year": 2016,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Secure+Data+Sharing+with+Efficient+User+Revocation+using+Proxy+Re-signature+for+Mobile+Users+Group+in+Cloud"
-      },
-      {
-        "conference": "International Conference on Innovations in information Embedded and Communication Systems",
-        "title": "Secure Data Sharing Mechanism for Mobile Users Group using Binary Tree based Key Generation in Cloud",
-        "date": "17-03-2016",
-        "year": 2016,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Secure+Data+Sharing+Mechanism+for+Mobile+Users+Group+using+Binary+Tree+based+Key+Generation+in+Cloud"
-      },
-      {
-        "conference": "National Conference on Research Challenges in SMAC",
-        "title": "Security Issues in Cloud Computing: A Survey",
-        "date": "29-01-2016",
-        "year": 2016,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Security+Issues+in+Cloud+Computing%3A+A+Survey"
-      },
-      {
-        "conference": "International Conference on Advanced Computing",
-        "title": "Towards Cloud Data Storage Security Enhanced using secure Access Control and Sure Deletion (SASD)",
-        "date": "17-12-2014",
-        "year": 2014,
-        "role": "Co Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Towards+Cloud+Data+Storage+Security+Enhanced+using+secure+Access+Control+and+Sure+Deletion+%28SASD%29"
-      }
-    ],
+    "yearly_publications": {},
+    "journals": [],
+    "conferences": [],
     "books": [],
-    "contributions": [
-      {
-        "title": "Explainable deep learning models for emotion recognition using facial images",
-        "author": "Dr.Vinoth Kumar B, IT Ms.Adlene Anusha J",
-        "nature": "Chapter",
-        "date": "05-06-2024",
-        "year": 2024
-      }
-    ],
-    "patents": [
-      {
-        "role": "Co Investigator",
-        "application_no": "202641045319",
-        "title": "AN INTELLIGENT MULTI MODAL NAVIGATION AND SAFETY WEARABLE SYSTEM FOR VISUALLY IMPAIRED USER",
-        "level": "National",
-        "registered_with": "",
-        "year": 2026,
-        "status": "Published"
-      },
-      {
-        "role": "Co Investigator",
-        "application_no": "202541113019",
-        "title": "AUTOMATED IN-LINE INSPECTION SYSTEM USING MACHINE VISION",
-        "level": "National",
-        "registered_with": "",
-        "year": 2026,
-        "status": "Published"
-      }
-    ],
+    "contributions": [],
+    "patents": [],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
-    "scholar_url": "https://scholar.google.co.in/citations?hl=en&user=POjjz1AAAAAJ",
+    "scholar_url": "https://scholar.google.com/scholar?q=Ms.+AMSA+SREE+GAYATHRI+D+PSG+College+of+Technology",
     "scopus_url": "",
     "scopus_id": "",
     "orcid_id": "",
@@ -6235,33 +7771,66 @@
     "subject_expertise": [],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Dr. KIRTHIKA KM serves as Assistant Professor (Sr. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 02/06/2025. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
+    "bio": "Dr. Kirthika K.M. is a distinguished Computer Science professional who seamlessly blends academic excellence with entrepreneurial innovation. With a Ph.D. in Information and Communication Engineering, she pioneers machine learning applications in auditory signal processing. Her research portfolio spans AI-driven healthcare solutions, sustainable energy systems, and IoT applications. A multiple patent holder and international award recipient, she transforms theoretical concepts into practical innovations, nurturing the next generation of tech entrepreneurs and researchers.",
+    "publications": 2,
+    "journals_count": 1,
+    "conferences_count": 1,
     "books_count": 0,
-    "patents_count": 0,
+    "patents_count": 1,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
     "programmes_attended_count": 0,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
+      "publications_count": 2,
+      "journals_count": 1,
+      "conferences_count": 1,
       "books_count": 0,
-      "patents_count": 0,
+      "patents_count": 1,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2025": 1,
+      "2026": 1
+    },
+    "journals": [
+      {
+        "journal": "Circuits Systems And Signal Processing",
+        "title": "Fused Perceptron and Multi-Kernel Extreme Learning for Hearing Sensitivity Level Detection with Auditory Evoked Potentials",
+        "year": 2025,
+        "role": "Main Author",
+        "volume": "44",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Fused+Perceptron+and+Multi-Kernel+Extreme+Learning+for+Hearing+Sensitivity+Level+Detection+with+Auditory+Evoked+Potentials"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "Lecture Notes in NSmart Computing Paradigms: Intelligent Solutions for Sustainable Wellbeingetworks and Systems",
+        "title": "Deep Learning-Based U-Net Enhancement for Breast Cancer Segmentation",
+        "date": "15-01-2026",
+        "year": 2026,
+        "role": "Co Author",
+        "venue": "Outside India",
+        "url": "https://scholar.google.com/scholar?q=Deep+Learning-Based+U-Net+Enhancement+for+Breast+Cancer+Segmentation"
+      }
+    ],
     "books": [],
     "contributions": [],
-    "patents": [],
+    "patents": [
+      {
+        "role": "Co Investigator",
+        "application_no": "202641044776",
+        "title": "A SYSTEM WITH MULTI SENSOR CONSENSUS TAILGATING DETECTION USING VIDEO ANALYTICS AND DOOR EVENT SIGNAL",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      }
+    ],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
@@ -6287,31 +7856,47 @@
     "aicte_id": "1-43798489110",
     "auFin": "2696481984",
     "au_fin": "2696481984",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
-    "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "date_of_joining": "05/06/2023",
+    "experience": "17+ Years",
+    "email": "gpr.cse@psgtech.ac.in",
+    "degrees": "B.E.",
+    "qualifications": [
+      {
+        "raw": "B.E ( Computer Science ) - Sethu Institute of Technology/ Anna University - 2005M.E ( Computer Science ) - Thiagarajar College of Engineering/Anna University - 2008M.B.A ( Human Resources ) - Madurai kamaraj University - 2011",
+        "supervisor": ""
+      }
+    ],
     "photo": "images/faculty/C6476.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6476",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Machine Learning, Big Data Analytics, Database Management System",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Machine Learning",
+      "Big Data Analytics",
+      "Database Management System"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
-    "memberships": [],
-    "bio": "Ms. PRIYA G serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
+    "subject_expertise": [
+      "Software Engineering",
+      "Database Management System"
+    ],
+    "academic_experience": [
+      "Assistant Professor, Sethu Institute of Technology, Virudhunagar, during ( 06/07/2009 - 30/11/2011 )",
+      "Assistant Professor, Kamaraj college of Engineering and Technology, Virudhunagar, during ( 12/12/2011 - 31/01/2014 )",
+      "Assistant Professor, PSG College of Technology, Coimbatore, during ( 05/06/2023 - Till Date )"
+    ],
+    "memberships": [
+      "Life Member - Indian Society for Technical Education, New Delhi"
+    ],
+    "bio": "I currently serve as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology, with academic qualifications in Computer Science and Engineering and Human Resource Management. I hold a B.E. in Computer Science from Sethu Institute of Technology (Anna University, 2005), an M.E. in Computer Science from Thiagarajar College of Engineering (Anna University, 2008), and an M.B.A. in Human Resources from Madurai Kamaraj University (2011). I joined PSG College of Technology in June 2023 and has several years of teaching experience in higher education. I have also qualified the UGC National Eligibility Test (NET) for Assistant Professor in Computer Science and Applications in April 2023. My areas of subject expertise include Database Management Systems, Data Structures, Design and Analysis of Algorithms and Software Engineering. I am interested in advancing my research in emerging and interdisciplinary areas, particularly Machine Learning, Big Data Analytics, Information Security and Database Management Systems. My academic interests focus on strengthening conceptual understanding, encouraging analytical thinking, and connecting theoretical concepts with practical applications. I aspire to contribute to academic excellence through effective teaching, continuous professional development and research in emerging areas of Computer Science and Engineering.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
-    "awards_count": 0,
+    "awards_count": 1,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_attended_count": 27,
     "metrics": {
       "publications_count": 0,
       "journals_count": 0,
@@ -6319,7 +7904,7 @@
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
-      "awards_count": 0,
+      "awards_count": 1,
       "phd_guided_count": 0
     },
     "yearly_publications": {},
@@ -6329,7 +7914,13 @@
     "contributions": [],
     "patents": [],
     "projects": [],
-    "awards": [],
+    "awards": [
+      {
+        "title": "UGC-NET",
+        "awarded_by": "National Testing Agency",
+        "date": "21/05/2023"
+      }
+    ],
     "phd_guidance": [],
     "scholar_url": "https://scholar.google.com/scholar?q=Ms.+PRIYA+G+PSG+College+of+Technology",
     "scopus_url": "",
@@ -6353,44 +7944,71 @@
     "aicte_id": "1-11870839305",
     "auFin": "2697581988",
     "au_fin": "2697581988",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
-    "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "date_of_joining": "28/07/2023",
+    "experience": "3+ Years",
+    "email": "ska.cse@psgtech.ac.in",
+    "degrees": "B.Tech., Ph.D.",
+    "qualifications": [
+      {
+        "raw": "B.Tech ( Information Technology ) - Anna University - 2009M.Tech ( Information Technology ) - Anna University - 2011(Ph.D) (Computer Science ) - Anna University",
+        "supervisor": "Dr.G.R.Karpagam"
+      }
+    ],
     "photo": "images/faculty/C6509.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6509",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Blockchain, Cryptography, Security in Cloud Computing, Cryptography and Network Security",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Blockchain",
+      "Cryptography",
+      "Security in Cloud Computing",
+      "Cryptography and Network Security"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Blockchain",
+      "Cloud Computing",
+      "Computer Architecture",
+      "Distributed Systems",
+      "Security in Cloud Computing",
+      "Programming in C, R, Python"
+    ],
     "academic_experience": [],
     "memberships": [],
-    "bio": "Ms. ABIRAMI S K serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
-    "publications": 0,
+    "bio": "I have 5 years of teaching experience, currently serving as an Assistant Professor in the Department of Computer Science and Engineering at PSG College of Technology. My Research Interest includes Parallel and Distributed Systems Privacy Preservation Blockchain Technology Cloud Computing",
+    "publications": 1,
     "journals_count": 0,
-    "conferences_count": 0,
+    "conferences_count": 1,
     "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_attended_count": 12,
     "metrics": {
-      "publications_count": 0,
+      "publications_count": 1,
       "journals_count": 0,
-      "conferences_count": 0,
+      "conferences_count": 1,
       "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
+    "yearly_publications": {
+      "2025": 1
+    },
     "journals": [],
-    "conferences": [],
+    "conferences": [
+      {
+        "conference": "Advancing Societally Relevant Applications of Knowledge Through Scientific Research",
+        "title": "zk-ID: A privacy-preserving identity verification framework for healthcare using blockchain, ECDSA, and zero-knowledge proofs",
+        "date": "15-05-2025",
+        "year": 2025,
+        "role": "Main Author",
+        "venue": "PSG College of Technology",
+        "url": "https://scholar.google.com/scholar?q=zk-ID%3A+A+privacy-preserving+identity+verification+framework+for+healthcare+using+blockchain%2C+ECDSA%2C+and+zero-knowledge+proofs"
+      }
+    ],
     "books": [],
     "contributions": [],
     "patents": [],
@@ -6419,21 +8037,35 @@
     "aicte_id": "1-7453612245",
     "auFin": "2615351993",
     "au_fin": "2615351993",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
-    "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "date_of_joining": "31/01/2025",
+    "experience": "7+ Years",
+    "email": "svk.cse@psgtech.ac.in",
+    "degrees": "B.E.",
+    "qualifications": [
+      {
+        "raw": "B.E ( Computer Science ) - PSG College of Technology - 2014M.E ( Computer Science ) - Amrita Vishwa Vidyapeetham - 2018Ph.D (Computer Science ) - Anna University",
+        "supervisor": "Dr.S.Suriya"
+      }
+    ],
     "photo": "images/faculty/C6594.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6594",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Deep Learning, Machine Learning",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Deep Learning",
+      "Machine Learning"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
+    "subject_expertise": [
+      "Database Management System",
+      "C Programming",
+      "Data Mining",
+      "Data Structures",
+      "Compiler Design"
+    ],
+    "academic_experience": [
+      "Assistant Professor, KPR Institute of Engineering & Technology, Coimbatore, during ( 02/05/2019 - 02/05/2020 )"
+    ],
     "memberships": [],
-    "bio": "Mr. VEERAKUMAR S serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
+    "bio": "I am working as Assistant Professor since January 2025. I Have 2 years of Industrial experience and 2 year of Teaching experience. Completed M.E Computer science & Engineering from Amrita University and B.E Computer Science & Engineering from PSG College of Technology in 2018 and 2014 respectively. My Area of interests include DBMS, Data Structures, Data Mining.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
@@ -6442,7 +8074,7 @@
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
+    "programmes_organised_count": 1,
     "programmes_attended_count": 0,
     "metrics": {
       "publications_count": 0,
@@ -6485,21 +8117,32 @@
     "aicte_id": "1-43379282075",
     "auFin": "2678341989",
     "au_fin": "2678341989",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
-    "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "date_of_joining": "24/03/2025",
+    "experience": "4+ Years",
+    "email": "pur.cse@psgtech.ac.in",
+    "degrees": "B.E.",
+    "qualifications": [
+      {
+        "raw": "B.E ( Computer Science ) - K.S.Rangasamy College of Technology - 2010M.E ( Computer Science ) - Government College of Technology - 2017",
+        "supervisor": ""
+      }
+    ],
     "photo": "images/faculty/C6598.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6598",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Blockchain, Machine Learning",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Blockchain",
+      "Machine Learning"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
+    "subject_expertise": [
+      "Data Structures",
+      "Machine Learning"
+    ],
+    "academic_experience": [
+      "Assistant Professor(Contract), Government College of Technology, Coimbatore, during ( 22/11/2022 - 31/01/2025 )"
+    ],
     "memberships": [],
-    "bio": "Ms. UMARANI P serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
+    "bio": "I am working as Assistant Professor at PSG College of Technology since March 2025 with over 2 years of academic experience and more than 3 years of industrial experience. I have completed my Master of Engineering (M.E.) in Computer Science and Engineering from Government College of Technology with First class in the year 2017 and Bachelor of Engineering (B.E.) in Computer Science and Engineering from K.S.Rangasamy College of Technology with First Class - Distinction in the year 2010. My areas of interest include Machine Learning and Data Analytics.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
@@ -6508,8 +8151,8 @@
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_organised_count": 1,
+    "programmes_attended_count": 5,
     "metrics": {
       "publications_count": 0,
       "journals_count": 0,
@@ -6551,37 +8194,50 @@
     "aicte_id": "1-9431680750",
     "auFin": "2692661990",
     "au_fin": "2692661990",
-    "date_of_joining": "",
-    "experience": "Faculty Member",
-    "email": "",
-    "degrees": "Computer Science & Engineering",
-    "qualifications": [],
+    "date_of_joining": "02/04/2025",
+    "experience": "3+ Years",
+    "email": "ksp.cse@psgtech.ac.in",
+    "degrees": "B.Tech.",
+    "qualifications": [
+      {
+        "raw": "B.Tech ( Information Technology ) - Karunanidhi Institute of Technology, Coimbatore Affiliated to Anna University, Chennai - 2012M.E ( Computer Science ) - Coimbatore Institute of Technology, Coimbatore Affiliated to Anna University, Chennai - 2014",
+        "supervisor": ""
+      }
+    ],
     "photo": "images/faculty/C6599.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6599",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "Cyber security, Cryptography and Network Security",
     "research_areas": [
-      "Computer Science & Engineering"
+      "Cyber security",
+      "Cryptography and Network Security"
     ],
-    "subject_expertise": [],
-    "academic_experience": [],
+    "subject_expertise": [
+      "Cryptography and Network Security",
+      "Database Management System",
+      "web security"
+    ],
+    "academic_experience": [
+      "Assistant Professor, Hindusthan Institute of Technology, coimbatore, during ( 07/07/2023 - 29/03/2025 )",
+      "Assistant Professor, PSG College of Technology, coimbatore, during ( 02/04/2025 - Till Date )"
+    ],
     "memberships": [],
-    "bio": "Ms. PAVITHRA K S serves as Assistant Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Holds Computer Science & Engineering.",
+    "bio": "I serve as an Assistant Professor in the Department of Computer Science and Engineering, bringing two years of academic experience. I have qualified the GATE and leveraged the opportunity to complete a Master of Engineering in Computer Science and Engineering from Coimbatore Institute of Technology, affiliated with Anna University, graduating with Distinction. I hold a Bachelor of Technology in Information Technology from Kalaignar Karunanidhi Institute of Technology with First Class. My academic journey is driven by a deep passion for Cyber Security and a dedication to fostering innovation, research, and student development in the field of computer science.",
     "publications": 0,
     "journals_count": 0,
     "conferences_count": 0,
     "books_count": 0,
-    "patents_count": 0,
+    "patents_count": 1,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
     "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_attended_count": 5,
     "metrics": {
       "publications_count": 0,
       "journals_count": 0,
       "conferences_count": 0,
       "books_count": 0,
-      "patents_count": 0,
+      "patents_count": 1,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
@@ -6591,7 +8247,17 @@
     "conferences": [],
     "books": [],
     "contributions": [],
-    "patents": [],
+    "patents": [
+      {
+        "role": "Co Investigator",
+        "application_no": "202641044776",
+        "title": "A SYSTEM WITH MULTI SENSOR CONSENSUS TAILGATING DETECTION USING VIDEO ANALYTICS AND DOOR EVENT SIGNAL",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      }
+    ],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
