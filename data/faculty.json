@@ -7501,40 +7501,165 @@
     ],
     "photo": "images/faculty/C6011.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C6011",
-    "specialization": "Computer Science & Engineering",
+    "specialization": "AFFECTIVE COMPUTING",
     "research_areas": [
-      "Computer Science & Engineering"
+      "AFFECTIVE COMPUTING"
     ],
-    "subject_expertise": [],
+    "subject_expertise": [
+      "Information Security",
+      "Database Management System",
+      "Computer Architecture, Advanced Computer Architecture",
+      "Cryptography and Network Security",
+      "Cloud Computing"
+    ],
     "academic_experience": [],
-    "memberships": [],
-    "bio": "Ms. ADLENE ANUSHA J serves as Assistant Professor (Sr. Gr.) in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 01/06/2016. Holds B.E..",
-    "publications": 0,
-    "journals_count": 0,
-    "conferences_count": 0,
-    "books_count": 0,
-    "patents_count": 0,
+    "memberships": [
+      "Associate - The Institution of Engineers(India), Kolkata",
+      "Member - Association for Computing Machinery, United States"
+    ],
+    "bio": "Assistant Professor - PSG College of Technology,Coimbatore in the Department of Computer Science and Engineering since June 2016. Strong education professional with a B.E and M.E focused in Computer Science Engineering from Thiagarajar College of Engineering, Madurai. I have a certificate on LaTeX and Python Conducted by IIT Bombay.Published research papers in National , International Conferences and International Journals with research interest as Mutimodal Affective Computing",
+    "publications": 10,
+    "journals_count": 3,
+    "conferences_count": 6,
+    "books_count": 1,
+    "patents_count": 2,
     "projects_count": 0,
     "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 0,
-    "programmes_attended_count": 0,
+    "programmes_organised_count": 1,
+    "programmes_attended_count": 22,
     "metrics": {
-      "publications_count": 0,
-      "journals_count": 0,
-      "conferences_count": 0,
-      "books_count": 0,
-      "patents_count": 0,
+      "publications_count": 10,
+      "journals_count": 3,
+      "conferences_count": 6,
+      "books_count": 1,
+      "patents_count": 2,
       "funded_projects_count": 0,
       "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {},
-    "journals": [],
-    "conferences": [],
+    "yearly_publications": {
+      "2015": 1,
+      "2016": 3,
+      "2019": 2,
+      "2024": 1,
+      "2026": 1
+    },
+    "journals": [
+      {
+        "journal": "Scientific Reports",
+        "title": "A LOGIC-BASED KNOWLEDGE-DRIVEN BIDIRECTIONAL MULTI-ATTENTION GRU FRAMEWORK FOR FEAR LEVEL CLASSIFICATION IN HUMANS",
+        "year": 2026,
+        "role": "Main Author",
+        "volume": "16",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+LOGIC-BASED+KNOWLEDGE-DRIVEN+BIDIRECTIONAL+MULTI-ATTENTION+GRU+FRAMEWORK+FOR+FEAR+LEVEL+CLASSIFICATION+IN+HUMANS"
+      },
+      {
+        "journal": "International Journal of Applied Engineering Research",
+        "title": "Towards Efficient and Secure Data Storage (ESDS) Framework for Cloud Computing",
+        "year": 2015,
+        "role": "Co Author",
+        "volume": "10",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=Towards+Efficient+and+Secure+Data+Storage+%28ESDS%29+Framework+for+Cloud+Computing"
+      },
+      {
+        "journal": "ICTACT Journal on Communication Technology",
+        "title": "A Unified Approach for Detection and Prevention of DDOS Attack using Enhanced Support Vector Machines and Filtering Mechanisms",
+        "year": 2013,
+        "role": "Co Author",
+        "volume": "4",
+        "indexing": "Peer-Reviewed Journal",
+        "url": "https://scholar.google.com/scholar?q=A+Unified+Approach+for+Detection+and+Prevention+of+DDOS+Attack+using+Enhanced+Support+Vector+Machines+and+Filtering+Mechanisms"
+      }
+    ],
+    "conferences": [
+      {
+        "conference": "TEQIP III sponsored Joint National Conference on Emerging Computing Technologies & its Applications",
+        "title": "Image Captioning and Audio Generation using CNN-RNN models",
+        "date": "26-04-2019",
+        "year": 2019,
+        "role": "Main Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Image+Captioning+and+Audio+Generation+using+CNN-RNN+models"
+      },
+      {
+        "conference": "National Conference on Optimization of Smart Grid Energy System",
+        "title": "Cloud Storage with Secure atop for Access Control and Guaranteed Deletion",
+        "date": "29-03-2019",
+        "year": 2019,
+        "role": "Main Author",
+        "venue": "OTHERS",
+        "url": "https://scholar.google.com/scholar?q=Cloud+Storage+with+Secure+atop+for+Access+Control+and+Guaranteed+Deletion"
+      },
+      {
+        "conference": "National Conference on Data Intensive Computing",
+        "title": "Secure Data Sharing with Efficient User Revocation using Proxy Re-signature for Mobile Users Group in Cloud",
+        "date": "29-04-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Secure+Data+Sharing+with+Efficient+User+Revocation+using+Proxy+Re-signature+for+Mobile+Users+Group+in+Cloud"
+      },
+      {
+        "conference": "International Conference on Innovations in information Embedded and Communication Systems",
+        "title": "Secure Data Sharing Mechanism for Mobile Users Group using Binary Tree based Key Generation in Cloud",
+        "date": "17-03-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Secure+Data+Sharing+Mechanism+for+Mobile+Users+Group+using+Binary+Tree+based+Key+Generation+in+Cloud"
+      },
+      {
+        "conference": "National Conference on Research Challenges in SMAC",
+        "title": "Security Issues in Cloud Computing: A Survey",
+        "date": "29-01-2016",
+        "year": 2016,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Security+Issues+in+Cloud+Computing%3A+A+Survey"
+      },
+      {
+        "conference": "International Conference on Advanced Computing",
+        "title": "Towards Cloud Data Storage Security Enhanced using secure Access Control and Sure Deletion (SASD)",
+        "date": "17-12-2014",
+        "year": 2014,
+        "role": "Co Author",
+        "venue": "",
+        "url": "https://scholar.google.com/scholar?q=Towards+Cloud+Data+Storage+Security+Enhanced+using+secure+Access+Control+and+Sure+Deletion+%28SASD%29"
+      }
+    ],
     "books": [],
-    "contributions": [],
-    "patents": [],
+    "contributions": [
+      {
+        "title": "Explainable deep learning models for emotion recognition using facial images",
+        "author": "Dr.Vinoth Kumar B, IT Ms.Adlene Anusha J",
+        "nature": "Chapter",
+        "date": "05-06-2024",
+        "year": 2024
+      }
+    ],
+    "patents": [
+      {
+        "role": "Co Investigator",
+        "application_no": "202641045319",
+        "title": "AN INTELLIGENT MULTI MODAL NAVIGATION AND SAFETY WEARABLE SYSTEM FOR VISUALLY IMPAIRED USER",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      },
+      {
+        "role": "Co Investigator",
+        "application_no": "202541113019",
+        "title": "AUTOMATED IN-LINE INSPECTION SYSTEM USING MACHINE VISION",
+        "level": "National",
+        "registered_with": "",
+        "year": 2026,
+        "status": "Published"
+      }
+    ],
     "projects": [],
     "awards": [],
     "phd_guidance": [],
