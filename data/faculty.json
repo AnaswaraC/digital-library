@@ -4775,7 +4775,7 @@
     "auFin": "2617161978",
     "au_fin": "2617161978",
     "date_of_joining": "01/06/2009",
-    "experience": "27+ Years",
+    "experience": "17+ Years",
     "email": "spk.cse@psgtech.ac.in",
     "degrees": "B.E.",
     "qualifications": [
@@ -4786,268 +4786,42 @@
     ],
     "photo": "images/faculty/C5042.jpg",
     "photo_source_url": "https://www.psgtech.edu/educms/upload/faculty/C5042",
-    "specialization": "Data Mining, Datahidingtechnique, Privacy Preserving Data Mining",
+    "specialization": "Computer Science & Engineering",
     "research_areas": [
-      "Data Mining",
-      "Datahidingtechnique",
-      "Privacy Preserving Data Mining"
+      "Computer Science & Engineering"
     ],
-    "subject_expertise": [
-      "Cryptography and Network Security",
-      "Data Mining",
-      "swarm intelligence",
-      "Datahidingtechnique",
-      "Swarm Intelligence",
-      "Information storage and Management",
-      "Java Programming",
-      "Privacy Preserving Data Mining",
-      "Software Project Management and Quality Assurance",
-      "Software Engineering"
-    ],
-    "academic_experience": [
-      "Special Coaching Coordinator, Dept. of CSE, PSG College of Technology, Coimbatore, during ( 30/11/-0001 - 20/09/2017 )",
-      "Lecturer, Bannariamman Institute of Technology, Sathyamangalam, during ( 04/08/1999 - 30/04/2003 )"
-    ],
-    "memberships": [
-      "Member - Association for Computing Machinery, New York",
-      "Member - Institution of Engineers(INDIA),Calcutta"
-    ],
-    "bio": "K. Sathiyapriya received her BE in Computer Science and Engineering from the Madras University, Tamil Nadu, India, in 1999, and ME in Computer Science and Engineering and PhD in Information and Communication Engineering from the Anna University, Tamil Nadu, India, in 2009 and 2017, respectively. She has a 17 years of teaching experience and currently she is an Associate Professor in Department of CSE. Her research interests include Privacy Preserving Data mining and Soft computing. She is a life member of the Institution of Engineers (India) and a Professional Member of ACM. She has published her research contributions in around 30 peer reviewed international journals and conferences.",
-    "publications": 21,
-    "journals_count": 14,
-    "conferences_count": 6,
-    "books_count": 1,
+    "subject_expertise": [],
+    "academic_experience": [],
+    "memberships": [],
+    "bio": "Dr. SATHIYAPRIYA K serves as Associate Professor in the B.E Computer Science and Engineering, PSG College of Technology, Coimbatore. Joined PSG College of Technology on 01/06/2009. Holds B.E..",
+    "publications": 0,
+    "journals_count": 0,
+    "conferences_count": 0,
+    "books_count": 0,
     "patents_count": 0,
     "projects_count": 0,
-    "awards_count": 1,
+    "awards_count": 0,
     "phd_guided_count": 0,
-    "programmes_organised_count": 11,
-    "programmes_attended_count": 21,
+    "programmes_organised_count": 0,
+    "programmes_attended_count": 0,
     "metrics": {
-      "publications_count": 21,
-      "journals_count": 14,
-      "conferences_count": 6,
-      "books_count": 1,
+      "publications_count": 0,
+      "journals_count": 0,
+      "conferences_count": 0,
+      "books_count": 0,
       "patents_count": 0,
       "funded_projects_count": 0,
-      "awards_count": 1,
+      "awards_count": 0,
       "phd_guided_count": 0
     },
-    "yearly_publications": {
-      "2016": 4,
-      "2017": 1,
-      "2018": 1,
-      "2019": 1,
-      "2020": 2,
-      "2021": 2,
-      "2022": 1,
-      "2023": 2,
-      "2024": 1,
-      "2025": 3
-    },
-    "journals": [
-      {
-        "journal": "Journal of Soft Computing Paradigm",
-        "title": "Differentially Private Time Series Wasserstein Generative Adversarial Network for Private and Utilizable Synthetic Time Series Data Generation",
-        "year": 2025,
-        "role": "Main Author",
-        "volume": "7",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Differentially+Private+Time+Series+Wasserstein+Generative+Adversarial+Network+for+Private+and+Utilizable+Synthetic+Time+Series+Data+Generation"
-      },
-      {
-        "journal": "International Journal for research in applied science and Engineering Technology",
-        "title": "Captioning Images with Words: A Transformerbased Image Captioning Model",
-        "year": 2025,
-        "role": "Co Author",
-        "volume": "13",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Captioning+Images+with+Words%3A+A+Transformerbased+Image+Captioning+Model"
-      },
-      {
-        "journal": "Journal of Trends in Computer Science and Smart Technology",
-        "title": "Designing and Migration of Library Database",
-        "year": 2023,
-        "role": "Main Author",
-        "volume": "5",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Designing+and+Migration+of+Library+Database"
-      },
-      {
-        "journal": "Shodh sarita",
-        "title": "Semtimental analysis of Tweets in Twitter using Convolutional Neural Network",
-        "year": 2022,
-        "role": "Main Author",
-        "volume": "8",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Semtimental+analysis+of+Tweets+in+Twitter+using+Convolutional+Neural+Network"
-      },
-      {
-        "journal": "Shodh Sarita",
-        "title": "Sentiment Analysis of Tweets in Twitter Using Convolutional Neural Network",
-        "year": 2021,
-        "role": "Co Author",
-        "volume": "8",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Sentiment+Analysis+of+Tweets+in+Twitter+Using+Convolutional+Neural+Network"
-      },
-      {
-        "journal": "",
-        "title": "Sentiment Classification of Tweets in Twitter using CNN and Dropouts in RNN",
-        "year": 2020,
-        "role": "Co Author",
-        "volume": "175",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Sentiment+Classification+of+Tweets+in+Twitter+using+CNN+and+Dropouts+in+RNN"
-      },
-      {
-        "journal": "Asian Pacific Journal of Cancer Prevention",
-        "title": "Protecting the Privacy of Cancer Patients Using Fuzzy Association Rule Hiding",
-        "year": 2019,
-        "role": "Main Author",
-        "volume": "20",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Protecting+the+Privacy+of+Cancer+Patients+Using+Fuzzy+Association+Rule+Hiding"
-      },
-      {
-        "journal": "International Journal of Intelligent Information Technologies (IJIIT)",
-        "title": "Privacy Preserving Fuzzy Association Rule Mining in Data Clusters Using Particle Swarm Optimization",
-        "year": 2017,
-        "role": "Main Author",
-        "volume": "13",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Privacy+Preserving+Fuzzy+Association+Rule+Mining+in+Data+Clusters+Using+Particle+Swarm+Optimization"
-      },
-      {
-        "journal": "Indian Journal of Science and Technology",
-        "title": "An Evolutionary Approach using Transactional Impact Factor for Preserving Privacy of Quantitative Data",
-        "year": 2016,
-        "role": "Main Author",
-        "volume": "9",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=An+Evolutionary+Approach+using+Transactional+Impact+Factor+for+Preserving+Privacy+of+Quantitative+Data"
-      },
-      {
-        "journal": "International Journal of Advanced Engineering Technology",
-        "title": "Protecting sensitive Fuzzy Association Rules in on Trusted Third Party Model",
-        "year": 2016,
-        "role": "Main Author",
-        "volume": "7",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Protecting+sensitive+Fuzzy+Association+Rules+in+on+Trusted+Third+Party+Model"
-      },
-      {
-        "journal": "International Journal of Innovation in Scientific Research",
-        "title": "Differential Evolution Algorithm for Hiding Fuzzy Association Rules Using Mutual Information",
-        "year": 2016,
-        "role": "Main Author",
-        "volume": "24",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Differential+Evolution+Algorithm+for+Hiding+Fuzzy+Association+Rules+Using+Mutual+Information"
-      },
-      {
-        "journal": "CSIR-National Institute of Science Communication And Information Resources",
-        "title": "Hybrid Evolutionary Algorithm for Preserving Privacy of Sensitive Data in Quantitative Databases",
-        "year": 2016,
-        "role": "Main Author",
-        "volume": "",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Hybrid+Evolutionary+Algorithm+for+Preserving+Privacy+of+Sensitive+Data+in+Quantitative+Databases"
-      },
-      {
-        "journal": "WSEAS Transactions on Computers",
-        "title": "Hiding Sensitive Fuzzy Association Rules Using Weighted Item Grouping and Rank Based Correlated Rule Hiding Algorithm",
-        "year": 2014,
-        "role": "Main Author",
-        "volume": "13",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=Hiding+Sensitive+Fuzzy+Association+Rules+Using+Weighted+Item+Grouping+and+Rank+Based+Correlated+Rule+Hiding+Algorithm"
-      },
-      {
-        "journal": "International journal of Computer Applications",
-        "title": "A New Method for preserving privacy in Quantitative Association Rules using Genetic Algorithm",
-        "year": 2012,
-        "role": "Main Author",
-        "volume": "60",
-        "indexing": "Peer-Reviewed Journal",
-        "url": "https://scholar.google.com/scholar?q=A+New+Method+for+preserving+privacy+in+Quantitative+Association+Rules+using+Genetic+Algorithm"
-      }
-    ],
-    "conferences": [
-      {
-        "conference": "Lecture Notes in Networks and Systems",
-        "title": "Synthetic Speech Detection Using MFCC and CQT with Res2Net Architecture",
-        "date": "30-01-2025",
-        "year": 2025,
-        "role": "Main Author",
-        "venue": "Global Knowledge Research Foundation & G R Scholastic LLP",
-        "url": "https://scholar.google.com/scholar?q=Synthetic+Speech+Detection+Using+MFCC+and+CQT+with+Res2Net+Architecture"
-      },
-      {
-        "conference": "International Conference on Smart Systems for Electrical, Electronics, Communication and Computer Engineering, ICSSEEC 2024 - Proceedings",
-        "title": "Privacy-Preserving Social Network Clustering Using Differential Privacy",
-        "date": "28-06-2024",
-        "year": 2024,
-        "role": "Main Author",
-        "venue": "PSG iTech",
-        "url": "https://scholar.google.com/scholar?q=Privacy-Preserving+Social+Network+Clustering+Using+Differential+Privacy"
-      },
-      {
-        "conference": "2023 International Conference on Intelligent Systems for Communication, IoT and security(ICISCoIS)",
-        "title": "Performance Comparison of LSTM and XGBOOST fro Ether Price Prediction from Spam filtered Tweets",
-        "date": "10-02-2023",
-        "year": 2023,
-        "role": "Main Author",
-        "venue": "PSG College of Technology",
-        "url": "https://scholar.google.com/scholar?q=Performance+Comparison+of+LSTM+and+XGBOOST+fro+Ether+Price+Prediction+from+Spam+filtered+Tweets"
-      },
-      {
-        "conference": "1st International Conference on EMMA -2021",
-        "title": "Soukya - Virtual Rehabilitation And Monitoring",
-        "date": "24-12-2021",
-        "year": 2021,
-        "role": "Main Author",
-        "venue": "Conference Proceedings",
-        "url": "https://scholar.google.com/scholar?q=Soukya+-+Virtual+Rehabilitation+And+Monitoring"
-      },
-      {
-        "conference": "International conference on Advanced computing and communication Systems - ICACCS2020",
-        "title": "A Comparative Sentiment Analysis of sentence Embedding using Machine Learning Techniques",
-        "date": "06-03-2020",
-        "year": 2020,
-        "role": "Co Author",
-        "venue": "Sri Eshwar College of Engineering",
-        "url": "https://scholar.google.com/scholar?q=A+Comparative+Sentiment+Analysis+of+sentence+Embedding+using+Machine+Learning+Techniques"
-      },
-      {
-        "conference": "International Conference on Intelligent Systems Design and Applications",
-        "title": "Privacy preserving quantitative association rule mining",
-        "date": "27-11-2012",
-        "year": 2012,
-        "role": "Main Author",
-        "venue": "",
-        "url": "https://scholar.google.com/scholar?q=Privacy+preserving+quantitative+association+rule+mining"
-      }
-    ],
+    "yearly_publications": {},
+    "journals": [],
+    "conferences": [],
     "books": [],
-    "contributions": [
-      {
-        "title": "Handbook of Research on Investigations in Artificial Life Research and Development",
-        "author": "Dr.Sathiyapriya K Dr.Sudha Sadasivam G M. Rajalakshmi, Associate professor",
-        "nature": "Chapter",
-        "date": "04-06-2018",
-        "year": 2018
-      }
-    ],
+    "contributions": [],
     "patents": [],
     "projects": [],
-    "awards": [
-      {
-        "title": "Certified Master Trainer",
-        "awarded_by": "TEQIP – II, Anna University, NASSCOM",
-        "date": "26/11/2016"
-      }
-    ],
+    "awards": [],
     "phd_guidance": [],
     "scholar_url": "https://scholar.google.co.in/citations?hl=en&user=SnAAhuAAAAAJ",
     "scopus_url": "",
